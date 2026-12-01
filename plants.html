@@ -1,5 +1,19 @@
 <!DOCTYPE html><!--admin-locked-->
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head>
+<!--ga4--><script async src="https://www.googletagmanager.com/gtag/js?id=G-46HG0JWSZV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-46HG0JWSZV');
+(function(){var LEAD={'consultation':1,'installer-request':1};
+function ev(n,p){try{gtag('event',n,p||{})}catch(e){}}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
+ if(/#consult$/.test(h))ev('book_consultation_click',{link_text:(a.textContent||'').trim().slice(0,60),page_path:location.pathname});
+ else if(/^tel:/i.test(h))ev('phone_click',{link_url:h.slice(4),page_path:location.pathname});
+ else if(/line\.me/i.test(h))ev('line_click',{page_path:location.pathname});
+ else if(/facebook\.com/i.test(h))ev('facebook_click',{page_path:location.pathname});},true);
+document.addEventListener('submit',function(e){var f=e.target;try{sessionStorage.setItem('ga_form',f.getAttribute('name')||f.id||'form')}catch(x){}},true);
+if(/\/thanks\.html$/.test(location.pathname)){var n=null;try{n=sessionStorage.getItem('ga_form');sessionStorage.removeItem('ga_form')}catch(x){}
+ if(n){ev('form_sent',{form_name:n});if(LEAD[n])ev('generate_lead',{form_name:n})}}
+})();</script><!--/ga4-->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Plants by Province | Solar ESS Admin</title>
 <style>:root{--navy:#0B1736;--violet:#4B4FD8;--line:#D7DAEA}*{box-sizing:border-box}
 body{margin:0;font-family:"IBM Plex Sans Thai","Sarabun",system-ui,-apple-system,"Segoe UI",sans-serif;background:#F5F6FB;color:#1d2333}
@@ -9,8 +23,30 @@ header img{height:54px}.addr{text-align:right;font-size:12.5px;line-height:1.45;
 h1{margin:0 0 6px;font-size:22px;color:var(--navy)}p{margin:0 0 12px;color:#5A6275;font-size:14px;line-height:1.5}
 input{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;margin:4px 0 12px}
 button{width:100%;padding:11px;border:0;border-radius:10px;background:var(--violet);color:#fff;font:600 15px/1 inherit;cursor:pointer}
-.err{color:#B42318;min-height:20px;margin:10px 0 0;font-size:13.5px}</style></head>
-<body><header><img src="/images/solar-ess-report-logo.jpg" alt="Solar ESS"><div class="addr"><b>Solar ESS Co. Ltd.</b><br>53 Moo 2, Tambon Nanglae, Amphoe Muang, Chiang Rai 57100<br>Tel 063 151 6694 · www.solaress.org · www.โซลาร์เอสส์.com</div></header>
+.err{color:#B42318;min-height:20px;margin:10px 0 0;font-size:13.5px}</style><style id="form-ink">form input:not([type=radio]):not([type=checkbox]):not([type=submit]):not([type=button]):not([type=hidden]):not([type=file]),form select,form textarea{background:#FFFFFF!important;color:#0A0E2E!important;-webkit-text-fill-color:#0A0E2E!important;caret-color:#2563EB}form input::placeholder,form textarea::placeholder{color:#6B7280!important;-webkit-text-fill-color:#6B7280!important;opacity:1}form select option,form select optgroup{color:#0A0E2E;background:#FFFFFF}form input:-webkit-autofill{-webkit-box-shadow:0 0 0 1000px #FFFFFF inset!important;-webkit-text-fill-color:#0A0E2E!important}</style><!--a11y--><style id="a11y-css">
+.skip{position:absolute;left:12px;top:-60px;z-index:1000;background:#fff;color:#0A1230;padding:10px 16px;border-radius:8px;font:600 15px system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.skip:focus{top:12px;outline:3px solid #5B5BD6;outline-offset:2px}
+main#main:focus{outline:0}
+:focus-visible{outline:3px solid #5B5BD6;outline-offset:3px}
+.dark :focus-visible,.nav :focus-visible,footer :focus-visible{outline-color:#A5B4FC}
+.dark .eyebrow,.dark .k,.dark legend,.nav nav a:hover,footer a:hover,.dark [style*="color:var(--hot)"],.dark [style*="color:#5B5BD6"]{color:#A5B4FC!important}
+.about .eyebrow,[style*="background:var(--sky)"] .eyebrow{color:#4338CA}
+.ssh a[aria-label*="LINE"],.fab a[href*="line.me"]{background:#0B7A3E!important}
+.ssh a[aria-label*="WhatsApp"]{background:#0B7A3E!important}
+.ssh a[aria-label*="Facebook"],.fab a[href*="facebook.com"]{background:#1460C8!important}
+.jl a,.facts .fact,.card details li,.card .fit,#bills .note{color:#4B5A85!important;opacity:1!important}
+.pf-num,.about .eyebrow{color:#4338CA!important}
+.dark .pf-num{color:#A5B4FC!important}
+.dark .hint,.evpromo .eyebrow,.alliance .eyebrow,[style*="background:var(--navy)"] .eyebrow,[style*="background:#0A1230"] .eyebrow{color:#A5B4FC!important}
+.langsw .ml-sel{font:inherit;font-size:11px;letter-spacing:.06em;background:transparent;color:inherit;border:1px solid rgba(255,255,255,.35);border-radius:6px;padding:3px 4px;max-width:150px;cursor:pointer}
+.langsw .ml-sel option{color:#0A0E2E;background:#fff;text-transform:none}
+.lang-sug{position:fixed;left:50%;transform:translateX(-50%);bottom:84px;z-index:60;display:flex;gap:12px;align-items:center;flex-wrap:wrap;max-width:min(560px,calc(100vw - 24px));background:#0A1230;color:#fff;border:1px solid #5B5BD6;border-radius:14px;padding:12px 14px 12px 18px;box-shadow:0 10px 30px rgba(0,0,0,.35);font:15px/1.4 system-ui,sans-serif}
+.lang-sug a{color:#C7D2FE;font-weight:700}
+.lang-sug button{margin-left:auto;background:transparent;border:0;color:#fff;font-size:22px;line-height:1;cursor:pointer;padding:2px 6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style><script src="/js/a11y.js?v=1" defer></script><!--/a11y-->
+</head>
+<body><!--skip--><a class="skip" href="#main">Skip to content</a><!--/skip--><header><img src="/images/solar-ess-report-logo.jpg" alt="Solar ESS"><div class="addr"><b>Solar ESS Co. Ltd.</b><br>53 Moo 2, Tambon Nanglae, Amphoe Muang, Chiang Rai 57100<br>Tel 063 151 6694 · www.solaress.org · www.โซลาร์เอสส์.com</div></header>
 <main id="main"><div class="login"><h1>Solar ESS Admin</h1><p>Plants by Province is for Solar ESS staff only. Same password as all admin pages.</p>
 <form id="lf"><input type="password" id="pw" placeholder="Admin password" autocomplete="current-password" aria-label="Admin password"><button type="submit">Sign in</button></form>
 <p class="err" id="lerr" role="status"></p></div></main>

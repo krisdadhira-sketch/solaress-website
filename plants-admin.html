@@ -47,6 +47,18 @@ table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--li
 @media print{.bar,header button{display:none}body{background:#fff}.card,.hero{break-inside:avoid}}
 </style>
 
+<style>
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 12px}.tools input{flex:1;min-width:220px;padding:9px 12px;border:1.5px solid var(--line);border-radius:10px;color:#000}
+.wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px}
+#t{font-size:13.5px}#t td,#t th{white-space:nowrap}#t td:first-child{width:auto}#t code{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--navy);font-weight:700}
+.tag{display:inline-block;font-size:11px;border-radius:6px;padding:1px 6px;background:#EEF2FF;color:var(--violet)}.tag.g{background:#F1F5F9;color:var(--mute)}
+main{max-width:1280px}
+.gen{background:#fff;border:1px solid var(--line);border-left:5px solid var(--violet);border-radius:14px;padding:16px 20px;margin:0 0 16px}
+.gen h2{margin:0 0 4px;font-size:19px}.gen .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px 14px;margin:12px 0}
+.gen label{font-size:12.5px;color:var(--mute);display:block}.gen input,.gen select{width:100%;padding:8px 10px;border:1.5px solid var(--line);border-radius:9px;font:inherit;color:#000;background:#fff}
+.gen .out{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.gen .code{font:700 24px ui-monospace,Menlo,Consolas,monospace;color:var(--navy);background:#EEF2FF;border-radius:10px;padding:6px 14px;min-width:220px}
+.del{background:#fff;color:var(--no);border:1px solid var(--line);padding:2px 8px;font-size:12px;border-radius:7px}
+</style>
 <style id="form-ink">form input:not([type=radio]):not([type=checkbox]):not([type=submit]):not([type=button]):not([type=hidden]):not([type=file]),form select,form textarea{background:#FFFFFF!important;color:#0A0E2E!important;-webkit-text-fill-color:#0A0E2E!important;caret-color:#2563EB}form input::placeholder,form textarea::placeholder{color:#6B7280!important;-webkit-text-fill-color:#6B7280!important;opacity:1}form select option,form select optgroup{color:#0A0E2E;background:#FFFFFF}form input:-webkit-autofill{-webkit-box-shadow:0 0 0 1000px #FFFFFF inset!important;-webkit-text-fill-color:#0A0E2E!important}</style><!--a11y--><style id="a11y-css">
 .skip{position:absolute;left:12px;top:-60px;z-index:1000;background:#fff;color:#0A1230;padding:10px 16px;border-radius:8px;font:600 15px system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3)}
 .skip:focus{top:12px;outline:3px solid #5B5BD6;outline-offset:2px}
@@ -69,18 +81,6 @@ main#main:focus{outline:0}
 .lang-sug button{margin-left:auto;background:transparent;border:0;color:#fff;font-size:22px;line-height:1;cursor:pointer;padding:2px 6px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style><script src="/js/a11y.js?v=1" defer></script><!--/a11y-->
-<style>
-.tools{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 12px}.tools input{flex:1;min-width:220px;padding:9px 12px;border:1.5px solid var(--line);border-radius:10px;color:#000}
-.wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px}
-#t{font-size:13.5px}#t td,#t th{white-space:nowrap}#t td:first-child{width:auto}#t code{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--navy);font-weight:700}
-.tag{display:inline-block;font-size:11px;border-radius:6px;padding:1px 6px;background:#EEF2FF;color:var(--violet)}.tag.g{background:#F1F5F9;color:var(--mute)}
-main{max-width:1280px}
-.gen{background:#fff;border:1px solid var(--line);border-left:5px solid var(--violet);border-radius:14px;padding:16px 20px;margin:0 0 16px}
-.gen h2{margin:0 0 4px;font-size:19px}.gen .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px 14px;margin:12px 0}
-.gen label{font-size:12.5px;color:var(--mute);display:block}.gen input,.gen select{width:100%;padding:8px 10px;border:1.5px solid var(--line);border-radius:9px;font:inherit;color:#000;background:#fff}
-.gen .out{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.gen .code{font:700 24px ui-monospace,Menlo,Consolas,monospace;color:var(--navy);background:#EEF2FF;border-radius:10px;padding:6px 14px;min-width:220px}
-.del{background:#fff;color:var(--no);border:1px solid var(--line);padding:2px 8px;font-size:12px;border-radius:7px}
-</style>
 </head>
 <body><!--skip--><a class="skip" href="#main">Skip to content</a><!--/skip-->
 <header><img src="/images/solar-ess-report-logo.jpg" alt="Solar ESS"><div class="addr"><b>Solar ESS Co. Ltd.</b><br>53 Moo 2, Tambon Nanglae, Amphoe Muang, Chiang Rai 57100<br>Tel 063 151 6694 · www.solaress.org · www.โซลาร์เอสส์.com</div></header>

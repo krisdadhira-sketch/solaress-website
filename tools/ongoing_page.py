@@ -11,15 +11,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 T = {
     "en": dict(base="", title="Ongoing Projects – Solar ESS Co. Ltd.", menu="Ongoing Projects",
-               desc="Solar ESS projects in progress: off-grid systems in Chiang Rai and a commercial on-grid rooftop in Chonburi, covered by Contractor All Risk insurance.",
+               desc="Solar ESS projects in progress: an off-grid resort system in Chiang Rai and a commercial on-grid rooftop in Chonburi, covered by Contractor All Risk insurance.",
                eyebrow="News · Ongoing projects", h1="Ongoing projects", lede="What our team is building right now, across Thailand.",
-               upd="Updated 9 November 2026", mp="Starbucks @ My Park: project details and insurance",
+               upd="Updated 2 December 2026", mp="Starbucks @ My Park: project details and insurance",
                moved="Our ongoing projects now have their own page.", go="See ongoing projects →",
                cta="Plan your own project", cta2="Installers: open jobs", locale="en_US"),
     "th": dict(base="/th", title="โครงการที่กำลังดำเนินการ – บริษัท โซลาร์ เอสส์ จำกัด", menu="โครงการที่กำลังดำเนินการ",
-               desc="โครงการของโซลาร์ เอสส์ ที่กำลังดำเนินการ: ระบบออฟกริดในเชียงราย และระบบออนกริดบนหลังคาเชิงพาณิชย์ในชลบุรี คุ้มครองด้วยประกันภัย CAR",
+               desc="โครงการของโซลาร์ เอสส์ ที่กำลังดำเนินการ: ระบบออฟกริดรีสอร์ตในเชียงราย และระบบออนกริดบนหลังคาเชิงพาณิชย์ในชลบุรี คุ้มครองด้วยประกันภัย CAR",
                eyebrow="ข่าวสาร · โครงการที่กำลังดำเนินการ", h1="โครงการที่กำลังดำเนินการ", lede="งานที่ทีมของเรากำลังติดตั้งอยู่ในขณะนี้ ทั่วประเทศไทย",
-               upd="อัปเดต 9 พฤศจิกายน 2569", mp="Starbucks @ My Park: รายละเอียดโครงการและประกันภัย",
+               upd="อัปเดต 2 ธันวาคม 2569", mp="Starbucks @ My Park: รายละเอียดโครงการและประกันภัย",
                moved="โครงการที่กำลังดำเนินการย้ายไปอยู่ในหน้าของตัวเองแล้ว", go="ดูโครงการที่กำลังดำเนินการ →",
                cta="วางแผนโครงการของคุณ", cta2="ช่างติดตั้ง: งานที่เปิดรับ", locale="th_TH"),
 }
@@ -33,7 +33,15 @@ def news_projects(lang):
     # each project gets an anchor
     ids = iter(["akao-phase-2", "m-harmony-resort", "my-park"])
     body = re.sub(r"<h3 ", lambda _: f'<h3 id="{next(ids)}" ', body)
-    return body
+    # 2 Dec 2026: project 1 (Akao phase 2) is finished -> drop it from the list, renumber, note it as completed
+    body = re.sub(r'<h3 id="akao-phase-2".*?(?=<h3 id="m-harmony-resort")', "", body, flags=re.S)
+    body = body.replace('<h3 id="m-harmony-resort" style="margin-top:30px">2) ', '<h3 id="m-harmony-resort" style="margin-top:30px">1) ')
+    body = body.replace('<h3 id="my-park" style="margin-top:30px">3) ', '<h3 id="my-park" style="margin-top:30px">2) ')
+    done = ('<p id="completed" style="margin-top:30px;padding:14px 18px;background:#ECFDF3;border-left:5px solid #16A34A;border-radius:10px">'
+            + ("<b>เสร็จแล้ว:</b> Akao Cafe &amp; Homestay เชียงราย เฟส 2 ระบบออฟกริด 16 kW พร้อมแบตเตอรี่ 48 kWh ติดตั้งเสร็จสมบูรณ์" if lang == "th"
+               else "<b>Completed:</b> Akao Cafe &amp; Homestay, Chiang Rai, phase 2: 16 kW off-grid system with 48 kWh battery storage, finished and handed over.")
+            + "</p>")
+    return body + done
 
 
 def profile_section(lang):
@@ -59,7 +67,7 @@ def build(lang):
     h = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{t["title"]}">', h, count=1)
     h = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{t["desc"]}">', h, count=1)
     h = re.sub(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">', h, count=1)
-    h = re.sub(r'<meta property="og:image" content="[^"]*">', '<meta property="og:image" content="https://solaress.org/images/job-maesuai-pv-roof.jpg">', h, count=1)
+    h = re.sub(r'<meta property="og:image" content="[^"]*">', '<meta property="og:image" content="https://solaress.org/images/job-maekhaotom-ground-mount-3d.jpg">', h, count=1)
     h = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">', h, count=1)
     h = re.sub(r'<link rel="alternate" hreflang="zh-Hans"[^>]*>\n?', "", h)
     h = h.replace('href="https://solaress.org/statement"', 'href="https://solaress.org/ongoing"').replace('href="https://solaress.org/th/statement"', 'href="https://solaress.org/th/ongoing"')

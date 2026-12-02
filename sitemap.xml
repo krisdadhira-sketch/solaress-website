@@ -528,4 +528,46 @@
   </url>
   <url><loc>https://solaress.org/water-partner</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://solaress.org/th/water-partner</loc><lastmod>2026-12-02</lastmod></url>
+  <url>
+    <loc>https://solaress.org/homestay-chiangrai</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://solaress.org/homestay-chiangrai"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://solaress.org/th/homestay-chiangrai"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://solaress.org/homestay-chiangrai"/>
+  </url>
+  <url>
+    <loc>https://solaress.org/th/homestay-chiangrai</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://solaress.org/homestay-chiangrai"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://solaress.org/th/homestay-chiangrai"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://solaress.org/homestay-chiangrai"/>
+  </url>
+  <url>
+    <loc>https://solaress.org/hatyai-residential</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://solaress.org/hatyai-residential"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://solaress.org/th/hatyai-residential"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://solaress.org/hatyai-residential"/>
+  </url>
+  <url>
+    <loc>https://solaress.org/th/hatyai-residential</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://solaress.org/hatyai-residential"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://solaress.org/th/hatyai-residential"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://solaress.org/hatyai-residential"/>
+  </url>
+  <url>
+    <loc>https://solaress.org/songkhla-farm</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://solaress.org/songkhla-farm"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://solaress.org/th/songkhla-farm"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://solaress.org/songkhla-farm"/>
+  </url>
+  <url>
+    <loc>https://solaress.org/th/songkhla-farm</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://solaress.org/songkhla-farm"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://solaress.org/th/songkhla-farm"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://solaress.org/songkhla-farm"/>
+  </url>
 </urlset>

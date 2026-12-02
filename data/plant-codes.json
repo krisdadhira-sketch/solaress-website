@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-13",
+ "updated": "2026-12-02",
  "source": "SolisCloud, DeyeCloud, Huawei FusionSolar, SolarEdge, Enphase, ATMOCE",
  "format": "[Platform][Type]-[Postcode]-[Inverter kW]-[No.]",
  "plants": [
@@ -578,6 +578,20 @@
    "commissioned": "2026-07"
   },
   {
+   "code": "SG-83000-06-01",
+   "platform": "SolisCloud",
+   "type": "Grid-tied, no battery",
+   "postcode": "83000",
+   "province": "Phuket",
+   "country": "TH",
+   "pv_kwp": 5.04,
+   "inverter_kw": 6,
+   "inverter_model": "S6-EH1P6K-L-PLUS",
+   "phase": "1P",
+   "battery": false,
+   "commissioned": "2026-04"
+  },
+  {
    "code": "SG-90260-06-01",
    "platform": "SolisCloud",
    "type": "Grid-tied, no battery",
@@ -746,6 +760,20 @@
    "commissioned": "2025-08"
   },
   {
+   "code": "SH-57180-16-01",
+   "platform": "SolisCloud",
+   "type": "Hybrid with battery",
+   "postcode": "57180",
+   "province": "Chiang Rai",
+   "country": "TH",
+   "pv_kwp": 15.6,
+   "inverter_kw": 16,
+   "inverter_model": "S6-EH1P16K03-NV-YD-L",
+   "phase": "1P",
+   "battery": true,
+   "commissioned": "2026-11"
+  },
+  {
    "code": "SH-63110-50-01",
    "platform": "SolisCloud",
    "type": "Hybrid with battery",
@@ -816,6 +844,20 @@
    "commissioned": "2026-06"
   },
   {
+   "code": "SH-83130-10-01",
+   "platform": "SolisCloud",
+   "type": "Hybrid with battery",
+   "postcode": "83130",
+   "province": "Phuket",
+   "country": "TH",
+   "pv_kwp": 7.2,
+   "inverter_kw": 10,
+   "inverter_model": "S6-EH3P10K02-NV-YD-L",
+   "phase": "3P",
+   "battery": true,
+   "commissioned": "2026-02"
+  },
+  {
    "code": "SH-84320-16-01",
    "platform": "SolisCloud",
    "type": "Hybrid with battery",
@@ -856,6 +898,20 @@
    "phase": "3P",
    "battery": true,
    "commissioned": "2026-01"
+  },
+  {
+   "code": "SH-90110-10-02",
+   "platform": "SolisCloud",
+   "type": "Hybrid with battery",
+   "postcode": "90110",
+   "province": "Songkhla",
+   "country": "TH",
+   "pv_kwp": 7.8,
+   "inverter_kw": 10,
+   "inverter_model": "S6-EH1P10K-L-PLUS",
+   "phase": "1P",
+   "battery": true,
+   "commissioned": "2026-11"
   },
   {
    "code": "SH-90110-15-01",
@@ -952,6 +1008,34 @@
    "inverter_kw": 10,
    "inverter_model": "S6-EH3P10K02-NV-YD-L",
    "phase": "3P",
+   "battery": true,
+   "commissioned": "2026-06"
+  },
+  {
+   "code": "SH-92000-10-02",
+   "platform": "SolisCloud",
+   "type": "Hybrid with battery",
+   "postcode": "92000",
+   "province": "Trang",
+   "country": "TH",
+   "pv_kwp": 7.2,
+   "inverter_kw": 10,
+   "inverter_model": "S6-EH3P10K02-NV-YD-L",
+   "phase": "3P",
+   "battery": true,
+   "commissioned": "2026-02"
+  },
+  {
+   "code": "SH-92000-10-03",
+   "platform": "SolisCloud",
+   "type": "Hybrid with battery",
+   "postcode": "92000",
+   "province": "Trang",
+   "country": "TH",
+   "pv_kwp": 10,
+   "inverter_kw": 10,
+   "inverter_model": "S6-EH1P10K-L-PLUS",
+   "phase": "1P",
    "battery": true,
    "commissioned": "2026-06"
   },

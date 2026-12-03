@@ -1,7 +1,7 @@
 """Build the public "Plants by Province" pages (plants.html, th/plants.html) and data/plant-index.json.
 
 Plants come from data/plant-codes.json and are clustered by province (Thai postcode, first 2 digits).
-Each plant card lists the reports that cite its code (technical-notes.html) and the jobs that cite it
+Each plant card lists the reports that cite its code (technical-notes.html and monthly-report.html) and the jobs that cite it
 (job.html). Jobs without a plant code are listed under their province when the province name appears
 in the job's search text. No customer names: the public pages use plant codes only.
 
@@ -62,8 +62,13 @@ def articles(path, pat):
 def build():
     plants = json.load(open("data/plant-codes.json", encoding="utf-8"))["plants"]
     known = {p["code"] for p in plants}
-    rep = {"en": articles("technical-notes.html", r'(<article class="tnote"[^>]*>)(.*?)</article>'),
-           "th": articles("th/technical-notes.html", r'(<article class="tnote"[^>]*>)(.*?)</article>')}
+    TN = r'(<article class="tnote"[^>]*>)(.*?)</article>'
+    rep = {}
+    for lg, pre in (("en", ""), ("th", "th/")):  # Technical notes + Monthly Reports (moved to monthly-report.html, 17 Nov 2026)
+        rep[lg] = [dict(a, page=f"/{pre}technical-notes.html") for a in articles(f"{pre}technical-notes.html", TN)]
+        seen = {a["id"] for a in rep[lg]}
+        rep[lg] += [dict(a, page=f"/{pre}monthly-report.html") for a in articles(f"{pre}monthly-report.html", TN) if a["id"] not in seen]
+    rpage = {lg: {a["id"]: a["page"] for a in rep[lg]} for lg in rep}
     jobs = {"en": articles("job.html", r'(<article class="card p"[^>]*>)(.*?)</article>'),
             "th": articles("th/job.html", r'(<article class="card p"[^>]*>)(.*?)</article>')}
     # Thai job titles keyed by id (fall back to English)
@@ -93,7 +98,7 @@ def build():
             cards = []
             for p in ps:
                 c = p["code"]; ix = index["plants"][c]
-                rl = "".join(f'<li><a href="{t["tech"]}#{r}">{html.escape(rt.get(r, r))}</a></li>' for r in ix["reports"])
+                rl = "".join(f'<li><a href="{rpage[lang].get(r, "/" + t["tech"].lstrip("/"))}#{r}">{html.escape(rt.get(r, r))}</a></li>' for r in ix["reports"])
                 jl = "".join(f'<li><a href="{t["job"]}#{j}">{html.escape(jt.get(j, j))}</a></li>' for j in ix["jobs"])
                 used_jobs.update(ix["jobs"])
                 comm = p["commissioned"] or ""

@@ -11,7 +11,7 @@ import json, re, pathlib, collections, datetime, base64, io
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TODAY = "2026-11-16"
-LINE = "https://line.me/ti/p/~SolarESS1"
+LINE = "https://line.me/ti/p/~solaress1"
 REVIEW = "https://search.google.com/local/writereview?placeid=ChIJ4bqvH18B1zARaxxYfvXqdBw"
 SITE = "https://solaress.org"
 
@@ -70,11 +70,11 @@ def body(inner):
 def cta(lang):
     if lang == "th":
         return (f'<div style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap">'
-                f'<a class="btn" href="{LINE}" target="_blank" rel="noopener" style="background:#06C755;color:#fff">แชท LINE SolarESS1 ประเมินฟรี</a>'
+                f'<a class="btn" href="{LINE}" target="_blank" rel="noopener" style="background:#06C755;color:#fff">แชท LINE solaress1 ประเมินฟรี</a>'
                 f'<a class="btn" href="/th/?free=consultation#consult">ขอใบเสนอราคาฟรี</a>'
                 f'<a class="btn" href="tel:0631516694">โทร 063 151 6694</a></div>')
     return (f'<div style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap">'
-            f'<a class="btn" href="{LINE}" target="_blank" rel="noopener" style="background:#06C755;color:#fff">Chat on LINE SolarESS1</a>'
+            f'<a class="btn" href="{LINE}" target="_blank" rel="noopener" style="background:#06C755;color:#fff">Chat on LINE solaress1</a>'
             f'<a class="btn" href="/?free=consultation#consult">Free quotation</a>'
             f'<a class="btn" href="tel:0631516694">Call 063 151 6694</a></div>')
 

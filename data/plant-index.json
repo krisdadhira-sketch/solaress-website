@@ -23,6 +23,7 @@
    "province": "Chiang Rai",
    "postcode": "57270",
    "reports": [
+    "pea-units-vs-solar-data-chicken-farm",
     "monthly-chicken-farm-oct2026",
     "monthly-chicken-farm-energy-use-jul-oct2026"
    ],
@@ -91,7 +92,9 @@
   "DH-84320-20-01": {
    "province": "Surat Thani",
    "postcode": "84320",
-   "reports": [],
+   "reports": [
+    "koh-samui-resort-lights-went-out"
+   ],
    "jobs": []
   },
   "DH-90110-05-01": {
@@ -245,6 +248,7 @@
    "province": "Bangkok",
    "postcode": "10700",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -253,6 +257,7 @@
    "province": "Pathum Thani",
    "postcode": "12120",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -261,8 +266,9 @@
    "province": "Lampang",
    "postcode": "52000",
    "reports": [
-    "monthly-report-oct2026-soliscloud-plants",
-    "nursing-home-pv-maintenance"
+    "nursing-home-pv-maintenance",
+    "monthly-report-nov2026-soliscloud-plants",
+    "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
   },
@@ -270,6 +276,7 @@
    "province": "Chiang Rai",
    "postcode": "57000",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -278,12 +285,14 @@
    "province": "Chiang Rai",
    "postcode": "57100",
    "reports": [
+    "roller-600-cost-saving",
+    "heat-press-peak-control",
+    "monthly-report-nov2026-soliscloud-plants",
     "phase-unbalance-voltage-pf",
     "zero-export-production-review",
     "phase-imbalance-datasheet",
     "monthly-ban-doo-oct2026",
-    "monthly-report-oct2026-soliscloud-plants",
-    "heat-press-peak-control"
+    "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": [
     "install-vfd-scr-bandu-heatpress"
@@ -293,8 +302,17 @@
    "province": "Chiang Rai",
    "postcode": "57110",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "hybrid-settings-check",
     "monthly-report-oct2026-soliscloud-plants"
+   ],
+   "jobs": []
+  },
+  "SG-83000-06-01": {
+   "province": "Phuket",
+   "postcode": "83000",
+   "reports": [
+    "monthly-report-nov2026-soliscloud-plants"
    ],
    "jobs": []
   },
@@ -302,6 +320,7 @@
    "province": "Songkhla",
    "postcode": "90260",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -310,6 +329,7 @@
    "province": "Songkhla",
    "postcode": "90260",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -324,6 +344,7 @@
    "province": "Pathum Thani",
    "postcode": "12110",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -332,6 +353,7 @@
    "province": "Chiang Mai",
    "postcode": "50170",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "offgrid-farm-one-string",
     "monthly-report-oct2026-soliscloud-plants"
    ],
@@ -341,6 +363,7 @@
    "province": "Lamphun",
    "postcode": "51000",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -349,6 +372,7 @@
    "province": "Lamphun",
    "postcode": "51000",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -357,6 +381,7 @@
    "province": "Lampang",
    "postcode": "52000",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -365,6 +390,7 @@
    "province": "Lampang",
    "postcode": "52100",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -373,6 +399,7 @@
    "province": "Chiang Rai",
    "postcode": "57110",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -381,6 +408,7 @@
    "province": "Chiang Rai",
    "postcode": "57110",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -389,7 +417,16 @@
    "province": "Chiang Rai",
    "postcode": "57130",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
+   ],
+   "jobs": []
+  },
+  "SH-57180-16-01": {
+   "province": "Chiang Rai",
+   "postcode": "57180",
+   "reports": [
+    "monthly-report-nov2026-soliscloud-plants"
    ],
    "jobs": []
   },
@@ -397,6 +434,7 @@
    "province": "Tak",
    "postcode": "63110",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -405,6 +443,7 @@
    "province": "Phetchabun",
    "postcode": "67140",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -413,6 +452,7 @@
    "province": "Samut Songkhram",
    "postcode": "75000",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -421,6 +461,7 @@
    "province": "Krabi",
    "postcode": "81000",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -429,7 +470,16 @@
    "province": "Krabi",
    "postcode": "81120",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
+   ],
+   "jobs": []
+  },
+  "SH-83130-10-01": {
+   "province": "Phuket",
+   "postcode": "83130",
+   "reports": [
+    "monthly-report-nov2026-soliscloud-plants"
    ],
    "jobs": []
   },
@@ -437,6 +487,7 @@
    "province": "Surat Thani",
    "postcode": "84320",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-ac-coupled-inverter-stopped",
     "monthly-report-oct2026-soliscloud-plants"
    ],
@@ -446,6 +497,7 @@
    "province": "Songkhla",
    "postcode": "90110",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -454,7 +506,16 @@
    "province": "Songkhla",
    "postcode": "90110",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
+   ],
+   "jobs": []
+  },
+  "SH-90110-10-02": {
+   "province": "Songkhla",
+   "postcode": "90110",
+   "reports": [
+    "monthly-report-nov2026-soliscloud-plants"
    ],
    "jobs": []
   },
@@ -462,6 +523,7 @@
    "province": "Songkhla",
    "postcode": "90110",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -470,6 +532,7 @@
    "province": "Songkhla",
    "postcode": "90110",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -478,6 +541,7 @@
    "province": "Songkhla",
    "postcode": "90110",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -486,6 +550,7 @@
    "province": "Songkhla",
    "postcode": "90110",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -494,6 +559,7 @@
    "province": "Songkhla",
    "postcode": "90250",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -502,6 +568,7 @@
    "province": "Songkhla",
    "postcode": "90280",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []
@@ -510,7 +577,24 @@
    "province": "Trang",
    "postcode": "92000",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
+   ],
+   "jobs": []
+  },
+  "SH-92000-10-02": {
+   "province": "Trang",
+   "postcode": "92000",
+   "reports": [
+    "monthly-report-nov2026-soliscloud-plants"
+   ],
+   "jobs": []
+  },
+  "SH-92000-10-03": {
+   "province": "Trang",
+   "postcode": "92000",
+   "reports": [
+    "monthly-report-nov2026-soliscloud-plants"
    ],
    "jobs": []
   },
@@ -518,6 +602,7 @@
    "province": "Trang",
    "postcode": "92180",
    "reports": [
+    "monthly-report-nov2026-soliscloud-plants",
     "monthly-report-oct2026-soliscloud-plants"
    ],
    "jobs": []

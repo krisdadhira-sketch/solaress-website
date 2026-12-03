@@ -8,12 +8,14 @@
   installed by Green Power Solar Cell, an affiliate of Songkla Solar Cell (credited on the page, 3 Dec 2026)
   -> /songkhla-farm.html, /th/songkhla-farm.html
 Cards are inserted so the grid stays largest to smallest; a card links to its page (optional 5th field in the P list).
+Hidden plant data: each page carries <script type="application/json" id="plant-meta"> with the plant code, postcode,
+province and area (not displayed), for matching installers to nearby plants later.
 Public rules: no customer name, no prices, approximate location only (GPS/date stamp cropped from source photos).
 Photos: images/project-<slug>-<name>_Rev01_20261202.jpg, watermarked from <SRC>/1..n.jpg if present
 (watermark() from tools/plant_design_page.py); the grid card uses images/project-<slug>.jpg.
 Idempotent. Run: python3 tools/project_pages_dec02.py, then tools/analytics_tag.py, tools/accessibility.py,
 tools/site_search.py, tools/build_share.py"""
-import os, re, shutil, sys
+import json, os, re, shutil, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -33,6 +35,7 @@ PCSS = """<style id="hs-css">
 """
 
 HOMESTAY = dict(
+ plant=dict(code="SH-57180-16-01", postcode="57180", province="Chiang Rai", area="Mae Suai", platform="SolisCloud"),
  slug="homestay-chiangrai", src=os.environ.get("HOMESTAY_SRC", "/home/claude/homestay_src"), before='["13 kWp',
  names=["aerial", "building", "equipment-wall", "battery-room", "equipment-wall-wide", "earth-test"],
  sizes={"aerial": (1600, 1200), "building": (1600, 649), "equipment-wall": (1110, 1474), "battery-room": (960, 1706),
@@ -94,6 +97,7 @@ HOMESTAY = dict(
   card=("15.6 kWp ออฟกริด + 64 kWh", "โฮมสเตย์ในเชียงราย", "แม่สรวย เชียงราย")))
 
 HATYAI = dict(
+ plant=dict(code="SH-90110-10-02", postcode="90110", province="Songkhla", area="Khlong Hae, Hat Yai", platform="SolisCloud"),
  slug="hatyai-residential", src=os.environ.get("HATYAI_SRC", "/home/claude/hatyai_src"), before='["8 kWp","Muangpong',
  names=["roof-top", "roof-wide", "house", "roof-arrays", "roof-angle"],
  sizes={n: (1600, 1200) for n in ["roof-top", "roof-wide", "house", "roof-arrays", "roof-angle"]},
@@ -151,6 +155,7 @@ HATYAI = dict(
 
 FN = ["site-front", "site-oblique", "site-overhead", "roof-rows", "roof-top", "roof-top-2", "roof-oblique", "roof-close"]
 FARM = dict(
+ plant=dict(code="", postcode="", province="Songkhla", area="", platform="", installer="Green Power Solar Cell"),  # postcode to add
  slug="songkhla-farm", src=os.environ.get("FARM_SRC", "/home/claude/farm_src"), before=None,  # no size given: listed last
  names=FN, sizes={n: (1600, 1200) for n in FN},
  og="site-front", zh=("屋顶太阳能", "宋卡可持续农场", "泰国宋卡府"),
@@ -264,7 +269,10 @@ def build(p, lang):
     head = head.replace("</head>", SVC_CSS + GAL_CSS + PCSS + "</head>", 1)
     head = re.sub(r'<span class="langsw">.*?</span></nav>', lambda m: m.group(0).replace('/zh/quotation.html', f'/{slug}.html')
                   .replace('/th/quotation.html', f'/th/{slug}.html').replace('/quotation.html', f'/{slug}.html'), head, flags=re.S)
-    out.write_text(head + "<!--/mnav-->\n" + body(p, t) + "\n" + foot, encoding="utf-8")
+    # hidden plant data (not shown on the page) so installers can be matched by area later
+    meta = ('<script type="application/json" id="plant-meta">'
+            + json.dumps(dict(p.get("plant", {}), project=slug), ensure_ascii=False) + "</script>\n")
+    out.write_text(head + "<!--/mnav-->\n" + body(p, t) + "\n" + meta + foot, encoding="utf-8")
     print("wrote", out.relative_to(ROOT))
 
 

@@ -1,0 +1,113 @@
+# -*- coding: utf-8 -*-
+"""3 Dec 2026: "Newly published" list at the top of the News page (EN /news.html, TH /th/news.html).
+Kris could not find newly published stories, so the News page now opens with the latest items from across the
+site, each with its date, a one-line description and a link:
+- the newest news articles, read from the page itself (eyebrow date, headline, first sentence of the lede);
+- new public pages from elsewhere on the site, listed in SITE below (projects, partners, ongoing projects).
+Admin-only pages (Monthly Report, Plants) are never listed here.
+Re-run after publishing anything new (add public non-news pages to SITE). Idempotent: replaces the block between
+<!--latest--> and <!--/latest-->. Run: python3 tools/news_latest.py, then tools/site_search.py"""
+import re
+from datetime import date
+from html import unescape
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SHOW = 10
+
+# Public pages published outside the news feed: (date, en title, en text, en link, th title, th text, th link)
+SITE = [
+ (date(2026, 12, 3), "New project: Homestay in Chiangrai, a 100% off-grid resort",
+  "15.6 kWp of solar, a 16 kW inverter and 64 kWh of batteries power four guest houses with no grid at all.", "/homestay-chiangrai.html",
+  "ผลงานใหม่: โฮมสเตย์ในเชียงราย รีสอร์ตออฟกริด 100%",
+  "แผงโซลาร์ 15.6 kWp อินเวอร์เตอร์ 16 kW และแบตเตอรี่ 64 kWh จ่ายไฟให้บ้านพัก 4 หลัง โดยไม่ต่อไฟ กฟภ. เลย", "/th/homestay-chiangrai.html"),
+ (date(2026, 12, 3), "New project: Residential Solar Roof in Hadyai, 10 kWp",
+  "Two arrays fitted to a busy hip tile roof on a family home in Hat Yai, Songkhla.", "/hatyai-residential.html",
+  "ผลงานใหม่: โซลาร์รูฟบ้านพักอาศัย หาดใหญ่ 10 kWp",
+  "แผง 2 ชุดบนหลังคากระเบื้องทรงปั้นหยาของบ้านพักอาศัยที่หาดใหญ่ สงขลา", "/th/hatyai-residential.html"),
+ (date(2026, 12, 3), "New project: Sustainable Farm in Songkhla",
+  "Two long rows of panels on the farm's main building, so it makes its own power while it works.", "/songkhla-farm.html",
+  "ผลงานใหม่: ฟาร์มยั่งยืนในสงขลา",
+  "แผงโซลาร์ 2 แถวยาวบนอาคารหลักของฟาร์ม ผลิตไฟใช้เองในช่วงเวลาทำงาน", "/th/songkhla-farm.html"),
+ (date(2026, 12, 2), "Our new affiliated partner in water supply management",
+  "Elevated water towers and filter systems from our partner, with a solar-powered pump system from Solar ESS.", "/water-partner.html",
+  "พันธมิตรใหม่ด้านการจัดการน้ำประปา",
+  "หอถังสูงและระบบกรองน้ำจากพันธมิตร พร้อมระบบปั๊มน้ำพลังงานแสงอาทิตย์จาก Solar ESS", "/th/water-partner.html"),
+ (date(2026, 12, 2), "Ongoing projects: Chiang Rai off-grid homestay finished",
+  "Phase 2 (16 kW off-grid, 48 kWh) is handed over; the Mae Khao Tom off-grid resort and the Chonburi rooftop continue.", "/ongoing.html",
+  "โครงการที่กำลังดำเนินการ: โฮมสเตย์ออฟกริดในเชียงรายเสร็จแล้ว",
+  "เฟส 2 (ออฟกริด 16 kW แบตเตอรี่ 48 kWh) ส่งมอบแล้ว ส่วนรีสอร์ตออฟกริดแม่ข้าวต้มและหลังคาโซลาร์ที่ชลบุรียังดำเนินต่อ", "/th/ongoing.html"),
+]
+
+EN_M = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+TH_M = ["มกราคม", "กุมภาพันธ์", "มีนาคม", "เมษายน", "พฤษภาคม", "มิถุนายน", "กรกฎาคม", "สิงหาคม", "กันยายน", "ตุลาคม", "พฤศจิกายน", "ธันวาคม"]
+T = {
+ "en": dict(h="Newly published", sub="The latest stories, projects and pages on solaress.org.", read="Read →",
+            fmt=lambda d: f"{d.day} {EN_M[d.month - 1]} {d.year}", news="news.html"),
+ "th": dict(h="เผยแพร่ล่าสุด", sub="เรื่องราว ผลงาน และหน้าใหม่ล่าสุดบน solaress.org", read="อ่าน →",
+            fmt=lambda d: f"{d.day} {TH_M[d.month - 1]} {d.year + 543}", news="th/news.html"),
+}
+CSS = """<style id="nlatest-css">
+.nlatest{max-width:960px;margin:8px 0 48px;border:1.5px solid var(--line);border-top:5px solid var(--navy);background:var(--white);padding:20px 22px}
+.nlatest h2{font-size:clamp(22px,2.6vw,30px);margin:0}.nlatest .sub{color:var(--mute);margin:4px 0 12px}
+.nlatest ol{list-style:none;margin:0;padding:0}
+.nlatest li{display:grid;grid-template-columns:150px 1fr;gap:4px 16px;padding:12px 0;border-top:1px solid var(--line)}
+.nlatest time{color:var(--mute);font-size:14px;padding-top:2px}
+.nlatest a{font-weight:700;color:inherit}.nlatest p{margin:2px 0 0;font-size:15px;color:var(--mute)}
+@media(max-width:640px){.nlatest li{grid-template-columns:1fr}}
+</style>
+"""
+
+
+def parse_date(txt, lang):
+    months = EN_M if lang == "en" else TH_M
+    m = re.match(r"\s*(\d{1,2})\s+(\S+)\s+(\d{4})", txt)
+    if not m or m.group(2) not in months:
+        return None
+    y = int(m.group(3)) - (543 if lang == "th" else 0)
+    return date(y, months.index(m.group(2)) + 1, int(m.group(1)))
+
+
+def first_sentence(html_text, limit=170):
+    t = unescape(re.sub(r"<[^>]+>", "", html_text)).strip()
+    m = re.match(r"(.+?[.!?])(\s|$)", t)
+    s = m.group(1) if m else t
+    if len(s) > limit:
+        s = s[:limit].rsplit(" ", 1)[0] + "…"
+    return s
+
+
+def build(lang):
+    t = T[lang]
+    f = ROOT / t["news"]
+    s = f.read_text(encoding="utf-8")
+    items = []
+    page = "/" + t["news"]
+    for m in re.finditer(r'<article id="([^"]+)"[^>]*>\s*<p class="eyebrow">([^<]*)</p>\s*<h2[^>]*>(.*?)</h2>\s*'
+                         r'(?:<p class="lede"[^>]*>(.*?)</p>)?', s, re.S):
+        d = parse_date(m.group(2), lang)
+        if d:
+            title = unescape(re.sub(r"<[^>]+>", "", m.group(3))).strip()
+            items.append((d, 1, title, first_sentence(m.group(4) or ""), f"{page}#{m.group(1)}"))
+    for d, et, ex, el, tt, tx, tl in SITE:
+        items.append((d, 0, et if lang == "en" else tt, ex if lang == "en" else tx, el if lang == "en" else tl))
+    items = sorted(items, key=lambda x: x[0], reverse=True)[:SHOW]  # newest first; stable, so same-day order is kept
+    lis = "".join(f'<li><time datetime="{d.isoformat()}">{t["fmt"](d)}</time><div><a href="{link}">{title}</a>'
+                  f'{f"<p>{desc}</p>" if desc else ""}</div></li>' for d, _, title, desc, link in items)
+    block = (f'<!--latest--><section class="nlatest" id="latest" aria-labelledby="latest-h"><h2 id="latest-h">{t["h"]}</h2>'
+             f'<p class="sub">{t["sub"]}</p><ol>{lis}</ol></section><!--/latest-->\n')
+    s = re.sub(r"<!--latest-->.*?<!--/latest-->\n?", "", s, flags=re.S)
+    s = re.sub(r'<style id="nlatest-css">.*?</style>\n?', "", s, flags=re.S)
+    s = s.replace("</head>", CSS + "</head>", 1)
+    i = s.index('<nav class="ntopics"')
+    s = s[:i] + block + s[i:]
+    # hide the list while a topic filter is on (#topic-...), show it for "All news"
+    js = '<script id="nlatest-js">(function(){function f(){var e=document.getElementById("latest");if(e)e.style.display=location.hash.indexOf("#topic-")===0?"none":""}addEventListener("hashchange",f);f()})();</script>\n'
+    s = re.sub(r'<script id="nlatest-js">.*?</script>\n?', "", s, flags=re.S)
+    s = s.replace('<script id="ntopics-js">', js + '<script id="ntopics-js">', 1)
+    f.write_text(s, encoding="utf-8")
+    print(f"{t['news']}: {len(items)} latest items")
+
+
+if __name__ == "__main__":
+    build("en"); build("th")

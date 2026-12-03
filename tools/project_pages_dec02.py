@@ -4,7 +4,8 @@
   -> /homestay-chiangrai.html, /th/homestay-chiangrai.html
 - "Residential Solar Roof in Hadyai": 10 kWp on a home roof in Hat Yai, Songkhla
   -> /hatyai-residential.html, /th/hatyai-residential.html
-- "Sustainable Farm in Songkhla": rooftop solar on a farm building (no size published, so listed last)
+- "Sustainable Farm in Songkhla": rooftop solar on a farm building (no size published, so listed last);
+  installed by Green Power Solar Cell, an affiliate of Songkla Solar Cell (credited on the page, 3 Dec 2026)
   -> /songkhla-farm.html, /th/songkhla-farm.html
 Cards are inserted so the grid stays largest to smallest; a card links to its page (optional 5th field in the P list).
 Public rules: no customer name, no prices, approximate location only (GPS/date stamp cropped from source photos).
@@ -155,13 +156,14 @@ FARM = dict(
  og="site-front", zh=("屋顶太阳能", "宋卡可持续农场", "泰国宋卡府"),
  en=dict(
   title="Sustainable Farm in Songkhla: rooftop solar | Solar ESS",
-  desc="Rooftop solar on the main building of a sustainable farm in Songkhla, southern Thailand, designed and installed by Solar ESS.",
+  desc="Rooftop solar on the main building of a sustainable farm in Songkhla, southern Thailand, installed by Green Power Solar Cell, an affiliate of Songkla Solar Cell.",
   eyebrow="Projects · Sustainable Farm in Songkhla", h1="A farm that grows<br>its own power.",
-  lede="A farm set among oil palm and rubber plantations in Songkhla, southern Thailand. We put two long rows of panels along the sunny side of its main building, "
-       "so the farm makes its own clean power right where it uses it, during the working day.",
+  lede="A farm set among oil palm and rubber plantations in Songkhla, southern Thailand. Two long rows of panels run along the sunny side of its main building, "
+       "so the farm makes its own clean power right where it uses it, during the working day. "
+       "<b>Installed by Green Power Solar Cell</b>, an affiliate of Songkla Solar Cell and part of our partner network in the south.",
   call="Call us", go="See the photos ↓",
   facts=[("Rooftop", "Two long rows of panels on the main farm building"), ("Metal sheet", "Rails clamped to the roof seams, no extra roof load on the ground"),
-         ("Daytime use", "Solar power is used on site while the farm works"), ("Songkhla", "Southern Thailand")],
+         ("Daytime use", "Solar power is used on site while the farm works"), ("Installed by", "Green Power Solar Cell, an affiliate of Songkla Solar Cell")],
   fh="The system", fsub="A big, open roof facing the sun: the best place for a farm's power plant.",
   gh="The farm from the air", gsub="Drone photos after installation. Click a picture to open it full size.",
   caps=[("The farm and its surroundings", "The solar building in the middle of the farm, with plantations all around."),
@@ -176,20 +178,21 @@ FARM = dict(
   steps=["The panels make most of their power from late morning to mid-afternoon, when the farm is busiest.",
          "That power is used on site first, so less is bought from the grid during the working day.",
          "Running pumps, cooling and other big loads in the daytime raises the savings.",
-         "We follow the plant online and check its production, so problems are seen early."],
+         "Production can be followed online, so any drop is seen early and fixed quickly."],
   ch="Thinking about solar for your farm or factory?",
-  cp="Send us your electricity bill and a photo of your roof. We design the plant for your roof and your loads, and build it turnkey anywhere in Thailand.",
+  cp="Send us your electricity bill and a photo of your roof. Together with partners such as Green Power Solar Cell, we design the plant for your roof and your loads, and build it turnkey anywhere in Thailand.",
   cbtn="Book a free consultation", cform="/#consult",
   card=("Rooftop solar", "Sustainable Farm in Songkhla", "Songkhla, Thailand")),
  th=dict(
   title="ฟาร์มยั่งยืนในสงขลา: โซลาร์รูฟท็อป | Solar ESS",
-  desc="โซลาร์รูฟท็อปบนอาคารหลักของฟาร์มยั่งยืนในจังหวัดสงขลา ภาคใต้ ออกแบบและติดตั้งโดย Solar ESS",
+  desc="โซลาร์รูฟท็อปบนอาคารหลักของฟาร์มยั่งยืนในจังหวัดสงขลา ภาคใต้ ติดตั้งโดย Green Power Solar Cell บริษัทในเครือ Songkla Solar Cell",
   eyebrow="ผลงาน · ฟาร์มยั่งยืนในสงขลา", h1="ฟาร์มที่ผลิต<br>ไฟฟ้าใช้เอง",
-  lede="ฟาร์มท่ามกลางสวนปาล์มและสวนยางในจังหวัดสงขลา ภาคใต้ เราติดตั้งแผงโซลาร์ 2 แถวยาวตลอดด้านที่รับแดดของอาคารหลัก "
-       "ฟาร์มจึงผลิตไฟสะอาดใช้เองตรงจุดที่ใช้งาน ในช่วงเวลาทำงาน",
+  lede="ฟาร์มท่ามกลางสวนปาล์มและสวนยางในจังหวัดสงขลา ภาคใต้ แผงโซลาร์ 2 แถวยาวติดตั้งตลอดด้านที่รับแดดของอาคารหลัก "
+       "ฟาร์มจึงผลิตไฟสะอาดใช้เองตรงจุดที่ใช้งาน ในช่วงเวลาทำงาน "
+       "<b>ติดตั้งโดย Green Power Solar Cell</b> บริษัทในเครือ Songkla Solar Cell และพันธมิตรในเครือข่ายของเราในภาคใต้",
   call="โทรหาเรา", go="ดูภาพผลงาน ↓",
   facts=[("รูฟท็อป", "แผง 2 แถวยาวบนอาคารหลักของฟาร์ม"), ("หลังคาเมทัลชีท", "รางยึดกับลอนหลังคา ไม่ต้องใช้พื้นที่บนดิน"),
-         ("ใช้ไฟกลางวัน", "ใช้ไฟโซลาร์ในฟาร์มขณะทำงาน"), ("สงขลา", "ภาคใต้ของประเทศไทย")],
+         ("ใช้ไฟกลางวัน", "ใช้ไฟโซลาร์ในฟาร์มขณะทำงาน"), ("ติดตั้งโดย", "Green Power Solar Cell บริษัทในเครือ Songkla Solar Cell")],
   fh="ระบบที่ติดตั้ง", fsub="หลังคากว้างที่หันรับแดด คือที่ที่ดีที่สุดสำหรับโรงไฟฟ้าของฟาร์ม",
   gh="ฟาร์มจากมุมสูง", gsub="ภาพจากโดรนหลังติดตั้งเสร็จ คลิกที่ภาพเพื่อเปิดขนาดเต็ม",
   caps=[("ฟาร์มและพื้นที่โดยรอบ", "อาคารโซลาร์อยู่กลางฟาร์ม ล้อมรอบด้วยสวนปาล์มและสวนยาง"),
@@ -204,9 +207,9 @@ FARM = dict(
   steps=["แผงผลิตไฟได้มากที่สุดช่วงสายถึงบ่าย ซึ่งเป็นช่วงที่ฟาร์มทำงานมากที่สุด",
          "ฟาร์มใช้ไฟจากโซลาร์ก่อน จึงซื้อไฟจาก กฟภ. น้อยลงในช่วงทำงาน",
          "ใช้ปั๊มน้ำ ระบบทำความเย็น และโหลดใหญ่อื่น ๆ ช่วงกลางวัน จะยิ่งประหยัดมากขึ้น",
-         "เราติดตามระบบออนไลน์และตรวจการผลิตไฟ เพื่อพบปัญหาได้เร็ว"],
+         "ติดตามการผลิตไฟได้ทางออนไลน์ เมื่อการผลิตลดลงจึงพบและแก้ไขได้เร็ว"],
   ch="กำลังคิดติดโซลาร์ที่ฟาร์มหรือโรงงานอยู่ใช่ไหม?",
-  cp="ส่งบิลค่าไฟและภาพหลังคามาให้เรา เราออกแบบระบบตามหลังคาและโหลดของคุณ และติดตั้งแบบครบวงจรได้ทั่วประเทศไทย",
+  cp="ส่งบิลค่าไฟและภาพหลังคามาให้เรา เราร่วมกับพันธมิตรอย่าง Green Power Solar Cell ออกแบบระบบตามหลังคาและโหลดของคุณ และติดตั้งแบบครบวงจรได้ทั่วประเทศไทย",
   cbtn="ขอคำปรึกษาฟรี", cform="/th/#consult",
   card=("โซลาร์รูฟท็อป", "ฟาร์มยั่งยืนในสงขลา", "สงขลา ประเทศไทย")))
 

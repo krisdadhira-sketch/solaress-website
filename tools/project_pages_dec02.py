@@ -13,6 +13,7 @@ province and area (not displayed), for matching installers to nearby plants late
 Public rules: no customer name, no prices, approximate location only (GPS/date stamp cropped from source photos).
 Photos: images/project-<slug>-<name>_Rev01_20261202.jpg, watermarked from <SRC>/1..n.jpg if present
 (watermark() from tools/plant_design_page.py); the grid card uses images/project-<slug>.jpg.
+The Songkhla farm photos are published without the watermark (_Rev02_20261203), as Kris asked on 3 Dec 2026.
 Idempotent. Run: python3 tools/project_pages_dec02.py, then tools/analytics_tag.py, tools/accessibility.py,
 tools/site_search.py, tools/build_share.py"""
 import json, os, re, shutil, sys
@@ -156,6 +157,7 @@ HATYAI = dict(
 FN = ["site-front", "site-oblique", "site-overhead", "roof-rows", "roof-top", "roof-top-2", "roof-oblique", "roof-close"]
 FARM = dict(
  plant=dict(code="", postcode="", province="Songkhla", area="", platform="", installer="Green Power Solar Cell"),  # postcode to add
+ watermark=False, suf="_Rev02_20261203.jpg",  # 3 Dec 2026: Kris asked for no watermark (photos of a partner's install)
  slug="songkhla-farm", src=os.environ.get("FARM_SRC", "/home/claude/farm_src"), before=None,  # no size given: listed last
  names=FN, sizes={n: (1600, 1200) for n in FN},
  og="site-front", zh=("屋顶太阳能", "宋卡可持续农场", "泰国宋卡府"),
@@ -221,8 +223,18 @@ FARM = dict(
 PROJECTS = [HOMESTAY, HATYAI, FARM]
 
 
+def plain(src, dst):
+    """Same size and quality as watermark(), without the Solar ESS mark."""
+    from PIL import Image
+    im = Image.open(src).convert("RGB")
+    w, h = im.size
+    if w > 1600:
+        im = im.resize((1600, round(h * 1600 / w)), Image.LANCZOS)
+    im.save(dst, "JPEG", quality=85, optimize=True, progressive=True)
+
+
 def img(p, n):
-    return f"/images/project-{p['slug']}-{n}{SUF}"
+    return f"/images/project-{p['slug']}-{n}{p.get('suf', SUF)}"
 
 
 def body(p, t):
@@ -313,7 +325,7 @@ if __name__ == "__main__":
             for i, n in enumerate(p["names"]):
                 f = src / f"{i + 1}.jpg"
                 if f.exists():
-                    watermark(f, ROOT / "images" / f"project-{p['slug']}-{n}{SUF}")
+                    (watermark if p.get("watermark", True) else plain)(f, ROOT / img(p, n).lstrip("/"))
             shutil.copy(ROOT / img(p, p["og"]).lstrip("/"), ROOT / "images" / f"project-{p['slug']}.jpg")
         build(p, "en"); build(p, "th")
         grid("index.html", p, p["en"]["card"], f"/{p['slug']}.html")

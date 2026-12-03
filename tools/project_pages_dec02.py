@@ -2,7 +2,7 @@
 """2 Dec 2026: three new projects, each with its own page and a card in the home-page project grid (EN/TH/ZH):
 - "Homestay in Chiangrai": 100% off-grid resort, Mae Suai area, Chiang Rai (15.6 kWp, Solis 16 kW, 64 kWh)
   -> /homestay-chiangrai.html, /th/homestay-chiangrai.html
-- "Residential Solar Roof in Hadyai": 10 kWp on a home roof in Hat Yai, Songkhla
+- "Residential Solar Roof in Hadyai": 7.8 kWp + 16 kWh on a home roof in Hat Yai, Songkhla (installed by GPSS)
   -> /hatyai-residential.html, /th/hatyai-residential.html
 - "Sustainable Farm in Songkhla": rooftop solar on a farm building (no size published, so listed last);
   installed by GPSS (Green Power Solar Cell System Co., Ltd.) and Songkla Solar Cell (credited as installers, 3 Dec 2026)
@@ -98,20 +98,24 @@ HOMESTAY = dict(
   card=("15.6 kWp ออฟกริด + 64 kWh", "โฮมสเตย์ในเชียงราย", "แม่สรวย เชียงราย")))
 
 HATYAI = dict(
- plant=dict(code="SH-90110-10-02", postcode="90110", province="Songkhla", area="Khlong Hae, Hat Yai", platform="SolisCloud"),
- slug="hatyai-residential", src=os.environ.get("HATYAI_SRC", "/home/claude/hatyai_src"), before='["8 kWp","Muangpong',
+ plant=dict(code="SH-90110-10-02", postcode="90110", province="Songkhla", area="Khlong Hae, Hat Yai", platform="SolisCloud",
+            installer="GPSS (Green Power Solar Cell System Co., Ltd.)"),
+ slug="hatyai-residential", src=os.environ.get("HATYAI_SRC", "/home/claude/hatyai_src"), before='["5.0 kWp',
  names=["roof-top", "roof-wide", "house", "roof-arrays", "roof-angle"],
  sizes={n: (1600, 1200) for n in ["roof-top", "roof-wide", "house", "roof-arrays", "roof-angle"]},
- og="house", zh=("10 kWp", "合艾住宅屋顶太阳能", "泰国宋卡府合艾"),
+ # 3 Dec 2026: size corrected from "10 kWp" to the as-built 7.8 kWp (12 panels) + 10 kW inverter + 16 kWh battery
+ # (SolisCloud plant SH-90110-10-02); installer GPSS credited, as Kris asked.
+ og="house", zh=("7.8 kWp + 16 kWh", "合艾住宅屋顶太阳能", "泰国宋卡府合艾"),
  en=dict(
-  title="Residential Solar Roof in Hadyai, Songkhla: 10 kWp | Solar ESS",
-  desc="A 10 kWp residential solar roof in Hat Yai, Songkhla: two arrays fitted to a hip tile roof, designed and installed by Solar ESS.",
-  eyebrow="Projects · Residential Solar Roof in Hadyai", h1="10 kWp on a<br>family home in Hat Yai.",
-  lede="A two-storey family home in Hat Yai, Songkhla, with a busy hip tile roof. We split the panels into two arrays on the faces with the best sun, "
-       "kept them clear of ridges and valleys, and ran the cables in conduit to the equipment. A clean, tidy roof that pays the family back every month.",
+  title="Residential Solar Roof in Hadyai, Songkhla: 7.8 kWp with battery | Solar ESS",
+  desc="A 7.8 kWp hybrid solar roof with a 16 kWh battery on a family home in Hat Yai, Songkhla, installed by GPSS (Green Power Solar Cell System Co., Ltd.).",
+  eyebrow="Projects · Residential Solar Roof in Hadyai", h1="7.8 kWp and a battery<br>on a family home in Hat Yai.",
+  lede="A two-storey family home in Hat Yai, Songkhla, with a busy hip tile roof. Twelve panels sit in two arrays, one on the east roof and one on the west, "
+       "clear of the ridges and valleys, with the cables run in conduit to the equipment. A 10 kW hybrid inverter and a 16 kWh battery keep solar power for the evening. "
+       "<b>Installed by GPSS (Green Power Solar Cell System Co., Ltd.)</b>, a partner in our network in the south.",
   call="Call us", go="See the photos ↓",
-  facts=[("10 kWp", "Solar panels on the home roof"), ("2 arrays", "On two roof faces, sized to the space between ridges"),
-         ("Tile roof", "Tile hooks and rails, no drilling through the tiles"), ("Hat Yai", "Songkhla, southern Thailand")],
+  facts=[("7.8 kWp", "12 solar panels in two arrays, east and west roofs"), ("10 kW", "Solis single-phase hybrid inverter"),
+         ("16 kWh", "Battery storage for the evening and night"), ("Installer", "GPSS (Green Power Solar Cell System Co., Ltd.)")],
   fh="The system", fsub="A home roof with many hips and valleys: the layout follows the roof, not the other way round.",
   gh="The roof from above", gsub="Drone photos after installation. Click a picture to open it full size.",
   caps=[("Two arrays, two roof faces", "Each array sits on its own roof face, set back from the ridges, hips and valleys so rain runs off freely and the tiles stay easy to service."),
@@ -121,22 +125,23 @@ HATYAI = dict(
         ("From another angle", "The two arrays and the cable route seen together, with the garden and the back roof below.")],
   hh="How it works for the family",
   steps=["The panels make most of their power from late morning to mid-afternoon.",
-         "The house uses that solar power first, so less is bought from the grid during the day.",
-         "Running the washing machine, water pump and air-conditioners in the daytime raises the savings.",
-         "We follow the plant online and check its production, so problems are seen early."],
+         "The house uses that solar power first, and what is left charges the 16 kWh battery.",
+         "In the evening the battery runs the house, so less is bought from the grid.",
+         "Production and battery level can be followed online, so problems are seen early."],
   ch="Thinking about solar for your home?",
-  cp="Send us your electricity bill and a few photos of your roof. We design the layout for your roof and install it turnkey anywhere in Thailand.",
+  cp="Send us your electricity bill and a few photos of your roof. Together with partners such as GPSS, we design the layout for your roof and install it turnkey anywhere in Thailand.",
   cbtn="Book a free consultation", cform="/#consult",
-  card=("10 kWp", "Residential Solar Roof in Hadyai", "Hat Yai, Songkhla")),
+  card=("7.8 kWp + 16 kWh", "Residential Solar Roof in Hadyai", "Hat Yai, Songkhla")),
  th=dict(
-  title="โซลาร์รูฟบ้านพักอาศัย หาดใหญ่ สงขลา: 10 kWp | Solar ESS",
-  desc="โซลาร์รูฟบ้านพักอาศัย 10 kWp ที่หาดใหญ่ สงขลา: แผง 2 ชุดบนหลังคากระเบื้องทรงปั้นหยา ออกแบบและติดตั้งโดย Solar ESS",
-  eyebrow="ผลงาน · โซลาร์รูฟบ้านพักอาศัย หาดใหญ่", h1="10 kWp บนหลังคา<br>บ้านพักอาศัยที่หาดใหญ่",
-  lede="บ้านสองชั้นที่หาดใหญ่ จังหวัดสงขลา หลังคากระเบื้องทรงปั้นหยาที่มีหลายสัน เราแบ่งแผงเป็น 2 ชุดบนด้านหลังคาที่รับแดดดีที่สุด "
-       "เว้นระยะจากสันและรางน้ำหลังคา และเดินสายในท่อไปยังอุปกรณ์ ได้หลังคาที่เรียบร้อยและช่วยลดค่าไฟได้ทุกเดือน",
+  title="โซลาร์รูฟบ้านพักอาศัย หาดใหญ่ สงขลา: 7.8 kWp พร้อมแบตเตอรี่ | Solar ESS",
+  desc="โซลาร์รูฟไฮบริด 7.8 kWp พร้อมแบตเตอรี่ 16 kWh บนบ้านพักอาศัยที่หาดใหญ่ สงขลา ติดตั้งโดย GPSS (Green Power Solar Cell System Co., Ltd.)",
+  eyebrow="ผลงาน · โซลาร์รูฟบ้านพักอาศัย หาดใหญ่", h1="7.8 kWp พร้อมแบตเตอรี่<br>บนบ้านพักอาศัยที่หาดใหญ่",
+  lede="บ้านสองชั้นที่หาดใหญ่ จังหวัดสงขลา หลังคากระเบื้องทรงปั้นหยาที่มีหลายสัน แผง 12 แผงแบ่งเป็น 2 ชุด บนหลังคาด้านตะวันออกและด้านตะวันตก "
+       "เว้นระยะจากสันและรางน้ำหลังคา และเดินสายในท่อไปยังอุปกรณ์ อินเวอร์เตอร์ไฮบริด 10 kW กับแบตเตอรี่ 16 kWh เก็บไฟโซลาร์ไว้ใช้ตอนเย็น "
+       "<b>ติดตั้งโดย GPSS (Green Power Solar Cell System Co., Ltd.)</b> พันธมิตรในเครือข่ายของเราในภาคใต้",
   call="โทรหาเรา", go="ดูภาพผลงาน ↓",
-  facts=[("10 kWp", "แผงโซลาร์บนหลังคาบ้าน"), ("2 ชุดแผง", "บนหลังคา 2 ด้าน ตามพื้นที่ระหว่างสันหลังคา"),
-         ("หลังคากระเบื้อง", "ใช้ขอยึดกระเบื้องและราง ไม่เจาะทะลุกระเบื้อง"), ("หาดใหญ่", "จังหวัดสงขลา ภาคใต้")],
+  facts=[("7.8 kWp", "แผงโซลาร์ 12 แผง 2 ชุด หลังคาด้านตะวันออกและตะวันตก"), ("10 kW", "อินเวอร์เตอร์ไฮบริด Solis 1 เฟส"),
+         ("16 kWh", "แบตเตอรี่เก็บไฟไว้ใช้ตอนเย็นและกลางคืน"), ("ผู้ติดตั้ง", "GPSS (Green Power Solar Cell System Co., Ltd.)")],
   fh="ระบบที่ติดตั้ง", fsub="หลังคาบ้านที่มีหลายสันและรางน้ำ: วางแผงให้เข้ากับหลังคา ไม่ใช่ปรับหลังคาให้เข้ากับแผง",
   gh="หลังคาจากมุมสูง", gsub="ภาพจากโดรนหลังติดตั้งเสร็จ คลิกที่ภาพเพื่อเปิดขนาดเต็ม",
   caps=[("แผง 2 ชุด บนหลังคา 2 ด้าน", "แต่ละชุดอยู่บนหลังคาด้านของตัวเอง เว้นระยะจากสันหลังคาและรางน้ำ น้ำฝนไหลได้สะดวก และดูแลกระเบื้องได้ง่าย"),
@@ -146,13 +151,13 @@ HATYAI = dict(
         ("อีกมุมหนึ่ง", "เห็นแผงทั้ง 2 ชุดและแนวเดินสายพร้อมกัน กับสวนและหลังคาด้านหลัง")],
   hh="ระบบช่วยครอบครัวอย่างไร",
   steps=["แผงผลิตไฟได้มากที่สุดช่วงสายถึงบ่าย",
-         "บ้านใช้ไฟจากโซลาร์ก่อน จึงซื้อไฟจาก กฟภ. น้อยลงในช่วงกลางวัน",
-         "ใช้เครื่องซักผ้า ปั๊มน้ำ และแอร์ช่วงกลางวัน จะยิ่งประหยัดมากขึ้น",
-         "เราติดตามระบบออนไลน์และตรวจการผลิตไฟ เพื่อพบปัญหาได้เร็ว"],
+         "บ้านใช้ไฟจากโซลาร์ก่อน ส่วนที่เหลือชาร์จเข้าแบตเตอรี่ 16 kWh",
+         "ตอนเย็นแบตเตอรี่จ่ายไฟให้บ้าน จึงซื้อไฟจาก กฟภ. น้อยลง",
+         "ติดตามการผลิตไฟและระดับแบตเตอรี่ได้ทางออนไลน์ เพื่อพบปัญหาได้เร็ว"],
   ch="กำลังคิดติดโซลาร์ที่บ้านอยู่ใช่ไหม?",
-  cp="ส่งบิลค่าไฟและภาพหลังคาบ้านมาให้เรา เราออกแบบการวางแผงให้เข้ากับหลังคา และติดตั้งแบบครบวงจรได้ทั่วประเทศไทย",
+  cp="ส่งบิลค่าไฟและภาพหลังคาบ้านมาให้เรา เราร่วมกับพันธมิตรอย่าง GPSS ออกแบบการวางแผงให้เข้ากับหลังคา และติดตั้งแบบครบวงจรได้ทั่วประเทศไทย",
   cbtn="ขอคำปรึกษาฟรี", cform="/th/#consult",
-  card=("10 kWp", "โซลาร์รูฟบ้านพักอาศัย หาดใหญ่", "หาดใหญ่ สงขลา")))
+  card=("7.8 kWp + 16 kWh", "โซลาร์รูฟบ้านพักอาศัย หาดใหญ่", "หาดใหญ่ สงขลา")))
 
 FN = ["site-front", "site-oblique", "site-overhead", "roof-rows", "roof-top", "roof-top-2", "roof-oblique", "roof-close"]
 FARM = dict(

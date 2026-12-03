@@ -2,12 +2,12 @@
 Idempotent: content between <!--linefoot--> markers is replaced."""
 import pathlib, re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-TXT = {"en": ("Add us on LINE", "@441hmruu"), "th": ("เพิ่มเพื่อน LINE", "@441hmruu"), "zh": ("加我们 LINE 好友", "@441hmruu")}
+TXT = {"en": ("Add us on LINE", "SolarESS1"), "th": ("เพิ่มเพื่อน LINE", "SolarESS1"), "zh": ("加我们 LINE 好友", "SolarESS1")}
 def block(lang):
     t, i = TXT[lang]
-    return ('<!--linefoot--><a href="https://line.me/R/ti/p/@441hmruu" target="_blank" rel="noopener" '
+    return ('<!--linefoot--><a href="https://line.me/ti/p/~SolarESS1" target="_blank" rel="noopener" '
             'style="display:inline-flex;align-items:center;gap:10px;background:#fff;color:#0B1736;padding:6px 12px 6px 6px;border-radius:10px;text-decoration:none;opacity:1">'
-            '<img src="/images/line-oa-qr.png" alt="LINE QR @441hmruu" width="56" height="56" loading="lazy" style="display:block;border-radius:4px">'
+            '<img src="/images/line-qr-solaress1.png" alt="LINE QR SolarESS1" width="56" height="56" loading="lazy" style="display:block;border-radius:4px">'
             f'<span style="line-height:1.35"><b style="color:#06C755">LINE</b> {t}<br>{i}</span></a><!--/linefoot-->')
 n = 0
 for p in ROOT.rglob("*.html"):

@@ -5,7 +5,7 @@
 - "Residential Solar Roof in Hadyai": 10 kWp on a home roof in Hat Yai, Songkhla
   -> /hatyai-residential.html, /th/hatyai-residential.html
 - "Sustainable Farm in Songkhla": rooftop solar on a farm building (no size published, so listed last);
-  installed by GPSS (Green Power Solar Cell) and Songkla Solar Cell (credited as installers, 3 Dec 2026)
+  installed by GPSS (Green Power Solar Cell System Co., Ltd.) and Songkla Solar Cell (credited as installers, 3 Dec 2026)
   -> /songkhla-farm.html, /th/songkhla-farm.html
 Cards are inserted so the grid stays largest to smallest; a card links to its page (optional 5th field in the P list).
 Hidden plant data: each page carries <script type="application/json" id="plant-meta"> with the plant code, postcode,
@@ -156,21 +156,21 @@ HATYAI = dict(
 
 FN = ["site-front", "site-oblique", "site-overhead", "roof-rows", "roof-top", "roof-top-2", "roof-oblique", "roof-close"]
 FARM = dict(
- plant=dict(code="", postcode="", province="Songkhla", area="", platform="", installer="GPSS (Green Power Solar Cell) and Songkla Solar Cell"),  # postcode to add
+ plant=dict(code="", postcode="", province="Songkhla", area="", platform="", installer="GPSS (Green Power Solar Cell System Co., Ltd.) and Songkla Solar Cell"),  # postcode to add
  watermark=False, suf="_Rev02_20261203.jpg",  # 3 Dec 2026: Kris asked for no watermark (photos of a partner's install)
  slug="songkhla-farm", src=os.environ.get("FARM_SRC", "/home/claude/farm_src"), before=None,  # no size given: listed last
  names=FN, sizes={n: (1600, 1200) for n in FN},
  og="site-front", zh=("屋顶太阳能", "宋卡可持续农场", "泰国宋卡府"),
  en=dict(
   title="Sustainable Farm in Songkhla: rooftop solar | Solar ESS",
-  desc="Rooftop solar on the main building of a sustainable farm in Songkhla, southern Thailand, installed by GPSS (Green Power Solar Cell) and Songkla Solar Cell.",
+  desc="Rooftop solar on the main building of a sustainable farm in Songkhla, southern Thailand, installed by GPSS (Green Power Solar Cell System Co., Ltd.) and Songkla Solar Cell.",
   eyebrow="Projects · Sustainable Farm in Songkhla", h1="A farm that grows<br>its own power.",
   lede="A farm set among oil palm and rubber plantations in Songkhla, southern Thailand. Two long rows of panels run along the sunny side of its main building, "
        "so the farm makes its own clean power right where it uses it, during the working day. "
-       "<b>Installed by GPSS (Green Power Solar Cell) and Songkla Solar Cell</b>, partners in our network in the south.",
+       "<b>Installed by GPSS (Green Power Solar Cell System Co., Ltd.) and Songkla Solar Cell</b>, partners in our network in the south.",
   call="Call us", go="See the photos ↓",
   facts=[("Rooftop", "Two long rows of panels on the main farm building"), ("Metal sheet", "Rails clamped to the roof seams, no extra roof load on the ground"),
-         ("Daytime use", "Solar power is used on site while the farm works"), ("Installer", "GPSS (Green Power Solar Cell) and Songkla Solar Cell")],
+         ("Daytime use", "Solar power is used on site while the farm works"), ("Installer", "GPSS (Green Power Solar Cell System Co., Ltd.) and Songkla Solar Cell")],
   fh="The system", fsub="A big, open roof facing the sun: the best place for a farm's power plant.",
   gh="The farm from the air", gsub="Drone photos after installation. Click a picture to open it full size.",
   caps=[("The farm and its surroundings", "The solar building in the middle of the farm, with plantations all around."),
@@ -192,14 +192,14 @@ FARM = dict(
   card=("Rooftop solar", "Sustainable Farm in Songkhla", "Songkhla, Thailand")),
  th=dict(
   title="ฟาร์มยั่งยืนในสงขลา: โซลาร์รูฟท็อป | Solar ESS",
-  desc="โซลาร์รูฟท็อปบนอาคารหลักของฟาร์มยั่งยืนในจังหวัดสงขลา ภาคใต้ ติดตั้งโดย GPSS (Green Power Solar Cell) และ Songkla Solar Cell",
+  desc="โซลาร์รูฟท็อปบนอาคารหลักของฟาร์มยั่งยืนในจังหวัดสงขลา ภาคใต้ ติดตั้งโดย GPSS (Green Power Solar Cell System Co., Ltd.) และ Songkla Solar Cell",
   eyebrow="ผลงาน · ฟาร์มยั่งยืนในสงขลา", h1="ฟาร์มที่ผลิต<br>ไฟฟ้าใช้เอง",
   lede="ฟาร์มท่ามกลางสวนปาล์มและสวนยางในจังหวัดสงขลา ภาคใต้ แผงโซลาร์ 2 แถวยาวติดตั้งตลอดด้านที่รับแดดของอาคารหลัก "
        "ฟาร์มจึงผลิตไฟสะอาดใช้เองตรงจุดที่ใช้งาน ในช่วงเวลาทำงาน "
-       "<b>ติดตั้งโดย GPSS (Green Power Solar Cell) และ Songkla Solar Cell</b> พันธมิตรในเครือข่ายของเราในภาคใต้",
+       "<b>ติดตั้งโดย GPSS (Green Power Solar Cell System Co., Ltd.) และ Songkla Solar Cell</b> พันธมิตรในเครือข่ายของเราในภาคใต้",
   call="โทรหาเรา", go="ดูภาพผลงาน ↓",
   facts=[("รูฟท็อป", "แผง 2 แถวยาวบนอาคารหลักของฟาร์ม"), ("หลังคาเมทัลชีท", "รางยึดกับลอนหลังคา ไม่ต้องใช้พื้นที่บนดิน"),
-         ("ใช้ไฟกลางวัน", "ใช้ไฟโซลาร์ในฟาร์มขณะทำงาน"), ("ผู้ติดตั้ง", "GPSS (Green Power Solar Cell) และ Songkla Solar Cell")],
+         ("ใช้ไฟกลางวัน", "ใช้ไฟโซลาร์ในฟาร์มขณะทำงาน"), ("ผู้ติดตั้ง", "GPSS (Green Power Solar Cell System Co., Ltd.) และ Songkla Solar Cell")],
   fh="ระบบที่ติดตั้ง", fsub="หลังคากว้างที่หันรับแดด คือที่ที่ดีที่สุดสำหรับโรงไฟฟ้าของฟาร์ม",
   gh="ฟาร์มจากมุมสูง", gsub="ภาพจากโดรนหลังติดตั้งเสร็จ คลิกที่ภาพเพื่อเปิดขนาดเต็ม",
   caps=[("ฟาร์มและพื้นที่โดยรอบ", "อาคารโซลาร์อยู่กลางฟาร์ม ล้อมรอบด้วยสวนปาล์มและสวนยาง"),

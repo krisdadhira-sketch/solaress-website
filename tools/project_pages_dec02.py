@@ -4,15 +4,19 @@
   -> /homestay-chiangrai.html, /th/homestay-chiangrai.html
 - "Residential Solar Roof in Hadyai": 10 kWp on a home roof in Hat Yai, Songkhla
   -> /hatyai-residential.html, /th/hatyai-residential.html
-- "Sustainable Farm in Songkhla": rooftop solar on a farm building (no size published, so listed last)
+- "Sustainable Farm in Songkhla": rooftop solar on a farm building (no size published, so listed last);
+  installed by GPSS (Green Power Solar Cell) and Songkla Solar Cell (credited as installers, 3 Dec 2026)
   -> /songkhla-farm.html, /th/songkhla-farm.html
 Cards are inserted so the grid stays largest to smallest; a card links to its page (optional 5th field in the P list).
+Hidden plant data: each page carries <script type="application/json" id="plant-meta"> with the plant code, postcode,
+province and area (not displayed), for matching installers to nearby plants later.
 Public rules: no customer name, no prices, approximate location only (GPS/date stamp cropped from source photos).
 Photos: images/project-<slug>-<name>_Rev01_20261202.jpg, watermarked from <SRC>/1..n.jpg if present
 (watermark() from tools/plant_design_page.py); the grid card uses images/project-<slug>.jpg.
+The Songkhla farm photos are published without the watermark (_Rev02_20261203), as Kris asked on 3 Dec 2026.
 Idempotent. Run: python3 tools/project_pages_dec02.py, then tools/analytics_tag.py, tools/accessibility.py,
 tools/site_search.py, tools/build_share.py"""
-import os, re, shutil, sys
+import json, os, re, shutil, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -32,6 +36,7 @@ PCSS = """<style id="hs-css">
 """
 
 HOMESTAY = dict(
+ plant=dict(code="SH-57180-16-01", postcode="57180", province="Chiang Rai", area="Mae Suai", platform="SolisCloud"),
  slug="homestay-chiangrai", src=os.environ.get("HOMESTAY_SRC", "/home/claude/homestay_src"), before='["13 kWp',
  names=["aerial", "building", "equipment-wall", "battery-room", "equipment-wall-wide", "earth-test"],
  sizes={"aerial": (1600, 1200), "building": (1600, 649), "equipment-wall": (1110, 1474), "battery-room": (960, 1706),
@@ -93,6 +98,7 @@ HOMESTAY = dict(
   card=("15.6 kWp ออฟกริด + 64 kWh", "โฮมสเตย์ในเชียงราย", "แม่สรวย เชียงราย")))
 
 HATYAI = dict(
+ plant=dict(code="SH-90110-10-02", postcode="90110", province="Songkhla", area="Khlong Hae, Hat Yai", platform="SolisCloud"),
  slug="hatyai-residential", src=os.environ.get("HATYAI_SRC", "/home/claude/hatyai_src"), before='["8 kWp","Muangpong',
  names=["roof-top", "roof-wide", "house", "roof-arrays", "roof-angle"],
  sizes={n: (1600, 1200) for n in ["roof-top", "roof-wide", "house", "roof-arrays", "roof-angle"]},
@@ -150,18 +156,21 @@ HATYAI = dict(
 
 FN = ["site-front", "site-oblique", "site-overhead", "roof-rows", "roof-top", "roof-top-2", "roof-oblique", "roof-close"]
 FARM = dict(
+ plant=dict(code="", postcode="", province="Songkhla", area="", platform="", installer="GPSS (Green Power Solar Cell) and Songkla Solar Cell"),  # postcode to add
+ watermark=False, suf="_Rev02_20261203.jpg",  # 3 Dec 2026: Kris asked for no watermark (photos of a partner's install)
  slug="songkhla-farm", src=os.environ.get("FARM_SRC", "/home/claude/farm_src"), before=None,  # no size given: listed last
  names=FN, sizes={n: (1600, 1200) for n in FN},
  og="site-front", zh=("屋顶太阳能", "宋卡可持续农场", "泰国宋卡府"),
  en=dict(
   title="Sustainable Farm in Songkhla: rooftop solar | Solar ESS",
-  desc="Rooftop solar on the main building of a sustainable farm in Songkhla, southern Thailand, designed and installed by Solar ESS.",
+  desc="Rooftop solar on the main building of a sustainable farm in Songkhla, southern Thailand, installed by GPSS (Green Power Solar Cell) and Songkla Solar Cell.",
   eyebrow="Projects · Sustainable Farm in Songkhla", h1="A farm that grows<br>its own power.",
-  lede="A farm set among oil palm and rubber plantations in Songkhla, southern Thailand. We put two long rows of panels along the sunny side of its main building, "
-       "so the farm makes its own clean power right where it uses it, during the working day.",
+  lede="A farm set among oil palm and rubber plantations in Songkhla, southern Thailand. Two long rows of panels run along the sunny side of its main building, "
+       "so the farm makes its own clean power right where it uses it, during the working day. "
+       "<b>Installed by GPSS (Green Power Solar Cell) and Songkla Solar Cell</b>, partners in our network in the south.",
   call="Call us", go="See the photos ↓",
   facts=[("Rooftop", "Two long rows of panels on the main farm building"), ("Metal sheet", "Rails clamped to the roof seams, no extra roof load on the ground"),
-         ("Daytime use", "Solar power is used on site while the farm works"), ("Songkhla", "Southern Thailand")],
+         ("Daytime use", "Solar power is used on site while the farm works"), ("Installer", "GPSS (Green Power Solar Cell) and Songkla Solar Cell")],
   fh="The system", fsub="A big, open roof facing the sun: the best place for a farm's power plant.",
   gh="The farm from the air", gsub="Drone photos after installation. Click a picture to open it full size.",
   caps=[("The farm and its surroundings", "The solar building in the middle of the farm, with plantations all around."),
@@ -176,20 +185,21 @@ FARM = dict(
   steps=["The panels make most of their power from late morning to mid-afternoon, when the farm is busiest.",
          "That power is used on site first, so less is bought from the grid during the working day.",
          "Running pumps, cooling and other big loads in the daytime raises the savings.",
-         "We follow the plant online and check its production, so problems are seen early."],
+         "Production can be followed online, so any drop is seen early and fixed quickly."],
   ch="Thinking about solar for your farm or factory?",
-  cp="Send us your electricity bill and a photo of your roof. We design the plant for your roof and your loads, and build it turnkey anywhere in Thailand.",
+  cp="Send us your electricity bill and a photo of your roof. Together with partners such as GPSS and Songkla Solar Cell, we design the plant for your roof and your loads, and build it turnkey anywhere in Thailand.",
   cbtn="Book a free consultation", cform="/#consult",
   card=("Rooftop solar", "Sustainable Farm in Songkhla", "Songkhla, Thailand")),
  th=dict(
   title="ฟาร์มยั่งยืนในสงขลา: โซลาร์รูฟท็อป | Solar ESS",
-  desc="โซลาร์รูฟท็อปบนอาคารหลักของฟาร์มยั่งยืนในจังหวัดสงขลา ภาคใต้ ออกแบบและติดตั้งโดย Solar ESS",
+  desc="โซลาร์รูฟท็อปบนอาคารหลักของฟาร์มยั่งยืนในจังหวัดสงขลา ภาคใต้ ติดตั้งโดย GPSS (Green Power Solar Cell) และ Songkla Solar Cell",
   eyebrow="ผลงาน · ฟาร์มยั่งยืนในสงขลา", h1="ฟาร์มที่ผลิต<br>ไฟฟ้าใช้เอง",
-  lede="ฟาร์มท่ามกลางสวนปาล์มและสวนยางในจังหวัดสงขลา ภาคใต้ เราติดตั้งแผงโซลาร์ 2 แถวยาวตลอดด้านที่รับแดดของอาคารหลัก "
-       "ฟาร์มจึงผลิตไฟสะอาดใช้เองตรงจุดที่ใช้งาน ในช่วงเวลาทำงาน",
+  lede="ฟาร์มท่ามกลางสวนปาล์มและสวนยางในจังหวัดสงขลา ภาคใต้ แผงโซลาร์ 2 แถวยาวติดตั้งตลอดด้านที่รับแดดของอาคารหลัก "
+       "ฟาร์มจึงผลิตไฟสะอาดใช้เองตรงจุดที่ใช้งาน ในช่วงเวลาทำงาน "
+       "<b>ติดตั้งโดย GPSS (Green Power Solar Cell) และ Songkla Solar Cell</b> พันธมิตรในเครือข่ายของเราในภาคใต้",
   call="โทรหาเรา", go="ดูภาพผลงาน ↓",
   facts=[("รูฟท็อป", "แผง 2 แถวยาวบนอาคารหลักของฟาร์ม"), ("หลังคาเมทัลชีท", "รางยึดกับลอนหลังคา ไม่ต้องใช้พื้นที่บนดิน"),
-         ("ใช้ไฟกลางวัน", "ใช้ไฟโซลาร์ในฟาร์มขณะทำงาน"), ("สงขลา", "ภาคใต้ของประเทศไทย")],
+         ("ใช้ไฟกลางวัน", "ใช้ไฟโซลาร์ในฟาร์มขณะทำงาน"), ("ผู้ติดตั้ง", "GPSS (Green Power Solar Cell) และ Songkla Solar Cell")],
   fh="ระบบที่ติดตั้ง", fsub="หลังคากว้างที่หันรับแดด คือที่ที่ดีที่สุดสำหรับโรงไฟฟ้าของฟาร์ม",
   gh="ฟาร์มจากมุมสูง", gsub="ภาพจากโดรนหลังติดตั้งเสร็จ คลิกที่ภาพเพื่อเปิดขนาดเต็ม",
   caps=[("ฟาร์มและพื้นที่โดยรอบ", "อาคารโซลาร์อยู่กลางฟาร์ม ล้อมรอบด้วยสวนปาล์มและสวนยาง"),
@@ -204,17 +214,27 @@ FARM = dict(
   steps=["แผงผลิตไฟได้มากที่สุดช่วงสายถึงบ่าย ซึ่งเป็นช่วงที่ฟาร์มทำงานมากที่สุด",
          "ฟาร์มใช้ไฟจากโซลาร์ก่อน จึงซื้อไฟจาก กฟภ. น้อยลงในช่วงทำงาน",
          "ใช้ปั๊มน้ำ ระบบทำความเย็น และโหลดใหญ่อื่น ๆ ช่วงกลางวัน จะยิ่งประหยัดมากขึ้น",
-         "เราติดตามระบบออนไลน์และตรวจการผลิตไฟ เพื่อพบปัญหาได้เร็ว"],
+         "ติดตามการผลิตไฟได้ทางออนไลน์ เมื่อการผลิตลดลงจึงพบและแก้ไขได้เร็ว"],
   ch="กำลังคิดติดโซลาร์ที่ฟาร์มหรือโรงงานอยู่ใช่ไหม?",
-  cp="ส่งบิลค่าไฟและภาพหลังคามาให้เรา เราออกแบบระบบตามหลังคาและโหลดของคุณ และติดตั้งแบบครบวงจรได้ทั่วประเทศไทย",
+  cp="ส่งบิลค่าไฟและภาพหลังคามาให้เรา เราร่วมกับพันธมิตรอย่าง GPSS และ Songkla Solar Cell ออกแบบระบบตามหลังคาและโหลดของคุณ และติดตั้งแบบครบวงจรได้ทั่วประเทศไทย",
   cbtn="ขอคำปรึกษาฟรี", cform="/th/#consult",
   card=("โซลาร์รูฟท็อป", "ฟาร์มยั่งยืนในสงขลา", "สงขลา ประเทศไทย")))
 
 PROJECTS = [HOMESTAY, HATYAI, FARM]
 
 
+def plain(src, dst):
+    """Same size and quality as watermark(), without the Solar ESS mark."""
+    from PIL import Image
+    im = Image.open(src).convert("RGB")
+    w, h = im.size
+    if w > 1600:
+        im = im.resize((1600, round(h * 1600 / w)), Image.LANCZOS)
+    im.save(dst, "JPEG", quality=85, optimize=True, progressive=True)
+
+
 def img(p, n):
-    return f"/images/project-{p['slug']}-{n}{SUF}"
+    return f"/images/project-{p['slug']}-{n}{p.get('suf', SUF)}"
 
 
 def body(p, t):
@@ -261,7 +281,10 @@ def build(p, lang):
     head = head.replace("</head>", SVC_CSS + GAL_CSS + PCSS + "</head>", 1)
     head = re.sub(r'<span class="langsw">.*?</span></nav>', lambda m: m.group(0).replace('/zh/quotation.html', f'/{slug}.html')
                   .replace('/th/quotation.html', f'/th/{slug}.html').replace('/quotation.html', f'/{slug}.html'), head, flags=re.S)
-    out.write_text(head + "<!--/mnav-->\n" + body(p, t) + "\n" + foot, encoding="utf-8")
+    # hidden plant data (not shown on the page) so installers can be matched by area later
+    meta = ('<script type="application/json" id="plant-meta">'
+            + json.dumps(dict(p.get("plant", {}), project=slug), ensure_ascii=False) + "</script>\n")
+    out.write_text(head + "<!--/mnav-->\n" + body(p, t) + "\n" + meta + foot, encoding="utf-8")
     print("wrote", out.relative_to(ROOT))
 
 
@@ -302,7 +325,7 @@ if __name__ == "__main__":
             for i, n in enumerate(p["names"]):
                 f = src / f"{i + 1}.jpg"
                 if f.exists():
-                    watermark(f, ROOT / "images" / f"project-{p['slug']}-{n}{SUF}")
+                    (watermark if p.get("watermark", True) else plain)(f, ROOT / img(p, n).lstrip("/"))
             shutil.copy(ROOT / img(p, p["og"]).lstrip("/"), ROOT / "images" / f"project-{p['slug']}.jpg")
         build(p, "en"); build(p, "th")
         grid("index.html", p, p["en"]["card"], f"/{p['slug']}.html")

@@ -17,6 +17,22 @@ SHOW = 10
 
 # Public pages published outside the news feed: (date, en title, en text, en link, th title, th text, th link)
 SITE = [
+ (date(2026, 12, 4), "Technical note: a 39 kWp hybrid design with 64.4 kWh battery and whole-building backup",
+  "A design that covers a whole monthly power bill all year, with English and Thai summaries and a single-line diagram.", "/technical-notes.html#hybrid-39kwp-goodwe-20kw-64kwh-chiang-rai",
+  "ข้อมูลเทคนิค: ระบบไฮบริด 39 kWp แบตเตอรี่ 64.4 kWh สำรองไฟทั้งอาคาร",
+  "การออกแบบที่ครอบคลุมค่าไฟทั้งหมดทุกเดือนตลอดปี พร้อมบทสรุปภาษาอังกฤษและภาษาไทย และ Single Line Diagram", "/th/technical-notes.html#hybrid-39kwp-goodwe-20kw-64kwh-chiang-rai"),
+ (date(2026, 12, 4), "Technical note: 20 kW three-phase hybrid inverters compared",
+  "One page comparing four brands for a 39 kWp array with a 48 V battery and whole-building backup.", "/technical-notes.html#hybrid-inverter-comparison-20kw-3phase",
+  "ข้อมูลเทคนิค: เปรียบเทียบไฮบริดอินเวอร์เตอร์ 3 เฟส 20 kW",
+  "เอกสาร 1 หน้าเปรียบเทียบ 4 ยี่ห้อ สำหรับแผง 39 kWp แบตเตอรี่ 48 V และสำรองไฟทั้งอาคาร", "/th/technical-notes.html#hybrid-inverter-comparison-20kw-3phase"),
+ (date(2026, 12, 4), "Ongoing projects: hybrid system with battery near Mae Hong Son",
+  "A 15 kW three-phase hybrid, 16.90 kWp of panels and 32 kWh of batteries on a two-storey building.", "/ongoing.html#mae-hong-son",
+  "โครงการที่กำลังดำเนินการ: ระบบไฮบริดพร้อมแบตเตอรี่ ใกล้ตัวเมืองแม่ฮ่องสอน",
+  "ไฮบริดอินเวอร์เตอร์ 15 kW 3 เฟส แผงโซลาร์ 16.90 kWp และแบตเตอรี่ 32 kWh บนอาคาร 2 ชั้น", "/th/ongoing.html#mae-hong-son"),
+ (date(2026, 12, 4), "Energy Critics: The Petroleum Mafia",
+  "A new video summary on oil and gas prices, refining margins and energy policy in Thailand.", "/critics.html#v-EhA0SNgbrHM",
+  "Energy Critics: ปิโตรเลียมมาเฟีย",
+  "สรุปวิดีโอใหม่เรื่องราคาน้ำมันและก๊าซ ค่าการกลั่น และนโยบายพลังงานของไทย", "/th/critics.html#v-EhA0SNgbrHM"),
  (date(2026, 12, 3), "New project: Homestay in Chiangrai, a 100% off-grid resort",
   "15.6 kWp of solar, a 16 kW inverter and 64 kWh of batteries power four guest houses with no grid at all.", "/homestay-chiangrai.html",
   "ผลงานใหม่: โฮมสเตย์ในเชียงราย รีสอร์ตออฟกริด 100%",

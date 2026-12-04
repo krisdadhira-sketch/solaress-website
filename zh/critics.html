@@ -227,31 +227,7 @@ h1,h2,h3{letter-spacing:0}h1{line-height:1.16}h2{line-height:1.2}
 
 
 
-<style id="vid-css">
-.vbar{padding:14px 0 12px;margin-top:28px;border-bottom:1px solid var(--line)}
-.vbar label{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
-.vbar input{width:100%;font:inherit;font-size:16px;padding:11px 14px;border:1.5px solid var(--line);background:var(--white);color:var(--ink)}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.chips button{font-family:var(--mono);font-size:12px;letter-spacing:.06em;padding:7px 12px;border:1.5px solid var(--line);background:var(--white);color:var(--ink);cursor:pointer}
-.chips button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--white)}
-.vcount{font-family:var(--mono);font-size:12px;color:var(--mute);margin-top:10px}
-.vid{margin-top:36px;padding-top:30px;border-top:1px solid var(--line)}
-.vbar+.vid{border-top:0;margin-top:12px}
-.vid h3{font-size:clamp(21px,2.8vw,28px)}
-.vid .vth{margin-top:6px;opacity:.7;font-family:var(--thai)}
-.vid h4{margin:20px 0 8px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-.vid ul{margin:0;padding-left:20px;display:grid;gap:8px;max-width:70ch}
-.vid .tag{color:var(--mute)}
-.yt{position:relative;display:block;width:100%;aspect-ratio:16/9;margin-top:20px;padding:0;border:0;background:#000;cursor:pointer;overflow:hidden}
-.yt img{width:100%;height:100%;object-fit:cover;opacity:.85;display:block}
-.yt:hover img{opacity:1}
-.yt .pl{position:absolute;left:50%;top:50%;width:72px;height:50px;margin:-25px 0 0 -36px;background:var(--hot);border-radius:12px}
-.yt .pl::after{content:"";position:absolute;left:29px;top:15px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}
-.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.vid[hidden]{display:none}
-#vmore{margin-top:32px}
-.vnone{margin-top:28px;opacity:.75}
-</style>
+
 <style id="nps-css">
 #npsscore{display:inline-flex;align-items:center;gap:12px;margin-top:22px;padding:10px 18px 10px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.28);color:#fff;text-decoration:none;max-width:100%}
 #npsscore:hover{background:rgba(255,255,255,.16)}
@@ -301,6 +277,31 @@ main#main:focus{outline:0}
 .lang-sug button{margin-left:auto;background:transparent;border:0;color:#fff;font-size:22px;line-height:1;cursor:pointer;padding:2px 6px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style><script src="/js/a11y.js?v=1" defer></script><!--/a11y-->
+<style id="vid-css">
+.vbar{padding:14px 0 12px;margin-top:28px;border-bottom:1px solid var(--line)}
+.vbar label{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.vbar input{width:100%;font:inherit;font-size:16px;padding:11px 14px;border:1.5px solid var(--line);background:var(--white);color:var(--ink)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.chips button{font-family:var(--mono);font-size:12px;letter-spacing:.06em;padding:7px 12px;border:1.5px solid var(--line);background:var(--white);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--white)}
+.vcount{font-family:var(--mono);font-size:12px;color:var(--mute);margin-top:10px}
+.vid{margin-top:36px;padding-top:30px;border-top:1px solid var(--line)}
+.vbar+.vid{border-top:0;margin-top:12px}
+.vid h3{font-size:clamp(21px,2.8vw,28px)}
+.vid .vth{margin-top:6px;opacity:.7;font-family:var(--thai)}
+.vid h4{margin:20px 0 8px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.vid ul{margin:0;padding-left:20px;display:grid;gap:8px;max-width:70ch}
+.vid .tag{color:var(--mute)}
+.yt{position:relative;display:block;width:100%;aspect-ratio:16/9;margin-top:20px;padding:0;border:0;background:#000;cursor:pointer;overflow:hidden}
+.yt img{width:100%;height:100%;object-fit:cover;opacity:.85;display:block}
+.yt:hover img{opacity:1}
+.yt .pl{position:absolute;left:50%;top:50%;width:72px;height:50px;margin:-25px 0 0 -36px;background:var(--hot);border-radius:12px}
+.yt .pl::after{content:"";position:absolute;left:29px;top:15px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vid[hidden]{display:none}
+#vmore{margin-top:32px}
+.vnone{margin-top:28px;opacity:.75}
+</style>
 </head>
 <body><!--skip--><a class="skip" href="#main">跳到正文</a><!--/skip-->
 <header class="nav"><div class="wrap">
@@ -353,6 +354,7 @@ addEventListener('resize',function(){if(innerWidth>900&&h.classList.contains('mo
 <main id="main" tabindex="-1"><!--main--><section class="dark band" style="padding-block:64px"><div class="wrap"><p class="eyebrow">平台 · 复杂世界</p><h1 style="font-size:clamp(36px,6vw,64px)">复杂世界<br>Prasart Meetaem 老师</h1><p class="lede" style="margin-top:18px">关于泰国电价、电力规划和屋顶光伏的独立评论。我们分享这些内容，帮助客户了解光伏的意义。</p></div></section>
 <section class="band light" style="padding-block:64px"><div class="wrap" style="max-width:960px">
 <h2 style="font-size:clamp(24px,3.4vw,34px);font-family:var(--thai)" lang="th">YouTube 频道：โลกที่ซับซ้อน โดย ประสาท มีแต้ม</h2><p style="margin-top:10px;opacity:.8">视频为泰语。每个视频先附中文摘要，点击播放即可观看。按最新排序。</p><p style="margin-top:6px;font-size:13px;opacity:.65">摘要由 Solar ESS 根据视频及其说明撰写。</p><div class="vbar"><label for="vq">搜索摘要</label><input id="vq" type="search" placeholder="例如：LNG、电池、澳大利亚" autocomplete="off"><div class="chips" role="group" aria-label="Topics"><button type="button" data-t="all" aria-pressed="true">全部</button><button type="button" data-t="solar" aria-pressed="false">太阳能与储能</button><button type="button" data-t="prices" aria-pressed="false">电价与能源政策</button><button type="button" data-t="lng" aria-pressed="false">LNG、天然气与石油</button><button type="button" data-t="climate" aria-pressed="false">气候</button><button type="button" data-t="ev" aria-pressed="false">电动车与交通</button><button type="button" data-t="governance" aria-pressed="false">治理与社会</button></div><p class="vcount" id="vcount" data-t="显示 {n} / {t} 个视频" aria-live="polite"></p></div>
+<article id="v-EhA0SNgbrHM" class="vid" data-topic="prices" data-s="石油黑手党 ปิโตรเลียมมาเฟีย 他用&amp;quot;石油黑手党&amp;quot;来形容石油和天然气行业——泰国大量进口这两种燃料：少数几家公司控制上中下游，利益相互勾连，自行定价，并在他看来借助对政策的影响力排挤可再生能源等竞争者。 他指出这一群体从早期气候会议到《巴黎协定》一直阻挠气候行动，并提到这一说法是巴拿马环境部长在cop31上提出的；他说该次会议最终没有达成结论或正式声明。 他引用大城银行基于新加坡市场价格的数据称，2月28日爆发的美伊战争使2026年前四个月迪拜原油比2025年平均每桶69美元上涨约31%，新加坡柴油上涨约57–58%，汽油上涨约36%，炼油利润上涨约209%。 他引用能源部数据称，泰国炼油利润2025年为每桶8美元，新加坡为7.5美元；2026年前四个月泰国为26美元，新加坡为23美元。他说多国已开征暴利税，而泰国部长仅将价格下调约2泰铢。按他本人的数字，泰国涨幅约225%，新加坡约207%，即泰国无论按百分比还是美元计都涨得更多，且两组数据来源不同。"><p class="eyebrow">2026年12月4日 · 7:20 · 泰语 · <span class="tag">电价与能源政策</span></p><h3>石油黑手党</h3><p lang="th" class="vth">ปิโตรเลียมมาเฟีย</p><h4>摘要</h4><ul><li>他用&quot;石油黑手党&quot;来形容石油和天然气行业——泰国大量进口这两种燃料：少数几家公司控制上中下游，利益相互勾连，自行定价，并在他看来借助对政策的影响力排挤可再生能源等竞争者。</li><li>他指出这一群体从早期气候会议到《巴黎协定》一直阻挠气候行动，并提到这一说法是巴拿马环境部长在COP31上提出的；他说该次会议最终没有达成结论或正式声明。</li><li>他引用大城银行基于新加坡市场价格的数据称，2月28日爆发的美伊战争使2026年前四个月迪拜原油比2025年平均每桶69美元上涨约31%，新加坡柴油上涨约57–58%，汽油上涨约36%，炼油利润上涨约209%。</li><li>他引用能源部数据称，泰国炼油利润2025年为每桶8美元，新加坡为7.5美元；2026年前四个月泰国为26美元，新加坡为23美元。他说多国已开征暴利税，而泰国部长仅将价格下调约2泰铢。按他本人的数字，泰国涨幅约225%，新加坡约207%，即泰国无论按百分比还是美元计都涨得更多，且两组数据来源不同。</li></ul><button type="button" class="yt" data-id="EhA0SNgbrHM" aria-label="播放视频: 石油黑手党"><img src="https://i.ytimg.com/vi/EhA0SNgbrHM/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="pl" aria-hidden="true"></span></button></article>
 <article id="v-KPIVK4zapng" class="vid" data-topic="solar" data-s="六个关键词：泰国人应向巴基斯坦学习的能源经验 หกคำ บทเรียนด้านพลังงานจากปากีสถานที่คนไทยควรเรียน 他指出，巴基斯坦电价昂贵且停电频繁，有些日子停电长达8至12小时，因此大约三四年前，普通且多为低收入的家庭开始自行进口廉价太阳能板；目前至少有700万户安装，部分家庭开始加装电池。 他称，2025年巴基斯坦太阳能加电池的发电成本约为每度2.46泰铢，而电网电价约为4.93泰铢；他引用国际能源署预测，全球电池容量在2023至2030年间将增长9至14倍，并引用彭博估计，2025至2035年太阳能加电池成本将下降约39%，还提到钠电池将于明年上市。 他引用路透社称，巴基斯坦是“25%太阳能俱乐部”（整月太阳能发电占比至少25%）中唯一的发展中国家，部分月份达28%，今年2月达34%至36%；2020至2025年间其太阳能占比从3%升至21%，天然气从35%降至23%，lng进口减少35%，而泰国天然气发电约占61%至62%，太阳能仅从3%增至5%，lng进口增加80%。 他总结六个关键词：人民的力量、太阳能、产消者、电池、能源安全（包括人的安全和气候安全）以及能源民主（灵活、公平、高效、低碳、由地方掌控），并指出泰国三年内向11座大型燃气电厂支付约600亿泰铢容量电费（每年200亿泰铢），而在巴基斯坦此类费用约占电费的60%；他的数字前后一致，但2.46泰铢是家用太阳能加电池的发电成本，4.93泰铢则是包含输配电成本的零售电价，两者并非完全同口径比较。"><p class="eyebrow">2026年11月27日 · 13:36 · 泰语 · <span class="tag">太阳能与储能</span></p><h3>六个关键词：泰国人应向巴基斯坦学习的能源经验</h3><p lang="th" class="vth">หกคำ บทเรียนด้านพลังงานจากปากีสถานที่คนไทยควรเรียน</p><h4>摘要</h4><ul><li>他指出，巴基斯坦电价昂贵且停电频繁，有些日子停电长达8至12小时，因此大约三四年前，普通且多为低收入的家庭开始自行进口廉价太阳能板；目前至少有700万户安装，部分家庭开始加装电池。</li><li>他称，2025年巴基斯坦太阳能加电池的发电成本约为每度2.46泰铢，而电网电价约为4.93泰铢；他引用国际能源署预测，全球电池容量在2023至2030年间将增长9至14倍，并引用彭博估计，2025至2035年太阳能加电池成本将下降约39%，还提到钠电池将于明年上市。</li><li>他引用路透社称，巴基斯坦是“25%太阳能俱乐部”（整月太阳能发电占比至少25%）中唯一的发展中国家，部分月份达28%，今年2月达34%至36%；2020至2025年间其太阳能占比从3%升至21%，天然气从35%降至23%，LNG进口减少35%，而泰国天然气发电约占61%至62%，太阳能仅从3%增至5%，LNG进口增加80%。</li><li>他总结六个关键词：人民的力量、太阳能、产消者、电池、能源安全（包括人的安全和气候安全）以及能源民主（灵活、公平、高效、低碳、由地方掌控），并指出泰国三年内向11座大型燃气电厂支付约600亿泰铢容量电费（每年200亿泰铢），而在巴基斯坦此类费用约占电费的60%；他的数字前后一致，但2.46泰铢是家用太阳能加电池的发电成本，4.93泰铢则是包含输配电成本的零售电价，两者并非完全同口径比较。</li></ul><button type="button" class="yt" data-id="KPIVK4zapng" aria-label="播放视频: 六个关键词：泰国人应向巴基斯坦学习的能源经验"><img src="https://i.ytimg.com/vi/KPIVK4zapng/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="pl" aria-hidden="true"></span></button></article>
 <article id="v-f_cYHpqA93g" class="vid" data-topic="climate" data-s="cop31：碳捕集与封存（ccs）游说者人数超过50个最脆弱国家代表的总和 ประชุม cop31 ล็อบบี้ยีสต์ ccs มากกว่าผู้แทน 50 ประเทศที่เปราะบางรวมกัน 他在11月22日指出，在土耳其举行的cop31气候大会原定于2026年11月9日至20日召开，但到期仍未达成协议，会期延长至周末，澳大利亚为谈判的联合主办方。 他认为东道主提出的到2035年电力占能源使用35%（&amp;quot;35 by 35&amp;quot;）的目标含糊不清，因为并未要求这些电力来自可再生能源；他还指出，此前cop商定的1.5°c温升上限已被突破。 他解释说，碳捕集与封存（ccs）是在燃烧化石燃料后把二氧化碳重新压入地下；他认为在已有无需燃烧的清洁技术的情况下，这一做法未经证实且成本高昂，并指出泰国也计划采用。 他引用注册数据称，参会人数接近10万（有报道称12万），泰国登记191人，澳大利亚约800人，而50个最脆弱国家（多为岛国）合计仅699人，ccs游说者约700人，另有100多家石油公司；他的数字前后一致，但700对699意味着两组人数几乎相同，而非相差悬殊。"><p class="eyebrow">2026年11月22日 · 6:17 · 泰语 · <span class="tag">气候</span></p><h3>COP31：碳捕集与封存（CCS）游说者人数超过50个最脆弱国家代表的总和</h3><p lang="th" class="vth">ประชุม COP31 ล็อบบี้ยีสต์ CCS มากกว่าผู้แทน 50 ประเทศที่เปราะบางรวมกัน</p><h4>摘要</h4><ul><li>他在11月22日指出，在土耳其举行的COP31气候大会原定于2026年11月9日至20日召开，但到期仍未达成协议，会期延长至周末，澳大利亚为谈判的联合主办方。</li><li>他认为东道主提出的到2035年电力占能源使用35%（&quot;35 by 35&quot;）的目标含糊不清，因为并未要求这些电力来自可再生能源；他还指出，此前COP商定的1.5°C温升上限已被突破。</li><li>他解释说，碳捕集与封存（CCS）是在燃烧化石燃料后把二氧化碳重新压入地下；他认为在已有无需燃烧的清洁技术的情况下，这一做法未经证实且成本高昂，并指出泰国也计划采用。</li><li>他引用注册数据称，参会人数接近10万（有报道称12万），泰国登记191人，澳大利亚约800人，而50个最脆弱国家（多为岛国）合计仅699人，CCS游说者约700人，另有100多家石油公司；他的数字前后一致，但700对699意味着两组人数几乎相同，而非相差悬殊。</li></ul><button type="button" class="yt" data-id="f_cYHpqA93g" aria-label="播放视频: COP31：碳捕集与封存（CCS）游说者人数超过50个最脆弱国家代表的总和"><img src="https://i.ytimg.com/vi/f_cYHpqA93g/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="pl" aria-hidden="true"></span></button></article>
 <article id="v-n0Ho5qV36iQ" class="vid" data-topic="solar" data-s="泰国与巴基斯坦：谁的能源转型更快？ ไทยกับปากีสถาน ใครเปลี่ยนผ่านพลังงานได้เร็วกว่ากัน 他比较了泰国和巴基斯坦2020年与2025年的发电结构，并把能源转型定义为从进口化石燃料（尤其是天然气）转向各国自有的可再生能源；他指出泰国电力的价值约为每年1万亿泰铢。 他指出，泰国天然气发电占比2020年为61%，2025年为62%，太阳能只从3%升至5%；巴基斯坦天然气占比从35%降至23%，太阳能则从3%跃升至21%，位居世界前列。 他引用世界综合贸易解决方案（wits）数据称，泰国lng进口从2020年约560万吨增至1000多万吨（约增加80%），价值60多亿美元，约合2000亿泰铢；巴基斯坦则从近700万吨降至约450万吨（约减少35%），因为以太阳能替代了天然气。 他引用能源部数据：每100万英热单位lng约可发电125度，并估算若泰国太阳能占比达到巴基斯坦的21%，每年可减少lng进口600多万吨，约1300亿泰铢，约占gdp的0.7%，并称太阳能板一次付款可用约25年；他的数字前后一致，但该估算假设每一度新增太阳能电力都替代进口lng，且未计入太阳能板成本及日落后供电的成本。"><p class="eyebrow">2026年11月21日 · 5:22 · 泰语 · <span class="tag">太阳能与储能</span></p><h3>泰国与巴基斯坦：谁的能源转型更快？</h3><p lang="th" class="vth">ไทยกับปากีสถาน ใครเปลี่ยนผ่านพลังงานได้เร็วกว่ากัน</p><h4>摘要</h4><ul><li>他比较了泰国和巴基斯坦2020年与2025年的发电结构，并把能源转型定义为从进口化石燃料（尤其是天然气）转向各国自有的可再生能源；他指出泰国电力的价值约为每年1万亿泰铢。</li><li>他指出，泰国天然气发电占比2020年为61%，2025年为62%，太阳能只从3%升至5%；巴基斯坦天然气占比从35%降至23%，太阳能则从3%跃升至21%，位居世界前列。</li><li>他引用世界综合贸易解决方案（WITS）数据称，泰国LNG进口从2020年约560万吨增至1000多万吨（约增加80%），价值60多亿美元，约合2000亿泰铢；巴基斯坦则从近700万吨降至约450万吨（约减少35%），因为以太阳能替代了天然气。</li><li>他引用能源部数据：每100万英热单位LNG约可发电125度，并估算若泰国太阳能占比达到巴基斯坦的21%，每年可减少LNG进口600多万吨，约1300亿泰铢，约占GDP的0.7%，并称太阳能板一次付款可用约25年；他的数字前后一致，但该估算假设每一度新增太阳能电力都替代进口LNG，且未计入太阳能板成本及日落后供电的成本。</li></ul><button type="button" class="yt" data-id="n0Ho5qV36iQ" aria-label="播放视频: 泰国与巴基斯坦：谁的能源转型更快？"><img src="https://i.ytimg.com/vi/n0Ho5qV36iQ/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="pl" aria-hidden="true"></span></button></article>
@@ -551,6 +553,7 @@ addEventListener('resize',function(){if(innerWidth>900&&h.classList.contains('mo
 
 
 <!--newsmenu--><script src="/js/news-menu.js?v=1" defer></script><!--/newsmenu-->
+
 
 
 <script id="vid-js">

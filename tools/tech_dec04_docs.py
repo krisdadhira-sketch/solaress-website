@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 D = "downloads/"
 EN = D + "Solar-ESS-Hybrid-39kWp-GoodWe-20kW-64kWh-Executive-Summary_Rev01_WM_20261204.pdf"
 TH = D + "Solar-ESS-Hybrid-39kWp-GoodWe-20kW-64kWh-Executive-Summary-TH_Rev01_WM_20261204.pdf"
-SLD = D + "Solar-ESS-Hybrid-39kWp-GoodWe-20kW-SLD_Rev02_WM_20261204.pdf"
+SLD = D + "Solar-ESS-Hybrid-39kWp-GoodWe-20kW-SLD_Rev03_WM_20261204.pdf"
 NID = "hybrid-39kwp-goodwe-20kw-64kwh-chiang-rai"
 
 T = {
@@ -35,7 +35,7 @@ T = {
          "ผลตอบแทน: คืนทุนประมาณ 5.8 ปี IRR ประมาณ 17% และกระแสเงินสด 25 ปี"]),
 }
 EXTRA = [(TH, "th", {"en": "Executive summary in Thai (Rev01)", "th": "บทสรุปผู้บริหาร ภาษาไทย (Rev01)"}),
-         (SLD, "en", {"en": "Single-line diagram SESS-SLD-001 (Rev02)", "th": "Single Line Diagram SESS-SLD-001 (Rev02)"})]
+         (SLD, "en", {"en": "Single-line diagram SESS-SLD-001 with selection and sizing notes (Rev03)", "th": "Single Line Diagram SESS-SLD-001 พร้อมคำอธิบายการเลือกขนาดอุปกรณ์ (Rev03)"})]
 UI = {"en": dict(open="Open the PDF", dl="Download", more="More documents", post="Postcode area", lang={"en": "English", "th": "Thai"}, pg="pages",
                  note="Prices, names and customer details removed.", alt="First page of"),
       "th": dict(open="เปิด PDF", dl="ดาวน์โหลด", more="เอกสารเพิ่มเติม", post="รหัสไปรษณีย์", lang={"en": "ภาษาอังกฤษ", "th": "ภาษาไทย"}, pg="หน้า",

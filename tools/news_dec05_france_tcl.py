@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """News articles (5 Dec 2026), EN /news.html and TH /th/news.html, newest first:
+  0. iea-solar-pv-supply-chains-china - background: IEA solar PV supply chain report (July 2022) with Dec 2025 update.
   1. tcl-solar-c3-810w-back-contact - TCL Solar C3 back-contact module, 810 W / 26.1% (utility scale).
   2. france-ends-2006-2010-solar-fit-contracts - France plans to terminate ~222,000 legacy solar FiT contracts in 2027.
 Kris: "summarize and publish" (nightly publish at 11 pm).
@@ -62,6 +63,30 @@ ARTS = [
         ("ทิศทางตลาด", "เซลล์ Back Contact ซึ่งเคยเป็นเทคโนโลยีพรีเมียมสำหรับหลังคา กำลังขยายเข้าสู่โรงไฟฟ้าขนาดใหญ่ ขณะที่ TOPCon ยังเป็นตัวเลือกหลักของตลาด"),
         ("ผลต่อประเทศไทย", "แผงกว้าง 1.3 เมตรนี้ออกแบบมาสำหรับโซลาร์ฟาร์ม ไม่ใช่หลังคาบ้าน สำหรับบ้านและธุรกิจ Solar ESS ยังเลือกแผง Tier-1 ที่พิสูจน์แล้ว ขนาดเหมาะกับหลังคา พร้อมการรับประกันที่ดีและบริการในประเทศ")],
    cta=("/th/#consult", "ปรึกษาว่าแผงแบบไหนเหมาะกับหลังคาของคุณ"), src="ที่มา:", tail="สรุปโดย โซลาร์ เอสส์")}),
+ ("iea-solar-pv-supply-chains-china", "adoption",
+  [("IEA, Solar PV Global Supply Chains (July 2022)", "https://www.iea.org/reports/solar-pv-global-supply-chains/executive-summary"),
+   ("IEA press release", "https://www.iea.org/news/the-world-needs-more-diverse-solar-panel-supply-chains-to-ensure-a-secure-transition-to-net-zero-emissions"),
+   ("HKUST Li & Fung, Global Supply Chain Report (Dec 2025)", "https://ustlfsci.hkust.edu.hk/sites/default/files/2025-12/Global_Supply_Chain_Report_DEC2025_Solar.pdf")], {
+  "en": dict(eyebrow="5 December 2026 · Global Adoption of Solar Installation",
+   h2="Background: why almost every solar panel comes from China",
+   lede="The International Energy Agency's special report on solar PV supply chains (published July 2022) explains how solar manufacturing moved to China, and why that made solar the cheapest power in the world. Its main findings still describe the market today.",
+   pts=[("Over 80% at every stage", "China's share of every main manufacturing step of a solar panel (polysilicon, ingots, wafers, cells and modules) was above 80%, more than double its share of global solar demand."),
+        ("Heavy investment", "Since 2011 China invested over USD 50 billion in new PV manufacturing capacity, about ten times more than Europe, and created over 300,000 manufacturing jobs."),
+        ("Cheaper solar for everyone", "This scale drove costs down worldwide and helped make solar PV the most affordable source of new electricity in many countries."),
+        ("The risk", "The IEA warned that so much concentration in one country is a supply risk, and that China's share of polysilicon and wafers was heading above 95%. It urged other countries to diversify production."),
+        ("Where things stand now", "A December 2025 supply-chain report from HKUST still puts China at around 85% of panel production and over 90% of the upstream stages."),
+        ("What it means in Thailand", "Nearly all panels, inverters and batteries sold in Thailand are made in China, so prices stay low. What matters is choosing Tier-1 makers with a real warranty and local support, which is how Solar ESS picks its equipment.")],
+   cta=("/#consult", "Ask us how we choose our equipment"), src="Sources:", tail="Summary by Solar ESS Working Group."),
+  "th": dict(eyebrow="5 ธันวาคม 2569 · การติดตั้งโซลาร์ทั่วโลก",
+   h2="เบื้องหลัง: ทำไมแผงโซลาร์เกือบทั้งหมดผลิตในจีน",
+   lede="รายงานพิเศษของสำนักงานพลังงานระหว่างประเทศ (IEA) เรื่องห่วงโซ่อุปทานโซลาร์ (เผยแพร่กรกฎาคม 2565) อธิบายว่าการผลิตโซลาร์ย้ายไปอยู่ที่จีนได้อย่างไร และทำไมจึงทำให้โซลาร์เป็นไฟฟ้าที่ถูกที่สุดในโลก ข้อสรุปหลักยังใช้อธิบายตลาดได้จนถึงทุกวันนี้",
+   pts=[("เกิน 80% ทุกขั้นตอน", "จีนมีส่วนแบ่งการผลิตเกิน 80% ในทุกขั้นตอนหลักของแผงโซลาร์ ตั้งแต่โพลีซิลิคอน อินกอต เวเฟอร์ เซลล์ จนถึงแผง มากกว่าสองเท่าของส่วนแบ่งความต้องการโซลาร์ของจีนในตลาดโลก"),
+        ("ลงทุนมหาศาล", "ตั้งแต่ปี 2554 จีนลงทุนกว่า 50,000 ล้านดอลลาร์สหรัฐในกำลังการผลิตโซลาร์ใหม่ ราวสิบเท่าของยุโรป และสร้างงานในโรงงานกว่า 300,000 ตำแหน่ง"),
+        ("โซลาร์ถูกลงสำหรับทุกคน", "การผลิตขนาดใหญ่ทำให้ต้นทุนทั่วโลกลดลง และช่วยให้โซลาร์กลายเป็นแหล่งไฟฟ้าใหม่ที่ถูกที่สุดในหลายประเทศ"),
+        ("ความเสี่ยง", "IEA เตือนว่าการผลิตที่กระจุกอยู่ในประเทศเดียวเป็นความเสี่ยงด้านอุปทาน และส่วนแบ่งของจีนในโพลีซิลิคอนและเวเฟอร์กำลังจะเกิน 95% จึงเรียกร้องให้ประเทศอื่นกระจายการผลิต"),
+        ("สถานการณ์ปัจจุบัน", "รายงานห่วงโซ่อุปทานของ HKUST เดือนธันวาคม 2568 ยังระบุว่าจีนผลิตแผงราว 85% และเกิน 90% ในขั้นตอนต้นน้ำ"),
+        ("ผลต่อประเทศไทย", "แผง อินเวอร์เตอร์ และแบตเตอรี่เกือบทั้งหมดที่ขายในไทยผลิตในจีน ราคาจึงยังต่ำ สิ่งสำคัญคือเลือกผู้ผลิต Tier-1 ที่มีการรับประกันจริงและมีบริการในประเทศ ซึ่งเป็นหลักที่ Solar ESS ใช้เลือกอุปกรณ์")],
+   cta=("/th/#consult", "ปรึกษาว่าเราเลือกอุปกรณ์อย่างไร"), src="ที่มา:", tail="สรุปโดย โซลาร์ เอสส์")}),
 ]
 
 

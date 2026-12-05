@@ -646,6 +646,7 @@ addEventListener('resize',function(){if(innerWidth>900&&h.classList.contains('mo
 <script src="/js/news-new.js?v=1" defer></script>
 
 
+
 <script id="ntopics-js">(function(){function ap(){var h=decodeURIComponent(location.hash.slice(1)),t=h.indexOf("topic-")===0?h.slice(6):"";document.querySelectorAll("#ntopics a").forEach(function(a){a.setAttribute("aria-current",String(a.getAttribute("data-t")===t))});document.querySelectorAll("article[id],.ntcard").forEach(function(e){var ts=(e.getAttribute("data-topics")||"").split(" ");var show=e.classList.contains("ntcard")?t==="subsidy":(!t||ts.indexOf(t)>=0);e.style.display=show?(e.classList.contains("ntcard")?"block":""):"none"});if(t){var b=document.getElementById("ntopics");if(b)scrollTo(0,b.getBoundingClientRect().top+scrollY-96)}}addEventListener("hashchange",ap);ap()})();</script>
 <script id="poll-js">(function(){document.querySelectorAll('.poll[data-poll]').forEach(function(el){var id=el.getAttribute('data-poll'),msg=el.querySelector('.msg'),res=el.querySelector('.res');
 function show(d){var t=d.total||0;el.querySelectorAll('.row').forEach(function(r){var k=r.getAttribute('data-k'),n=(d.counts||{})[k]||0,p=t?Math.round(100*n/t):0;r.querySelector('i').style.width=p+'%';r.querySelector('b').textContent=p+'%'});

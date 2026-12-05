@@ -17,6 +17,10 @@ SHOW = 10
 
 # Public pages published outside the news feed: (date, en title, en text, en link, th title, th text, th link)
 SITE = [
+ (date(2026, 12, 5), "New TSIA partners: GPSS and Songkla Solar Cell",
+  "Our partners in Songkhla: GPSS for large-scale solar roofs, and Songkla Solar Cell for optimised residential systems.", "/team.html#net-songkla-solar-cell",
+  "พันธมิตร TSIA ใหม่: GPSS และ Songkla Solar Cell",
+  "พันธมิตรของเราในสงขลา GPSS เชี่ยวชาญหลังคาโซลาร์ขนาดใหญ่ และ Songkla Solar Cell เชี่ยวชาญการปรับแต่งระบบขนาดบ้านพักอาศัย", "/th/team.html#net-songkla-solar-cell"),
  (date(2026, 12, 4), "Technical note: a 39 kWp hybrid design with 64.4 kWh battery and whole-building backup",
   "A design that covers a whole monthly power bill all year, with English and Thai summaries and a single-line diagram.", "/technical-notes.html#hybrid-39kwp-goodwe-20kw-64kwh-chiang-rai",
   "ข้อมูลเทคนิค: ระบบไฮบริด 39 kWp แบตเตอรี่ 64.4 kWh สำรองไฟทั้งอาคาร",

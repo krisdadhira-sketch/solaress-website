@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-05",
  "source": "SolisCloud, DeyeCloud, Huawei FusionSolar, SolarEdge, Enphase, ATMOCE",
  "format": "[Platform][Type]-[Postcode]-[Inverter kW]-[No.]",
  "plants": [
@@ -472,7 +472,7 @@
    "postcode": "10130",
    "province": "Samut Prakan",
    "country": "TH",
-   "pv_kwp": 0,
+   "pv_kwp": 10.35,
    "inverter_kw": 6,
    "inverter_model": "18 x Enphase IQ7A microinverters (about 6.3 kW)",
    "phase": "1P",
@@ -486,7 +486,7 @@
    "postcode": "90110",
    "province": "Songkhla",
    "country": "TH",
-   "pv_kwp": 0,
+   "pv_kwp": 5.8,
    "inverter_kw": 5,
    "inverter_model": "10 x Enphase IQ8P microinverters (about 4.75 kW)",
    "phase": "1P",

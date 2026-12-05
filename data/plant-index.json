@@ -235,13 +235,17 @@
   "NG-10130-06-01": {
    "province": "Samut Prakan",
    "postcode": "10130",
-   "reports": [],
+   "reports": [
+    "monthly-report-nov2026-enphase"
+   ],
    "jobs": []
   },
   "NG-90110-05-01": {
    "province": "Songkhla",
    "postcode": "90110",
-   "reports": [],
+   "reports": [
+    "monthly-report-nov2026-enphase"
+   ],
    "jobs": []
   },
   "SG-10700-20-01": {

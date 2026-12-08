@@ -17,6 +17,10 @@ SHOW = 10
 
 # Public pages published outside the news feed: (date, en title, en text, en link, th title, th text, th link)
 SITE = [
+ (date(2026, 12, 8), "Technical guide: Bifacial panels and PID",
+  "A plain-language guide for homeowners and business owners on real bifacial gains and how to stop PID power loss.", "/technical-notes.html#bifacial-panels-and-pid-guide",
+  "คู่มือเทคนิค: แผงโซลาร์สองหน้า (Bifacial) และ PID",
+  "คู่มือเข้าใจง่ายสำหรับเจ้าของบ้านและกิจการ เรื่องพลังงานที่ได้เพิ่มจริงจากแผงสองหน้า และการหยุดการสูญเสียกำลังจาก PID", "/th/technical-notes.html#bifacial-panels-and-pid-guide"),
  (date(2026, 12, 5), "New TSIA partners: GPSS and Songkla Solar Cell",
   "Our partners in Songkhla: GPSS for large-scale solar roofs, and Songkla Solar Cell for optimised residential systems.", "/team.html#net-songkla-solar-cell",
   "พันธมิตร TSIA ใหม่: GPSS และ Songkla Solar Cell",

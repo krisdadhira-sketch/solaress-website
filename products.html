@@ -47,6 +47,18 @@ table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--li
 @media print{.bar,header button{display:none}body{background:#fff}.card,.hero{break-inside:avoid}}
 </style>
 
+<style>
+.pbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 14px}
+.pbar input,.pbar select{font:inherit;padding:9px 11px;border:1.5px solid #DEE3ED;border-radius:10px;background:#fff;color:#0A0E2E}
+.pbar input{flex:1;min-width:220px}
+table.pl{width:100%;border-collapse:collapse;font-size:13.5px;background:#fff}
+table.pl th{background:#1b2a49;color:#fff;text-align:left;padding:8px;position:sticky;top:0}
+table.pl td{padding:7px 8px;border-bottom:1px solid #E5E8F0;vertical-align:top}
+table.pl tr.cat td{background:#DCE0F2;color:#1b2a49;font-weight:700}
+table.pl td.c{font-weight:700;color:#1b2a49;white-space:nowrap}table.pl td.m{font-weight:600}
+table.pl td.p{text-align:right;font-weight:700;white-space:nowrap}
+.star{color:#4a5bd6}.note{background:#EDEFF8;border-left:3px solid #4a5bd6;padding:10px 14px;margin-top:14px;font-size:13.5px}
+</style>
 <style id="form-ink">form input:not([type=radio]):not([type=checkbox]):not([type=submit]):not([type=button]):not([type=hidden]):not([type=file]),form select,form textarea{background:#FFFFFF!important;color:#0A0E2E!important;-webkit-text-fill-color:#0A0E2E!important;caret-color:#2563EB}form input::placeholder,form textarea::placeholder{color:#6B7280!important;-webkit-text-fill-color:#6B7280!important;opacity:1}form select option,form select optgroup{color:#0A0E2E;background:#FFFFFF}form input:-webkit-autofill{-webkit-box-shadow:0 0 0 1000px #FFFFFF inset!important;-webkit-text-fill-color:#0A0E2E!important}</style><!--a11y--><style id="a11y-css">
 .skip{position:absolute;left:12px;top:-60px;z-index:1000;background:#fff;color:#0A1230;padding:10px 16px;border-radius:8px;font:600 15px system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3)}
 .skip:focus{top:12px;outline:3px solid #5B5BD6;outline-offset:2px}
@@ -69,18 +81,6 @@ main#main:focus{outline:0}
 .lang-sug button{margin-left:auto;background:transparent;border:0;color:#fff;font-size:22px;line-height:1;cursor:pointer;padding:2px 6px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style><script src="/js/a11y.js?v=1" defer></script><!--/a11y-->
-<style>
-.pbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 14px}
-.pbar input,.pbar select{font:inherit;padding:9px 11px;border:1.5px solid #DEE3ED;border-radius:10px;background:#fff;color:#0A0E2E}
-.pbar input{flex:1;min-width:220px}
-table.pl{width:100%;border-collapse:collapse;font-size:13.5px;background:#fff}
-table.pl th{background:#1b2a49;color:#fff;text-align:left;padding:8px;position:sticky;top:0}
-table.pl td{padding:7px 8px;border-bottom:1px solid #E5E8F0;vertical-align:top}
-table.pl tr.cat td{background:#DCE0F2;color:#1b2a49;font-weight:700}
-table.pl td.c{font-weight:700;color:#1b2a49;white-space:nowrap}table.pl td.m{font-weight:600}
-table.pl td.p{text-align:right;font-weight:700;white-space:nowrap}
-.star{color:#4a5bd6}.note{background:#EDEFF8;border-left:3px solid #4a5bd6;padding:10px 14px;margin-top:14px;font-size:13.5px}
-</style>
 </head>
 <body><!--skip--><a class="skip" href="#main">Skip to content</a><!--/skip-->
 <header><img src="/images/solar-ess-report-logo.jpg" alt="Solar ESS"><div class="addr"><b>Solar ESS Co. Ltd.</b><br>53 Moo 2, Tambon Nanglae, Amphoe Muang, Chiang Rai 57100<br>Tel 063 151 6694 · www.solaress.org · www.โซลาร์เอสส์.com</div></header>

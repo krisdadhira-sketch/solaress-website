@@ -570,4 +570,11 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://solaress.org/th/songkhla-farm"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://solaress.org/songkhla-farm"/>
   </url>
+  <url>
+    <loc>https://solaress.org/prices</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://solaress.org/prices"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://solaress.org/th/prices"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://solaress.org/prices"/>
+  </url>
 </urlset>

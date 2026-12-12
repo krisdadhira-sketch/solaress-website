@@ -184,3 +184,11 @@ Outdoor designs (Nov 2026): 11 pictures picked from Pictures/3 Company & Marketi
 - **www.solaress.org/products**: all products with codes (type-supplier-brand-spec), prices excl. VAT, search, type filter and PDF download. Sign in with the admin password (MEMBERS_ADMIN_PASSWORD); also in the admin hub menu.
 - Data and PDF live only in `netlify/functions/products/products.json` (served by `/api/products` after the password check); never put the price list as a static file.
 - Page: `python3 tools/products_page.py` (writes products.html and adds the admin hub item). To update prices, replace products.json (fields: name, rev, items[code, cat, model, detail, price, star], b64 = PDF).
+
+## Services > Products & Prices (/prices, /th/prices), customer price list with password (13 Dec 2026)
+
+- Public page describing the customer price list "Solar ESS Products" (no product codes, no supplier column) with a password box. The PDF is served only by `/api/pricelist` (`netlify/functions/pricelist/`) after the password check; never put it as a static file.
+- Password: set `PRICELIST_PASSWORD` in Netlify environment variables (the password sent to registered customers). The admin password `MEMBERS_ADMIN_PASSWORD` also opens it. Until `PRICELIST_PASSWORD` is set, only the admin password works.
+- Update the list: `python3 tools/prices_page.py path/to/Solar_ESS_Products_..._WM_....pdf` (rewrites `pricelist.json` and both pages; edit `REV`, `REV_TH`, `N_ITEMS` at the top first), then `tools/analytics_tag.py`, `tools/form_ink.py`, `tools/accessibility.py`, `tools/site_search.py`.
+- Menu item "Products & Prices" / "สินค้าและราคา" in the Services dropdown: `tools/projects_menu.py`.
+- The admin /products page now carries Rev14 (internal edition with codes, watermarked PDF).

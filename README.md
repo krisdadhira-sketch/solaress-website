@@ -178,3 +178,9 @@ Outdoor designs (Nov 2026): 11 pictures picked from Pictures/3 Company & Marketi
 
 `js/news-new.js` (loaded at the end of the three news pages) puts a blinking orange **NEW / ใหม่ / 新** badge in front of the eyebrow of every article dated within the last 7 days. It reads the date at the start of the eyebrow (EN "15 November 2026", TH "15 พฤศจิกายน 2569", ZH "2026年11月15日"), so newly published articles get it automatically and lose it after 7 days (`NEW_DAYS`). No blinking when the visitor prefers reduced motion.
 - **Menu badge:** `python3 tools/news_menu.py` (run after every news publish) writes `data/news-latest.json` (newest article date per language) and adds `js/news-menu.js` to every public page; it shows a blinking NEW / ใหม่ / 新 badge on the top-menu News link while the newest article in that language is at most 7 days old.
+
+## Products price list (/products, admin only)
+
+- **www.solaress.org/products**: all products with codes (type-supplier-brand-spec), prices excl. VAT, search, type filter and PDF download. Sign in with the admin password (MEMBERS_ADMIN_PASSWORD); also in the admin hub menu.
+- Data and PDF live only in `netlify/functions/products/products.json` (served by `/api/products` after the password check); never put the price list as a static file.
+- Page: `python3 tools/products_page.py` (writes products.html and adds the admin hub item). To update prices, replace products.json (fields: name, rev, items[code, cat, model, detail, price, star], b64 = PDF).

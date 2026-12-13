@@ -17,6 +17,10 @@ SHOW = 10
 
 # Public pages published outside the news feed: (date, en title, en text, en link, th title, th text, th link)
 SITE = [
+ (date(2026, 12, 13), "Energy Critics: 2026 may be the hottest year on record, but 2027 is likely to be hotter",
+  "A new video summary: November 2026 passed 2°C above pre-industrial, and El Niño may make 2027 hotter still.", "/critics.html#v-BI2CxUud5ww",
+  "Energy Critics: ปี 2026 มีโอกาสสูงที่ร้อนที่สุดในประวัติศาสตร์ แต่ปี 2027 จะร้อนกว่าปีนี้",
+  "สรุปวิดีโอใหม่: พฤศจิกายน 2026 ร้อนกว่ายุคก่อนอุตสาหกรรมเกิน 2 องศา และเอลนีโญอาจทำให้ปี 2027 ร้อนกว่าเดิม", "/th/critics.html#v-BI2CxUud5ww"),
  (date(2026, 12, 8), "Technical guide: Bifacial panels and PID",
   "A plain-language guide for homeowners and business owners on real bifacial gains and how to stop PID power loss.", "/technical-notes.html#bifacial-panels-and-pid-guide",
   "คู่มือเทคนิค: แผงโซลาร์สองหน้า (Bifacial) และ PID",

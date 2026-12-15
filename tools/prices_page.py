@@ -10,9 +10,9 @@ import base64, json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-REV = "Rev18 · 14 December 2026"
-REV_TH = "Rev18 · 14 ธันวาคม 2569"
-N_ITEMS = 668
+REV = "Rev20 · 14 December 2026"
+REV_TH = "Rev20 · 14 ธันวาคม 2569"
+N_ITEMS = 871
 
 if len(sys.argv) > 1:
     pdf = Path(sys.argv[1])

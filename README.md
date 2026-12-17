@@ -195,4 +195,4 @@ Outdoor designs (Nov 2026): 11 pictures picked from Pictures/3 Company & Marketi
 
 ## Datasheets page (/datasheets, /th/datasheets, Dec 2026)
 
-Manufacturers' datasheets (Technical dropdown > Datasheets), kept as issued, without a Solar ESS watermark. Never name a supplier: use the maker's model number. To add one: put the PDF in `downloads/`, add a row to `D` in `tools/datasheets_page.py`, then run `python3 tools/datasheets_page.py`, `tools/build_share.py` and `tools/site_search.py`.
+Manufacturers' datasheets (Technical dropdown > Datasheets), with the Solar ESS watermark. Rule (17 Dec 2026): **every PDF and publication carries the Solar ESS watermark**; stamp with `python3 tools/watermark_pdf.py IN.pdf OUT.pdf`. Never name a supplier: use the maker's model number. To add one: stamp the PDF into `downloads/`, add a row to `D` in `tools/datasheets_page.py`, then run `python3 tools/datasheets_page.py`, `tools/build_share.py` and `tools/site_search.py`.

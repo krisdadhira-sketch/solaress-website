@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """Datasheets page (17 Dec 2026): /datasheets.html and /th/datasheets.html.
-Manufacturers' product datasheets, kept exactly as issued (no Solar ESS watermark: they are not Solar ESS documents).
+Manufacturers' product datasheets with the Solar ESS watermark (tools/watermark_pdf.py), content otherwise unchanged.
 Never name a supplier or distributor on this page; use the maker's model number.
 Built on the Technical page shell. Also adds "Datasheets" to the Technical dropdown on every page (EN/TH/ZH) and the
-sitemap entries. Idempotent. To add a datasheet: put the PDF in downloads/, add one row to D, re-run.
+sitemap entries. Idempotent. To add a datasheet: stamp the PDF into downloads/ with tools/watermark_pdf.py, add one row to D, re-run.
 Run from the repo root:  python3 tools/datasheets_page.py && python3 tools/build_share.py && python3 tools/site_search.py"""
 import re, subprocess
 from pathlib import Path
@@ -13,22 +13,22 @@ from pypdf import PdfReader
 ROOT = Path(__file__).resolve().parents[1]
 # id, pdf, (kind, title, text, bullets) EN, same TH
 D = [
- ("atmoce-mi-1250", "ATMOCE-MI-1250-Series-Microinverter-Datasheet_Rev1.0.0.pdf",
+ ("atmoce-mi-1250", "ATMOCE-MI-1250-Series-Microinverter-Datasheet_Rev1.0.0_WM_20261217.pdf",
   ("Microinverter · 2-in-1", "ATMOCE MI-1250 / 1100 / 1000 / 900 / 800", "One microinverter for two solar panels, with a separate tracker for each panel.",
    ["Output: 800 to 1,250 W", "Panel input: up to 60 V and 20 A, short circuit 25 A", "Peak efficiency 98.2%", "Frequency range 45 to 65 Hz", "IP67, 25-year warranty"]),
   ("ไมโครอินเวอร์เตอร์ · 2-in-1", "ATMOCE MI-1250 / 1100 / 1000 / 900 / 800", "ไมโครอินเวอร์เตอร์หนึ่งเครื่องสำหรับแผงโซลาร์สองแผง แยก MPPT ให้แต่ละแผง",
    ["กำลังไฟออก 800 ถึง 1,250 W", "อินพุตจากแผงสูงสุด 60 V และ 20 A กระแสลัดวงจร 25 A", "ประสิทธิภาพสูงสุด 98.2%", "ช่วงความถี่ 45 ถึง 65 Hz", "IP67 รับประกัน 25 ปี"])),
- ("atmoce-mi-500", "ATMOCE-MI-500-Series-Microinverter-Datasheet_Rev1.0.3.pdf",
+ ("atmoce-mi-500", "ATMOCE-MI-500-Series-Microinverter-Datasheet_Rev1.0.3_WM_20261217.pdf",
   ("Microinverter · 1-in-1", "ATMOCE MI-500 / 450 / 425 / 400", "One microinverter for one solar panel of up to 700 W.",
    ["Output: 400 to 500 W", "Panel input: up to 60 V and 16 A, short circuit 20 A", "Peak efficiency 97.4%", "Frequency range 45 to 65 Hz", "IP67, 25-year warranty"]),
   ("ไมโครอินเวอร์เตอร์ · 1-in-1", "ATMOCE MI-500 / 450 / 425 / 400", "ไมโครอินเวอร์เตอร์หนึ่งเครื่องสำหรับแผงโซลาร์หนึ่งแผง ขนาดไม่เกิน 700 W",
    ["กำลังไฟออก 400 ถึง 500 W", "อินพุตจากแผงสูงสุด 60 V และ 16 A กระแสลัดวงจร 20 A", "ประสิทธิภาพสูงสุด 97.4%", "ช่วงความถี่ 45 ถึง 65 Hz", "IP67 รับประกัน 25 ปี"])),
- ("huawei-sun2000-5ktl-l1", "Huawei-SUN2000-2-3-4-5KTL-L1-Datasheet_V01.pdf",
+ ("huawei-sun2000-5ktl-l1", "Huawei-SUN2000-2-3-4-5KTL-L1-Datasheet_V01_WM_20261217.pdf",
   ("String inverter · 1-phase · battery-ready", "Huawei SUN2000-2/3/4/5KTL-L1", "Single-phase inverter with two trackers and a battery input.",
    ["Output: 2 to 5 kW", "PV input: up to 600 V, 12.5 A per tracker, short circuit 18 A", "Huawei battery: 5 to 30 kWh", "Maximum efficiency 98.4%", "IP65"]),
   ("สตริงอินเวอร์เตอร์ · 1 เฟส · รองรับแบตเตอรี่", "Huawei SUN2000-2/3/4/5KTL-L1", "อินเวอร์เตอร์ 1 เฟส มี MPPT สองชุด และช่องต่อแบตเตอรี่",
    ["กำลังไฟออก 2 ถึง 5 kW", "อินพุต PV สูงสุด 600 V, 12.5 A ต่อ MPPT กระแสลัดวงจร 18 A", "แบตเตอรี่ Huawei 5 ถึง 30 kWh", "ประสิทธิภาพสูงสุด 98.4%", "IP65"])),
- ("sun-5k-g", "SUN-5K-G-Single-Phase-String-Inverter-Datasheet.pdf",
+ ("sun-5k-g", "SUN-5K-G-Single-Phase-String-Inverter-Datasheet_WM_20261217.pdf",
   ("String inverter · 1-phase", "SUN-5K-G single-phase string inverter", "On-grid inverter of 5 kW with two trackers and zero-export function.",
    ["Output: 5 kW rated, 5.5 kW maximum", "PV input: up to 550 V, 13 A per tracker, short circuit 19.5 A", "Maximum efficiency 97.5%", "Frequency range 47 to 52 Hz", "IP65, built-in AFCI"]),
   ("สตริงอินเวอร์เตอร์ · 1 เฟส", "SUN-5K-G สตริงอินเวอร์เตอร์ 1 เฟส", "อินเวอร์เตอร์ออนกริด 5 kW มี MPPT สองชุด และฟังก์ชันกันไฟย้อน",
@@ -39,13 +39,13 @@ L = {
   desc="Manufacturers' datasheets for solar inverters and microinverters used in our designs: ATMOCE, Huawei and SUN-5K-G. Free PDF downloads.",
   eb="Technical · Datasheets", h1="Product datasheets,<br>in one place.", lede="Makers’ datasheets for equipment in our designs. The key figures are listed beside each file.",
   h2="Inverters", small="datasheets", pg="pages", lang="English", open="Open PDF", dl="Download", alt="First page of the datasheet:",
-  note="Each datasheet belongs to its manufacturer and is shown as issued. Specifications can change, so check the label on the unit before you design or install.",
+  note="Each datasheet belongs to its manufacturer. We added only the Solar ESS watermark. Specifications can change, so check the label on the unit before you design or install.",
   q="Not sure which one fits your site?", qp="Tell us about your loads and roof. We will check the match for you.", cta="Book a consultation", date="17 Dec 2026", added="Added"),
  "th": dict(src="th/technical-notes.html", out="th/datasheets.html", title="ดาต้าชีตอุปกรณ์ | Solar ESS",
   desc="ดาต้าชีตจากผู้ผลิตสำหรับอินเวอร์เตอร์และไมโครอินเวอร์เตอร์ที่ใช้ในงานออกแบบของเรา: ATMOCE, Huawei และ SUN-5K-G ดาวน์โหลด PDF ได้ฟรี",
   eb="ข้อมูลเทคนิค · ดาต้าชีต", h1="ดาต้าชีตอุปกรณ์<br>รวมไว้ในที่เดียว", lede="ดาต้าชีตจากผู้ผลิตของอุปกรณ์ในงานออกแบบของเรา พร้อมค่าสำคัญข้างแต่ละไฟล์",
   h2="อินเวอร์เตอร์", small="ไฟล์", pg="หน้า", lang="ภาษาอังกฤษ", open="เปิด PDF", dl="ดาวน์โหลด", alt="หน้าแรกของดาต้าชีต",
-  note="ดาต้าชีตแต่ละฉบับเป็นของผู้ผลิต และแสดงตามต้นฉบับ ข้อมูลจำเพาะอาจเปลี่ยนแปลงได้ โปรดตรวจสอบป้ายบนตัวเครื่องก่อนออกแบบหรือติดตั้ง",
+  note="ดาต้าชีตแต่ละฉบับเป็นของผู้ผลิต เราเพิ่มเฉพาะลายน้ำ Solar ESS เท่านั้น ข้อมูลจำเพาะอาจเปลี่ยนแปลงได้ โปรดตรวจสอบป้ายบนตัวเครื่องก่อนออกแบบหรือติดตั้ง",
   q="ไม่แน่ใจว่ารุ่นไหนเหมาะกับหน้างานของคุณ", qp="บอกเราเรื่องโหลดและหลังคาของคุณ เราจะช่วยตรวจสอบความเหมาะสมให้", cta="ขอคำปรึกษา", date="17 ธ.ค. 2569", added="เพิ่มเมื่อ"),
 }
 

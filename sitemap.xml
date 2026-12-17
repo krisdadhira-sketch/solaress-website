@@ -577,4 +577,18 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://solaress.org/th/prices"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://solaress.org/prices"/>
   </url>
+  <url>
+    <loc>https://solaress.org/datasheets</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://solaress.org/datasheets"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://solaress.org/th/datasheets"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://solaress.org/datasheets"/>
+  </url>
+  <url>
+    <loc>https://solaress.org/th/datasheets</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://solaress.org/datasheets"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://solaress.org/th/datasheets"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://solaress.org/datasheets"/>
+  </url>
 </urlset>

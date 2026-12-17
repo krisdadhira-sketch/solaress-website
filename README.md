@@ -192,3 +192,7 @@ Outdoor designs (Nov 2026): 11 pictures picked from Pictures/3 Company & Marketi
 - Update the list: `python3 tools/prices_page.py path/to/Solar_ESS_Products_..._WM_....pdf` (rewrites `pricelist.json` and both pages; edit `REV`, `REV_TH`, `N_ITEMS` at the top first), then `tools/analytics_tag.py`, `tools/form_ink.py`, `tools/accessibility.py`, `tools/site_search.py`.
 - Menu item "Products & Prices" / "สินค้าและราคา" in the Services dropdown: `tools/projects_menu.py`.
 - The admin /products page now carries Rev14 (internal edition with codes, watermarked PDF).
+
+## Datasheets page (/datasheets, /th/datasheets, Dec 2026)
+
+Manufacturers' datasheets (Technical dropdown > Datasheets), kept as issued, without a Solar ESS watermark. Never name a supplier: use the maker's model number. To add one: put the PDF in `downloads/`, add a row to `D` in `tools/datasheets_page.py`, then run `python3 tools/datasheets_page.py`, `tools/build_share.py` and `tools/site_search.py`.

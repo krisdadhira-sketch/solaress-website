@@ -17,6 +17,22 @@ SHOW = 10
 
 # Public pages published outside the news feed: (date, en title, en text, en link, th title, th text, th link)
 SITE = [
+ (date(2026, 12, 17), 'Illustrated guide: how off-grid AC coupling works',
+  'Drawings show a full day, how frequency controls the solar, and what to plan for when the battery is full or empty.', "/technical-notes.html#offgrid-ac-coupling-illustrated",
+  'คู่มือภาพประกอบ: AC Coupling แบบออฟกริดทำงานอย่างไร',
+  'ภาพประกอบแสดงการทำงานตลอดวัน การใช้ความถี่ควบคุมโซลาร์ และสิ่งที่ต้องเตรียมเมื่อแบตเตอรี่เต็มหรือหมด', "/th/technical-notes.html#offgrid-ac-coupling-illustrated"),
+ (date(2026, 12, 17), 'Sample drawing: AC coupling and DC coupling on one single-line diagram, 16 kW',
+  'An A3 sample drawing of one off-grid system that uses both, shaded in two colours to show the difference.', "/technical-notes.html#sld-ac-dc-coupling-16kw",
+  'แบบตัวอย่าง: AC Coupling และ DC Coupling ใน Single-Line Diagram เดียวกัน 16 kW',
+  'แบบตัวอย่างขนาด A3 ของระบบออฟกริดที่ใช้ทั้งสองวิธี แรเงาสองสีให้เห็นความแตกต่างได้ง่าย', "/th/technical-notes.html#sld-ac-dc-coupling-16kw"),
+ (date(2026, 12, 17), 'Off-grid single-line diagram set: 5 kW to 200 kW, AC-coupled and DC-coupled',
+  'Nine A3 sample sheets for four system sizes, each with a DC-coupled and an AC-coupled drawing.', "/technical-notes.html#sld-set-ac-dc-coupled",
+  'ชุด Single-Line Diagram ออฟกริด 5 kW ถึง 200 kW ทั้ง AC และ DC Coupling',
+  'แบบตัวอย่างขนาด A3 เก้าแผ่น สำหรับระบบสี่ขนาด แต่ละขนาดมีทั้งแบบ DC Coupling และ AC Coupling', "/th/technical-notes.html#sld-set-ac-dc-coupled"),
+ (date(2026, 12, 17), 'New page: Product datasheets, in one place',
+  'Makers’ datasheets for equipment in our designs, with the key figures listed beside each file.', "/datasheets.html",
+  'หน้าใหม่: ดาต้าชีตอุปกรณ์ รวมไว้ในที่เดียว',
+  'ดาต้าชีตจากผู้ผลิตของอุปกรณ์ในงานออกแบบของเรา พร้อมค่าสำคัญข้างแต่ละไฟล์', "/th/datasheets.html"),
  (date(2026, 12, 17), 'Single-line diagram: off-grid AC-coupled system, 33.8 kWp and 64 kWh',
   'A sample A3 drawing with breaker, cable and settings tables for an off-grid solar, battery and generator system.', "/technical-notes.html#sld-offgrid-ac-coupled",
   'ไดอะแกรมเส้นเดียว (SLD): ระบบออฟกริดแบบ AC Coupling 33.8 kWp แบตเตอรี่ 64 kWh',

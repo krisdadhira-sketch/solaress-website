@@ -17,6 +17,10 @@ SHOW = 10
 
 # Public pages published outside the news feed: (date, en title, en text, en link, th title, th text, th link)
 SITE = [
+ (date(2026, 12, 18), 'Illustrated comparison: Solis 18K vs GoodWe 20K, three-phase hybrids for 48 V batteries',
+  'Battery power, solar inputs, uneven phase loads and backup compared, with a guide to which fits your site.', "/technical-notes.html#hybrid-inverter-solis-18k-vs-goodwe-20k",
+  'เปรียบเทียบพร้อมภาพประกอบ: Solis 18K กับ GoodWe 20K ไฮบริด 3 เฟส สำหรับแบตเตอรี่ 48 V',
+  'เปรียบเทียบกำลังแบตเตอรี่ อินพุตโซลาร์ โหลดไม่สมดุล และการสำรองไฟ พร้อมแนวทางเลือกให้เหมาะกับหน้างาน', "/th/technical-notes.html#hybrid-inverter-solis-18k-vs-goodwe-20k"),
  (date(2026, 12, 18), 'Illustrated guide: upgrading your electricity meter for a home EV charger (PEA areas)',
   'Which meter size you need, the TOU option, the five steps with PEA, the wiring to have ready and the documents.', "/technical-notes.html#ev-charger-meter-upgrade-pea",
   'คู่มือภาพประกอบ: ขยายมิเตอร์ไฟฟ้าเพื่อติดตั้งเครื่องชาร์จ EV ที่บ้าน (เขต กฟภ.)',

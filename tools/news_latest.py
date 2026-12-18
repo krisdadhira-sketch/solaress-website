@@ -17,6 +17,10 @@ SHOW = 10
 
 # Public pages published outside the news feed: (date, en title, en text, en link, th title, th text, th link)
 SITE = [
+ (date(2026, 12, 18), 'Illustrated comparison: AIKO, LONGi or Jinko, which solar panel should you choose?',
+  'Three Tier-1 panels compared on cell technology, efficiency, heat and shading, with our pick for each kind of roof.', "/technical-notes.html#panel-comparison-aiko-longi-jinko",
+  'เปรียบเทียบพร้อมภาพประกอบ: AIKO, LONGi หรือ Jinko ควรเลือกแผงโซลาร์ยี่ห้อไหน',
+  'เปรียบเทียบแผง Tier-1 สามยี่ห้อ ทั้งเทคโนโลยีเซลล์ ประสิทธิภาพ ความร้อน และเงาบัง พร้อมแผงที่เราเลือกสำหรับหลังคาแต่ละแบบ', "/th/technical-notes.html#panel-comparison-aiko-longi-jinko"),
  (date(2026, 12, 17), 'Illustrated guide: how off-grid AC coupling works',
   'Drawings show a full day, how frequency controls the solar, and what to plan for when the battery is full or empty.', "/technical-notes.html#offgrid-ac-coupling-illustrated",
   'คู่มือภาพประกอบ: AC Coupling แบบออฟกริดทำงานอย่างไร',

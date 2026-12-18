@@ -17,6 +17,10 @@ SHOW = 10
 
 # Public pages published outside the news feed: (date, en title, en text, en link, th title, th text, th link)
 SITE = [
+ (date(2026, 12, 18), 'Illustrated guide: upgrading your electricity meter for a home EV charger (PEA areas)',
+  'Which meter size you need, the TOU option, the five steps with PEA, the wiring to have ready and the documents.', "/technical-notes.html#ev-charger-meter-upgrade-pea",
+  'คู่มือภาพประกอบ: ขยายมิเตอร์ไฟฟ้าเพื่อติดตั้งเครื่องชาร์จ EV ที่บ้าน (เขต กฟภ.)',
+  'ต้องใช้มิเตอร์ขนาดไหน ทางเลือก TOU ขั้นตอน 5 ข้อกับ กฟภ. ระบบไฟที่ต้องเตรียม และเอกสาร', "/th/technical-notes.html#ev-charger-meter-upgrade-pea"),
  (date(2026, 12, 18), 'Illustrated comparison: AIKO, LONGi or Jinko, which solar panel should you choose?',
   'Three Tier-1 panels compared on cell technology, efficiency, heat and shading, with our pick for each kind of roof.', "/technical-notes.html#panel-comparison-aiko-longi-jinko",
   'เปรียบเทียบพร้อมภาพประกอบ: AIKO, LONGi หรือ Jinko ควรเลือกแผงโซลาร์ยี่ห้อไหน',

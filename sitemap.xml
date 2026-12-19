@@ -464,6 +464,20 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://solaress.org/th/ongoing"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://solaress.org/ongoing"/>
   </url>
+  <url>
+    <loc>https://solaress.org/national-park-sites</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://solaress.org/national-park-sites"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://solaress.org/th/national-park-sites"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://solaress.org/national-park-sites"/>
+  </url>
+  <url>
+    <loc>https://solaress.org/th/national-park-sites</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://solaress.org/national-park-sites"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://solaress.org/th/national-park-sites"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://solaress.org/national-park-sites"/>
+  </url>
 <url><loc>https://solaress.org/contract</loc></url><url><loc>https://solaress.org/th/contract</loc></url>  <url>
     <loc>https://solaress.org/design</loc>
     <lastmod>2026-11-11</lastmod>

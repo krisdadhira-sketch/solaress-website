@@ -17,6 +17,14 @@ SHOW = 10
 
 # Public pages published outside the news feed: (date, en title, en text, en link, th title, th text, th link)
 SITE = [
+ (date(2026, 12, 19), 'Energy Critics: Will 2026 be the hottest year on record? James Hansen\'s forecast',
+  'A new video summary: 2026 overtook 2024 from July, and Hansen expects 2027 to be hotter still.', "/critics.html#v-vzv39IRaGeU",
+  'Energy Critics: ลุ้น ปี 2026 จะเป็นปีที่โลกร้อนที่สุดในประวัติศาสตร์หรือไม่',
+  'สรุปวิดีโอใหม่: ปี 2026 เริ่มแซงปี 2024 ตั้งแต่กรกฎาคม และ ดร.แฮนเซน คาดว่าปี 2027 จะร้อนกว่านี้อีก', "/th/critics.html#v-vzv39IRaGeU"),
+ (date(2026, 12, 19), 'New page: National Park Sites Map, from Ratchaburi to Trang',
+  'Map of 48 national park offices and ranger stations, with head-office addresses and how to get there by road or boat.', "/national-park-sites.html",
+  'หน้าใหม่: แผนที่หน่วยงานอุทยานแห่งชาติ ตั้งแต่ราชบุรีถึงตรัง',
+  'แผนที่ที่ทำการและหน่วยพิทักษ์อุทยานแห่งชาติ 48 แห่ง พร้อมที่อยู่และวิธีเดินทางทางรถหรือทางเรือ', "/th/national-park-sites.html"),
  (date(2026, 12, 18), 'Illustrated comparison: Solis 18K vs GoodWe 20K, three-phase hybrids for 48 V batteries',
   'Battery power, solar inputs, uneven phase loads and backup compared, with a guide to which fits your site.', "/technical-notes.html#hybrid-inverter-solis-18k-vs-goodwe-20k",
   'เปรียบเทียบพร้อมภาพประกอบ: Solis 18K กับ GoodWe 20K ไฮบริด 3 เฟส สำหรับแบตเตอรี่ 48 V',

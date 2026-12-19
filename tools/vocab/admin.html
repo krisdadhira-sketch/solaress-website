@@ -25,13 +25,14 @@
 .detail .tests button{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--white);padding:6px 2px;cursor:pointer}
 .detail .tests button[disabled]{cursor:default;opacity:.35}
 .attempts{margin-top:14px;font-size:14px}
+.advice{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}.advice textarea{width:100%;min-height:80px;font:inherit;font-size:15px;padding:10px;border:1.5px solid var(--line);color:#0A0E2E;background:#fff}.advice select{font:inherit;padding:8px;border:1.5px solid var(--line);color:#0A0E2E;background:#fff}.advice .ai{font-size:14px;border-bottom:1px dashed var(--line);padding:6px 0;white-space:pre-wrap}.advice .ai small{font-family:var(--mono);font-size:11px;color:var(--mute)}
 .attempts pre{white-space:pre-wrap;font-family:var(--mono);font-size:12px;background:var(--white);border:1px solid var(--line);padding:12px;max-height:320px;overflow:auto}
 [hidden]{display:none!important}
 </style>
 <main>
 <section id="a-login" class="dark band" style="padding-block:72px"><div class="wrap">
 <p class="eyebrow">Teacher</p><h1 style="font-size:clamp(36px,6vw,64px)">Vocabulary test<br>results.</h1>
-<p class="lede" style="margin-top:18px">Every student's scores across the 100 synonym tests. Enter the teacher password.</p>
+<p class="lede" style="margin-top:18px">Every student's scores across all vocabulary tests, with advice to each student. Enter the teacher password.</p>
 <form class="vform" id="a-form" novalidate style="margin-top:28px">
 <label>Teacher password<input id="a-pw" type="password" autocomplete="current-password" required></label>
 <button class="btn" type="submit">Open results</button><p class="vmsg" role="status"></p></form>
@@ -46,7 +47,8 @@
 <div class="vtools"><input id="a-q" type="search" placeholder="Search name, email or school"><button class="btn" id="a-csv" type="button">Download CSV</button><button class="btn dark-ghost" id="a-ref" type="button">Refresh</button><button class="btn dark-ghost" id="a-out" type="button">Lock</button></div>
 <div class="tscroll"><table class="tbl" id="a-tbl"><thead><tr>
 <th data-k="name">Student</th><th data-k="school">School / class</th><th data-k="taken" class="num">Tests taken</th><th data-k="passed" class="num">Passed</th><th data-k="avg" class="num">Avg best</th><th data-k="highest" class="num">Highest test</th><th data-k="lastTs" class="num">Last activity</th></tr></thead><tbody></tbody></table></div>
-<p style="font-size:13px;color:var(--mute);margin-top:12px">Click a student to see each test, every attempt and their answers. Passed = 16/20 or more.</p>
+<p style="font-size:13px;color:var(--mute);margin-top:12px">Click a student to see each test, every attempt and their answers, and to send them advice (they see it when they log in). Passed = 16/20 or more.</p>
+<p style="font-size:13px;color:var(--mute);margin-top:6px">Student sign-up link for the Prefix &amp; Suffix test: <b>www.solaress.org/vocabulary.html?track=prefix&amp;join</b> · <a href="/downloads/SolarESS_English_Prefix_Suffix_Test_P1_Rev01_WM_20261219.pdf" target="_blank" rel="noopener">Printable test (PDF)</a> · <a href="/downloads/Solar-ESS-Internal-English-Prefix-Suffix-Test-P1-Answer-Key_Rev01_WM_20261219.pdf" target="_blank" rel="noopener">Answer key (admin only)</a></p>
 </div></section>
 </main>
 <script>
@@ -79,10 +81,15 @@ function draw(){var S=data.students,att=0,tot=0,cnt=0,wk=Date.now()-7*864e5,act=
 function lab(n){return n>115?'P'+(n-115):n>110?'W'+(n-110):n>100?'S'+(n-100):String(n)}
 function detail(s){var b='';for(var n=1;n<=116;n++){var t=s.tests[n];b+='<button type="button" data-n="'+n+'" '+(t?'':'disabled')+' title="Test '+lab(n)+(t?': best '+t.best+'/20, '+t.attempts.length+' attempt(s)':'')+'" style="'+(t?(t.best>=16?'background:#e3f6ea':'background:#DCE6FD'):'')+'">'+lab(n)+(t?'<br><b>'+t.best+'</b>':'')+'</button>'}
  return '<div class="detail" data-e="'+esc(s.email)+'"><b>'+esc(s.name)+'</b> · joined '+when(Date.parse(s.created))+' · '+s.attempts+' attempts<div class="tests">'+b+'</div><div class="attempts"></div>'+
+ '<div class="advice"><b>Advice to '+esc(s.name)+'</b>'+((s.advice||[]).map(function(x){return '<div class="ai"><small>'+when(x.ts)+(x.n?' · Test '+lab(x.n):'')+' · <a href="#" class="adel" data-id="'+esc(x.id)+'">delete</a></small><br>'+esc(x.text)+'</div>'}).join('')||'<div class="ai" style="color:var(--mute)">No advice sent yet.</div>')+
+ '<p style="margin:10px 0 6px"><select class="an"><option value="">General advice</option>'+Object.keys(s.tests).map(Number).sort(function(a,b){return a-b}).map(function(n){return '<option value="'+n+'">About test '+lab(n)+' (best '+s.tests[n].best+'/20)</option>'}).join('')+'</select></p><textarea class="at" placeholder="Write advice for this student, e.g. what to revise and which test to try next"></textarea><p style="margin-top:8px"><button type="button" class="btn asend">Send advice</button> <span class="amsg" style="font-size:13px"></span></p></div>'+
  '<p style="margin-top:14px;font-size:13px"><a href="#" class="reset">Set a new password for this student</a></p></div>'}
+async function advise(s,body){var r=await fetch(API+'?a=advise',{method:'POST',headers:{'x-admin-password':pw,'content-type':'application/json'},body:JSON.stringify(Object.assign({email:s.email},body))});var j={};try{j=await r.json()}catch(e){}if(!r.ok)throw new Error(j.error||'Could not save the advice.');s.advice=j.advice;draw()}
 document.querySelector('#a-tbl tbody').onclick=async function(e){
  var tr=e.target.closest('tr.st');if(tr){open=open===tr.dataset.e?null:tr.dataset.e;draw();return}
  var d=e.target.closest('.detail');if(!d)return;var s=data.students.find(function(x){return x.email===d.dataset.e});
+ if(e.target.closest('.asend')){var t=d.querySelector('.at').value.trim(),m=d.querySelector('.amsg');if(!t){m.textContent='Write some advice first.';return}m.textContent='Sending…';try{await advise(s,{text:t,n:+d.querySelector('.an').value||null})}catch(x){m.textContent=x.message}return}
+ if(e.target.closest('.adel')){e.preventDefault();if(!confirm('Delete this advice?'))return;try{await advise(s,{remove:e.target.closest('.adel').dataset.id})}catch(x){alert(x.message)}return}
  if(e.target.closest('.reset')){e.preventDefault();var np=prompt('New password for '+s.name+' (at least 6 characters):');if(!np)return;
   try{var r=await fetch(API+'?a=reset',{method:'POST',headers:{'x-admin-password':pw,'content-type':'application/json'},body:JSON.stringify({email:s.email,password:np})});var j=await r.json();alert(r.ok?'Password changed. Tell the student their new password.':j.error)}catch(x){alert('Could not change the password.')}return}
  var b=e.target.closest('button[data-n]');if(!b)return;var n=+b.dataset.n,t=s.tests[n],box=d.querySelector('.attempts');

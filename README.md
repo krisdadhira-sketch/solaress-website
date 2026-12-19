@@ -9,6 +9,8 @@ Static site for www.solaress.org. `index.html` is the home page; `thanks.html` i
 - Backend: `netlify/functions/vocab/vocab.mjs` at `/api/vocab`. Accounts, attempts and scores are stored in Netlify Blobs (store `vocab`). The answer key is `netlify/functions/vocab/bank.json` and is only sent to students after they submit.
 - Email: every finished test is also posted to the Netlify form `vocab-results`. Add a form notification for that form in Netlify (Forms > Form notifications > Email) to receive results by email.
 - Teacher password: set `VOCAB_ADMIN_PASSWORD` in Netlify environment variables to change it.
+- Teacher advice: on vocab-admin, open a student and send advice (general or about one test). Stored in Blobs `advice/<email>`; students see it at the top of their page after logging in.
+- Student sign-up link (opens the New student form): www.solaress.org/vocabulary.html?track=prefix&join. Printable P1 test: `downloads/SolarESS_English_Prefix_Suffix_Test_P1_Rev01_WM_20261219.pdf`; answer key is admin-only (`downloads/Solar-ESS-Internal-...Answer-Key...pdf`, gated by admin-gate).
 
 ## Installer partners (/partners, /th/partners)
 

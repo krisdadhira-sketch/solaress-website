@@ -231,6 +231,8 @@ addEventListener('resize',function(){if(innerWidth>900&&h.classList.contains('mo
 .vform input{font:inherit;font-size:18px;color:var(--white);background:transparent;border:0;border-bottom:1.5px solid rgba(255,255,255,.4);padding:8px 0;border-radius:0;text-transform:none;letter-spacing:0}
 .vmsg{min-height:22px;font-size:14px}.vmsg.err{color:#ff8fa6}
 .steps{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:10px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+.vadvice{border:1.5px solid var(--hot);background:#fff;padding:18px 20px;margin-top:24px}.vadvice h3{margin:0 0 6px}.vadvice .ai{border-top:1px solid var(--line);padding:10px 0 4px;font-size:15px;white-space:pre-wrap}.vadvice .ai small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:4px}
+.vjoin{border:1.5px solid var(--hot);padding:12px 14px;margin-top:22px;font-size:15px}
 .steps li::before{content:"→ ";color:var(--hot)}
 .vbar{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:end;justify-content:space-between}
 .vstat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:28px}
@@ -292,6 +294,7 @@ addEventListener('resize',function(){if(innerWidth>900&&h.classList.contains('mo
 <div><p class="eyebrow">English vocabulary · คำศัพท์ภาษาอังกฤษ</p>
 <h1 style="font-size:clamp(36px,6vw,64px)">100 synonym<br>tests.</h1>
 <p class="lede" style="margin-top:18px">Twenty questions per test. Pick the word that means the same as the word shown. Test 1 starts with everyday words; test 100 ends with words most native speakers find hard.</p>
+<p class="vjoin" id="v-join" hidden><b>Prefix &amp; Suffix test (tricky level).</b> New here? Choose <b>New student</b>, enter your name, email and a password you choose. Your scores are saved, and your teacher can follow your progress and send you advice.</p>
 <ul class="steps"><li>10 levels · 10 tests each · 2,000 words</li><li>Your score is saved after every test</li><li>Retake any test to beat your best</li><li>New: Prefix &amp; Suffix · 20 tricky questions</li><li>Word Power · 100 advanced words (5 tests)</li><li>10 solar electrical vocabulary tests · คำศัพท์ไฟฟ้าโซลาร์</li></ul></div>
 <div>
 <div class="vtabs" role="tablist"><button type="button" role="tab" id="t-login" aria-selected="true">Log in</button><button type="button" role="tab" id="t-reg" aria-selected="false">New student</button></div>
@@ -319,6 +322,7 @@ addEventListener('resize',function(){if(innerWidth>900&&h.classList.contains('mo
 <div class="vactions" style="margin:0"><button class="btn" id="v-next" type="button">Start next test</button><button class="btn dark-ghost" id="v-out" type="button">Log out</button></div></div>
 <div class="vstat"><div><b id="s-done">0</b><span>Tests taken</span></div><div><b id="s-pass">0</b><span>Passed (16/20+)</span></div><div><b id="s-avg">–</b><span>Average best score</span></div><div><b id="s-level">1</b><span>Current level</span></div></div>
 <div class="vlegend"><span><i></i>Not taken</span><span><i style="background:var(--sky);border-color:#b8c8f5"></i>Taken</span><span><i style="background:#e3f6ea;border-color:#9bd3ae"></i>Passed 16/20 or more</span><span><i style="border-color:var(--hot)"></i>Recommended next</span></div>
+<div id="v-advice" class="vadvice" hidden></div>
 <div id="v-levels"></div>
 </div></section>
 
@@ -382,7 +386,7 @@ async function home(){
  $('s-done').textContent=taken.length;$('s-pass').textContent=pass.length;
  $('s-avg').textContent=taken.length?(taken.reduce(function(a,t){return a+t.best},0)/taken.length).toFixed(1)+'/20':'–';
  var nx=nextTest();$('s-level').textContent=Math.ceil(nx/10);
- var h='<div class="vsolar" id="v-prefix"><h3 style="margin:0">Prefix &amp; Suffix <span style="font-weight:500">· tricky level</span></h3><p style="margin:8px 0 0;font-size:15px;color:var(--mute)">20 questions on prefixes and suffixes that trip people up: <i>inflammable</i>, <i>invaluable</i>, <i>il-</i> or <i>ir-</i>, and spellings that change, like <i>pronunciation</i>.</p><div class="vgrid">';
+ var h='<div class="vsolar" id="v-prefix"><h3 style="margin:0">Prefix &amp; Suffix <span style="font-weight:500">· tricky level</span></h3><p style="margin:8px 0 0;font-size:15px;color:var(--mute)">20 questions on prefixes and suffixes that trip people up: <i>inflammable</i>, <i>invaluable</i>, <i>il-</i> or <i>ir-</i>, and spellings that change, like <i>pronunciation</i>. <a href="/downloads/SolarESS_English_Prefix_Suffix_Test_P1_Rev01_WM_20261219.pdf" target="_blank" rel="noopener">Printable PDF</a></p><div class="vgrid">';
  for(var p=116;p<=116;p++){var pt=d.tests[p-1];if(!pt)continue;var pc=pt.best>=16?'pass':pt.attempts?'done':'';
   h+='<button type="button" class="'+pc+'" data-n="'+p+'" aria-label="Prefix and Suffix test '+(p-115)+', '+PT[p-116]+(pt.attempts?', best '+pt.best+' of 20':', not taken')+'"><b>P'+(p-115)+'</b><small>'+esc(PT[p-116])+'</small><span>'+(pt.attempts?pt.best+'/20':'—')+'</span></button>'}
  h+='</div></div>';
@@ -398,6 +402,7 @@ async function home(){
   for(var n=(L-1)*10+1;n<=L*10;n++){var t=d.tests[n-1],c=t.best>=16?'pass':t.attempts?'done':'';if(n===nx)c+=' next';
    h+='<button type="button" class="'+c+'" data-n="'+n+'" aria-label="Test '+n+(t.attempts?', best '+t.best+' of 20':', not taken')+'"><b>'+n+'</b><span>'+(t.attempts?t.best+'/20':'—')+'</span></button>'}
   h+='</div></div>'}
+ var adv=d.advice||[],av=$('v-advice');av.hidden=!adv.length;av.innerHTML=adv.length?'<h3>Advice from your teacher</h3>'+adv.slice(0,10).map(function(x){return '<div class="ai"><small>'+new Date(x.ts).toLocaleDateString('en-GB',{timeZone:'Asia/Bangkok',day:'2-digit',month:'short',year:'numeric'})+(x.n?' · '+esc(tName(x.n)):'')+'</small>'+esc(x.text)+'</div>'}).join(''):'';
  $('v-levels').innerHTML=h;show('v-home');
  if(/[?&]track=solar/.test(location.search)||location.hash==='#solar'){var sv=$('v-solar');if(sv)sv.scrollIntoView({block:'start'})}
  if(/[?&]track=prefix/.test(location.search)||location.hash==='#prefix'){var pv=$('v-prefix');if(pv)pv.scrollIntoView({block:'start'})}
@@ -438,6 +443,7 @@ function result(r){
   '<label class="is-ans">✓ '+esc(x.answer)+'</label>'+(x.correct?'':'<label class="is-wrong">'+esc(x.chosen||'no answer')+'</label>')+'</div></div>'}).join('');
  show('v-res')}
 $('r-home').onclick=function(){home()};
+if(/[?&](join|register)\b/.test(location.search)||/[?&]track=prefix/.test(location.search)){$('v-join').hidden=false;if(/[?&](join|register)\b/.test(location.search))tab(true)}
 if(token)home().catch(function(){show('v-auth')});else show('v-auth');
 })();
 </script>

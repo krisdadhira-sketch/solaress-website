@@ -17,6 +17,14 @@ SHOW = 10
 
 # Public pages published outside the news feed: (date, en title, en text, en link, th title, th text, th link)
 SITE = [
+ (date(2026, 12, 20), 'Technical report: why every load must be after the main breaker in the MDB',
+  'PEA rules, the Thai installation standard, other countries\' codes and backfeed cases on connections ahead of the main breaker.', "/technical-notes.html#loads-after-mdb-main-breaker",
+  'รายงานทางเทคนิค: ทำไมทุกโหลดต้องต่ออยู่หลังเมนเบรกเกอร์ในตู้ MDB',
+  'ระเบียบ กฟภ. มาตรฐานการติดตั้งของไทย มาตรฐานต่างประเทศ และกรณีไฟย้อน เรื่องการต่ออุปกรณ์ก่อนเมนเบรกเกอร์', "/th/technical-notes.html#loads-after-mdb-main-breaker"),
+ (date(2026, 12, 20), 'Case study: a 5 kWp plant whose yield halved, with no inverter alarm',
+  'Monitoring data from 2024 to 2026, a low string reading, likely causes and a site visit plan.', "/technical-notes.html#case-5kwp-yield-halved-75110",
+  'กรณีศึกษา: ระบบ 5 kWp ที่ผลิตไฟลดลงครึ่งหนึ่ง โดยอินเวอร์เตอร์ไม่แจ้งเตือน',
+  'ข้อมูลจากระบบติดตามปี 2567–2569 ค่าสตริงที่ต่ำ สาเหตุที่เป็นไปได้ และแผนการเข้าตรวจหน้างาน', "/th/technical-notes.html#case-5kwp-yield-halved-75110"),
  (date(2026, 12, 19), 'Energy Critics: Will 2026 be the hottest year on record? James Hansen\'s forecast',
   'A new video summary: 2026 overtook 2024 from July, and Hansen expects 2027 to be hotter still.', "/critics.html#v-vzv39IRaGeU",
   'Energy Critics: ลุ้น ปี 2026 จะเป็นปีที่โลกร้อนที่สุดในประวัติศาสตร์หรือไม่',

@@ -1,1 +1,108 @@
-[]
+[
+  {
+    "pdf": "News_Thailand-Solar-Subsidy-Cap-75000_EN_Rev01_20261220.pdf",
+    "pdf_th": "News_Thailand-Solar-Subsidy-Cap-75000_TH_Rev01_20261220.pdf",
+    "pdf_th_note": "Thai PDF for the Thai article in th/news.html.",
+    "publish_on": "2026-12-20",
+    "id": "thailand-solar-subsidy-cap-75000",
+    "topics": "subsidy",
+    "eyebrow": "Policy",
+    "title": "Thailand raises the household solar subsidy cap to 75,000 baht and lowers the minimum size to 3 kW",
+    "lede": "The Cabinet has agreed to raise the most a household can receive under the People's Solar Initiative from 50,000 to 75,000 baht, and to allow smaller 3 kW systems. Here is what changed, what is still open, and what it means if you plan to register.",
+    "bullets": [
+      "<b>The cap.</b> The subsidy pays the actual installation cost up to a new cap of <b>75,000 baht</b> per household, up from 50,000 baht (+50%). Below the cap the cost is covered in full; above it, the household pays the difference.",
+      "<b>Smaller systems.</b> The minimum system size falls from <b>5 kW to 3 kW</b>. Nation Thailand reports that many households did not want to borrow extra money for a 5 kW system; rooftop, ground-mounted and floating systems are all allowed.",
+      "<b>Budget and target.</b> The first-phase budget of 50 billion baht covers about 666,000 homes at the full cap, against a target of one million; more money is to be sought once the first allocation is used. Earlier reports linked the funding to the government's 400-billion-baht loan decree.",
+      "<b>Installers.</b> The Interior Ministry will screen solar companies on their finances, engineers and number of technicians. The bank guarantee required from each company falls from 50,000 to 30,000 baht, and four state banks will offer installers low-interest working capital.",
+      "<b>Selling power.</b> According to the report, MEA and PEA will buy exported electricity at <b>2.20 baht per unit</b>. A 3 kW system produces roughly 12 units on a typical day. Detailed guidelines and the registration timetable had not been published at the time of the report."
+    ],
+    "thailand_note": "More homes can now take part, because a 3 kW system often costs less than the new cap. The right size still depends on how much electricity you use in the daytime: power you use yourself saves your full tariff, while exported power earns 2.20 baht a unit. <b>One thing to do:</b> before signing, look at your last 12 electricity bills, ask any installer for a written quote that lists system size, equipment, mounting and paperwork, and check the final rules on official government channels once they are published. Our <a href=\"/solar-subsidy-50000.html\">subsidy guide</a> explains the scheme step by step.",
+    "eyebrow_th": "นโยบาย",
+    "title_th": "รัฐบาลเพิ่มเพดานเงินอุดหนุนโซลาร์บ้านเป็น 75,000 บาท และลดขนาดขั้นต่ำเหลือ 3 kW",
+    "lede_th": "คณะรัฐมนตรีเห็นชอบเพิ่มเงินอุดหนุนสูงสุดต่อครัวเรือนในโครงการโซลาร์ภาคประชาชนจาก 50,000 เป็น 75,000 บาท และอนุญาตระบบขนาดเล็ก 3 kW สรุปว่าอะไรเปลี่ยนไป อะไรยังไม่ชัดเจน และมีความหมายอย่างไรหากคุณวางแผนจะลงทะเบียน",
+    "bullets_th": [
+      "<b>เพดานเงินอุดหนุน</b> รัฐจ่ายตามค่าติดตั้งจริงไม่เกินเพดานใหม่ <b>75,000 บาท</b> ต่อครัวเรือน จากเดิม 50,000 บาท (เพิ่มขึ้น 50%) ถ้าค่าติดตั้งไม่เกินเพดาน รัฐจ่ายให้ทั้งหมด ถ้าเกิน ครัวเรือนจ่ายส่วนต่างเอง",
+      "<b>ระบบขนาดเล็กลง</b> ขนาดขั้นต่ำลดจาก <b>5 kW เหลือ 3 kW</b> Nation Thailand รายงานว่าหลายครัวเรือนไม่ต้องการกู้เงินเพิ่มเพื่อติดตั้งระบบ 5 kW และสามารถเลือกติดตั้งบนหลังคา บนพื้นดิน หรือแบบลอยน้ำได้",
+      "<b>งบประมาณและเป้าหมาย</b> งบระยะแรก 50,000 ล้านบาท ครอบคลุมประมาณ 666,000 หลังหากใช้เพดานเต็ม จากเป้าหมาย 1 ล้านหลัง และจะขอเงินเพิ่มเมื่อใช้งบก้อนแรกหมด รายงานก่อนหน้านี้ระบุว่าใช้เงินจากพระราชกำหนดกู้เงิน 400,000 ล้านบาท",
+      "<b>ผู้ติดตั้ง</b> กระทรวงมหาดไทยจะคัดกรองบริษัทโซลาร์จากฐานะการเงิน วิศวกร และจำนวนช่าง หนังสือค้ำประกันจากธนาคารที่บริษัทต้องวางลดจาก 50,000 เหลือ 30,000 บาท และธนาคารของรัฐ 4 แห่งจะให้สินเชื่อเงินทุนหมุนเวียนดอกเบี้ยต่ำแก่ผู้ติดตั้ง",
+      "<b>การขายไฟ</b> ตามรายงาน กฟน. และ กฟภ. จะรับซื้อไฟฟ้าส่วนเกินที่ <b>2.20 บาทต่อหน่วย</b> ระบบ 3 kW ผลิตไฟได้ประมาณ 12 หน่วยในวันปกติ ขณะรายงานข่าว ยังไม่มีการประกาศหลักเกณฑ์โดยละเอียดและกำหนดการลงทะเบียน"
+    ],
+    "thailand_note_th": "ตอนนี้ครัวเรือนจำนวนมากขึ้นเข้าร่วมได้ เพราะระบบ 3 kW มักมีราคาต่ำกว่าเพดานใหม่ แต่ขนาดที่เหมาะสมยังขึ้นกับปริมาณไฟที่คุณใช้ช่วงกลางวัน ไฟที่ใช้เองช่วยประหยัดตามอัตราค่าไฟเต็ม ส่วนไฟที่ขายคืนได้ 2.20 บาทต่อหน่วย <b>สิ่งที่ควรทำ:</b> ก่อนเซ็นสัญญา ดูบิลค่าไฟย้อนหลัง 12 เดือน ขอใบเสนอราคาเป็นลายลักษณ์อักษรที่ระบุขนาดระบบ อุปกรณ์ โครงยึด และงานเอกสาร และตรวจสอบหลักเกณฑ์ฉบับจริงจากช่องทางทางการของรัฐเมื่อประกาศแล้ว <a href=\"/th/solar-subsidy-50000.html\">คู่มือเงินอุดหนุน</a>ของเราอธิบายโครงการทีละขั้นตอน",
+    "sources": [
+      {
+        "name": "Nation Thailand",
+        "date": "15 December 2026",
+        "title": "Thai Cabinet agrees to raise household solar subsidy cap to THB75,000",
+        "url": "https://www.nationthailand.com/news/policy/40074668"
+      },
+      {
+        "name": "Thailand Business News",
+        "date": "8 December 2026",
+        "title": "Thailand Proposes 75,000 Baht Household Subsidy for Rooftop Solar",
+        "url": "https://www.thailand-business-news.com/news/344142-thailand-proposes-75000-baht-household-subsidy-for-rooftop-solar"
+      }
+    ]
+  },
+  {
+    "pdf": "News_Thailand-PM25-Hot-Winter-Haze_EN_Rev01_20261220.pdf",
+    "pdf_th": "News_Thailand-PM25-Hot-Winter-Haze_TH_Rev01_20261220.pdf",
+    "pdf_th_note": "Thai PDF for the Thai article in th/news.html.",
+    "publish_on": "2026-12-20",
+    "id": "thailand-pm25-hot-winter-haze-dec2026",
+    "topics": "",
+    "eyebrow": "Environment",
+    "title": "Thailand's ‘hot winter’ haze: PM2.5 above the safe limit across Bangkok and 18 more provinces",
+    "lede": "Fine-dust levels have been above Thailand's safety limit across Greater Bangkok, the Central region and the lower North this week, and forecasters expect still air to last until about 28 December. Here is what the data show, why the haze builds up, and what each of us can do.",
+    "bullets": [
+      "<b>How widespread.</b> On 15 December, Pollution Control Department data showed PM2.5 above the national 24-hour limit of <b>37.5 µg/m³</b> in <b>19 provinces</b>, from Bangkok and its neighbours to Nan, Lopburi, Kanchanaburi and Chon Buri. The highest reading was 64.8 µg/m³ in Mueang Nakhon Pathom.",
+      "<b>Bangkok today.</b> On the morning of 20 December, 26 Bangkok monitoring points were at the orange level, with readings from 22.8 to 53.6 µg/m³. The Thai Meteorological Department expects weak ventilation and low-level temperature inversions to continue until about 28 December.",
+      "<b>Why it builds up.</b> When the air is still and a warm layer sits above cooler air near the ground, smoke from vehicles, factories and burning stays trapped near where we breathe. Environmental scientist Sonthi Kotchawat links this year's unusually warm and dry winter to El Niño, calls it a “zombie season”, and expects repeated spikes, worst in January and February 2027.",
+      "<b>Health.</b> Thailand's limit is more than twice the World Health Organization's 2021 guideline of 15 µg/m³ for a 24-hour average. Officials advise PM2.5-rated masks outdoors and less strenuous outdoor activity; children, older people, pregnant women and people with heart or lung disease are most at risk.",
+      "<b>Haze also dims solar power.</b> A 2017 study in <i>Environmental Science &amp; Technology Letters</i> estimated that particles in the air and on panels cut solar output by about 17–25% in heavily polluted parts of China, India and the Arabian Peninsula, with roughly equal shares from each."
+    ],
+    "thailand_note": "PM2.5 is not only a Bangkok problem: this week it reached the lower North and the Central plains too, and the worst months are usually still ahead. Much of it comes from everyday burning, so small actions add up. <b>One thing to do:</b> do not burn rubbish, leaves or crop waste, switch your engine off instead of idling, and check Air4Thai or AirBKK before outdoor exercise. If you have solar panels and see a dusty film on them during the haze months, rinse them with plain water early in the morning, never with a pressure washer.",
+    "eyebrow_th": "สิ่งแวดล้อม",
+    "title_th": "ฝุ่น PM2.5 ใน ‘หน้าหนาวที่ร้อน’: ค่าฝุ่นเกินมาตรฐานในกรุงเทพฯ และอีก 18 จังหวัด",
+    "lede_th": "สัปดาห์นี้ค่าฝุ่นละเอียดเกินมาตรฐานของไทยในกรุงเทพฯ และปริมณฑล ภาคกลาง และภาคเหนือตอนล่าง และคาดว่าอากาศนิ่งจะอยู่ถึงประมาณวันที่ 28 ธันวาคม สรุปว่าข้อมูลบอกอะไร ทำไมฝุ่นสะสม และเราแต่ละคนทำอะไรได้บ้าง",
+    "bullets_th": [
+      "<b>กว้างแค่ไหน</b> วันที่ 15 ธันวาคม ข้อมูลกรมควบคุมมลพิษพบ PM2.5 เกินค่ามาตรฐานเฉลี่ย 24 ชั่วโมงของไทย <b>37.5 µg/m³</b> ใน <b>19 จังหวัด</b> ตั้งแต่กรุงเทพฯ และปริมณฑล ไปจนถึงน่าน ลพบุรี กาญจนบุรี และชลบุรี ค่าสูงสุด 64.8 µg/m³ ที่อำเภอเมืองนครปฐม",
+      "<b>กรุงเทพฯ วันนี้</b> เช้าวันที่ 20 ธันวาคม จุดตรวจวัด 26 จุดในกรุงเทพฯ อยู่ในระดับสีส้ม ค่าอยู่ระหว่าง 22.8 ถึง 53.6 µg/m³ กรมอุตุนิยมวิทยาคาดว่าการระบายอากาศจะอ่อนและมีชั้นอากาศผกผันระดับต่ำต่อเนื่องถึงประมาณวันที่ 28 ธันวาคม",
+      "<b>ทำไมฝุ่นสะสม</b> เมื่ออากาศนิ่งและมีชั้นอากาศอุ่นอยู่เหนืออากาศเย็นใกล้พื้น ควันจากรถยนต์ โรงงาน และการเผา จะถูกกักไว้ใกล้ระดับที่เราหายใจ นักวิชาการสิ่งแวดล้อม สนธิ คชวัฒน์ เชื่อมโยงหน้าหนาวที่อุ่นและแห้งผิดปกติปีนี้กับเอลนีโญ เรียกว่า “ฤดูซอมบี้” และคาดว่าค่าฝุ่นจะพุ่งสูงซ้ำหลายครั้ง หนักที่สุดในเดือนมกราคมและกุมภาพันธ์ 2570",
+      "<b>สุขภาพ</b> ค่ามาตรฐานของไทยสูงกว่าค่าแนะนำขององค์การอนามัยโลกปี 2021 ที่ 15 µg/m³ (เฉลี่ย 24 ชั่วโมง) มากกว่าสองเท่า เจ้าหน้าที่แนะนำให้สวมหน้ากากที่กรอง PM2.5 ได้เมื่ออยู่นอกอาคาร และลดกิจกรรมหนักกลางแจ้ง เด็ก ผู้สูงอายุ หญิงตั้งครรภ์ และผู้ป่วยโรคหัวใจหรือปอด มีความเสี่ยงมากที่สุด",
+      "<b>หมอกควันยังลดไฟจากโซลาร์</b> งานวิจัยปี 2017 ในวารสาร <i>Environmental Science &amp; Technology Letters</i> ประเมินว่าฝุ่นในอากาศและฝุ่นบนแผงทำให้ไฟจากโซลาร์ลดลงประมาณ 17–25% ในพื้นที่ที่มลพิษสูงของจีน อินเดีย และคาบสมุทรอาหรับ โดยแต่ละส่วนมีสัดส่วนใกล้เคียงกัน"
+    ],
+    "thailand_note_th": "PM2.5 ไม่ได้เป็นปัญหาเฉพาะกรุงเทพฯ สัปดาห์นี้ฝุ่นเกินมาตรฐานถึงภาคเหนือตอนล่างและภาคกลางด้วย และช่วงที่หนักที่สุดมักยังมาไม่ถึง ฝุ่นจำนวนมากมาจากการเผาในชีวิตประจำวัน การกระทำเล็ก ๆ จึงช่วยได้จริง <b>สิ่งที่ควรทำ:</b> ไม่เผาขยะ ใบไม้ หรือเศษวัสดุการเกษตร ดับเครื่องยนต์แทนการติดเครื่องทิ้งไว้ และตรวจค่าฝุ่นใน Air4Thai หรือ AirBKK ก่อนออกกำลังกายกลางแจ้ง หากคุณมีแผงโซลาร์และเห็นฝุ่นเกาะช่วงฤดูหมอกควัน ให้ล้างด้วยน้ำสะอาดตอนเช้า ห้ามใช้เครื่องฉีดน้ำแรงดันสูง",
+    "sources": [
+      {
+        "name": "Nation Thailand",
+        "date": "15 December 2026",
+        "title": "PM2.5 exceeds national limit in 19 provinces across Thailand",
+        "url": "https://www.nationthailand.com/news/general/40074679"
+      },
+      {
+        "name": "Nation Thailand",
+        "date": "20 December 2026",
+        "title": "PM2.5 Levels Hit ‘Orange’ Alert in 26 Bangkok Areas as Poor Ventilation Lingers",
+        "url": "https://www.nationthailand.com/thailand/bangkok/40074841"
+      },
+      {
+        "name": "Nation Thailand",
+        "date": "17 December 2026",
+        "title": "Thailand braces for ‘zombie season’ as winter heat meets toxic haze",
+        "url": "https://www.nationthailand.com/health-wellness/40074750"
+      },
+      {
+        "name": "World Health Organization",
+        "date": "22 September 2021",
+        "title": "WHO global air quality guidelines: particulate matter (PM2.5 and PM10), ozone, nitrogen dioxide, sulfur dioxide and carbon monoxide",
+        "url": "https://www.who.int/publications/i/item/9789240034228"
+      },
+      {
+        "name": "Bergin, Ghoroi, Dixit, Schauer & Shindell, Environmental Science & Technology Letters 4(8): 339–344",
+        "date": "2017",
+        "title": "Large Reductions in Solar Energy Production Due to Dust and Particulate Air Pollution",
+        "url": "https://doi.org/10.1021/acs.estlett.7b00197"
+      }
+    ]
+  }
+]

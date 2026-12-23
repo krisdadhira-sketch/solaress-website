@@ -17,6 +17,22 @@ SHOW = 10
 
 # Public pages published outside the news feed: (date, en title, en text, en link, th title, th text, th link)
 SITE = [
+ (date(2026, 12, 23), 'Wiring guide: HE100 motor drive and automatic transfer switch (ATS)',
+  'Colour diagrams and numbered steps for the 1-phase and 3-phase HE100 drive and a 2-pole or 4-pole ATS.', "/technical-notes.html#he100-motor-drive-and-ats-wiring-guide",
+  'คู่มือต่อสาย: ไดรฟ์มอเตอร์ HE100 และสวิตช์สลับแหล่งจ่ายอัตโนมัติ (ATS)',
+  'ภาพวงจรสีและขั้นตอนการต่อสายไดรฟ์ HE100 รุ่น 1 เฟสและ 3 เฟส พร้อม ATS แบบ 2 โพลและ 4 โพล', "/th/technical-notes.html#he100-motor-drive-and-ats-wiring-guide"),
+ (date(2026, 12, 23), 'Case study 84320: when battery charging holds the solar panels back',
+  'Why a 14.19 kWp hybrid system with healthy panels produced less than it could, from eight months of data.', "/technical-notes.html#case-84320-solar-held-back-by-battery-charging",
+  'กรณีศึกษา 84320: เมื่อการชาร์จแบตเตอรี่จำกัดการผลิตของแผงโซลาร์',
+  'ทำไมระบบไฮบริด 14.19 kWp ที่แผงปกติจึงผลิตไฟได้น้อยกว่าที่ควร จากข้อมูล 8 เดือน', "/th/technical-notes.html#case-84320-solar-held-back-by-battery-charging"),
+ (date(2026, 12, 23), 'MCB or MCCB? Breaker guide for 6 to 16 kW single-phase hybrid and off-grid inverters',
+  'Which breaker to use on the battery, grid, backup and solar sides of a 48 V system, with suggested sizes.', "/technical-notes.html#breaker-guide-mcb-or-mccb-6-16kw",
+  'MCB หรือ MCCB? คู่มือเลือกเบรกเกอร์สำหรับอินเวอร์เตอร์ไฮบริดและออฟกริด 1 เฟส 6 ถึง 16 kW',
+  'ควรใช้เบรกเกอร์แบบใดที่ฝั่งแบตเตอรี่ ไฟเข้า ไฟสำรอง และแผงโซลาร์ของระบบ 48 V พร้อมขนาดที่แนะนำ', "/th/technical-notes.html#breaker-guide-mcb-or-mccb-6-16kw"),
+ (date(2026, 12, 23), 'Comparison: two 3 kW single-phase on-grid inverters for homes',
+  'Side by side, with the better result for each item in green and a guide to which one fits your site.', "/technical-notes.html#on-grid-inverter-3kw-solis-vs-huawei",
+  'เปรียบเทียบอินเวอร์เตอร์ออนกริด 1 เฟส 3 kW สำหรับบ้านสองรุ่น',
+  'เทียบกันรายการต่อรายการ ผลที่ดีกว่าเป็นสีเขียว พร้อมแนวทางเลือกให้เหมาะกับหน้างาน', "/th/technical-notes.html#on-grid-inverter-3kw-solis-vs-huawei"),
  (date(2026, 12, 21), 'New project: Hybrid in Mae Hong Son, 16.9 kWp with 32 kWh of batteries',
   'A 15 kW three-phase hybrid with a backup circuit, shown in photos from the delivery truck to the earth rod.', "/mae-hong-son-hybrid.html",
   'ผลงานใหม่: ระบบไฮบริดที่แม่ฮ่องสอน 16.9 kWp พร้อมแบตเตอรี่ 32 kWh',

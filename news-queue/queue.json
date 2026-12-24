@@ -1,1 +1,51 @@
-[]
+[
+  {
+    "pdf": "News_EU-Solar-Record-2026-Gas-Savings_EN_Rev01_20261224.pdf",
+    "pdf_th": "News_EU-Solar-Record-2026-Gas-Savings_TH_Rev01_20261224.pdf",
+    "pdf_th_note": "Thai PDF for the Thai article in th/news.html.",
+    "publish_on": "2026-12-24",
+    "id": "eu-solar-record-2026-gas-savings",
+    "topics": "adoption consumption",
+    "eyebrow": "Solar energy",
+    "title": "Solar became the EU's top power source for four months in 2026 and cut gas imports during the energy crisis",
+    "lede": "SolarPower Europe's new market outlook says the European Union installed a record amount of solar this year and that solar made more of the EU's electricity than ever, softening the blow of the 2026 energy crisis. Here are the main numbers, what they say about clean energy in a fuel shock, and what they mean for Thailand, which also depends on imported gas.",
+    "bullets": [
+      "<b>A record year.</b> SolarPower Europe expects the EU to install <b>69.2 GW</b> of solar in 2026, a new record, bringing the total to about 480 GW. Growth is tiny (0.1%), but earlier forecasts had expected the market to shrink. Germany (19.1 GW) and Spain (11.9 GW) are the largest markets, and large ground-mounted plants make up 55% of the new capacity.",
+      "<b>More of Europe's electricity.</b> Solar is expected to generate a record <b>416 TWh</b> in 2026, more than 15% of EU electricity, nearly three times its share in 2020. From May to August it was the EU's largest single source of electricity, and in June and July it supplied more than a quarter of the total.",
+      "<b>Less imported gas.</b> The 2026 energy crisis, linked to the conflict involving Iran, pushed up fuel prices. SolarPower Europe estimates that solar will have saved the EU about <b>€50 billion</b> in gas imports by the end of 2026. Its chief executive said that investing in solar and storage makes energy “more secure and affordable”.",
+      "<b>The climate side.</b> The Global Carbon Budget 2026, a peer-reviewed study by more than 140 scientists, projects that fossil-fuel CO₂ emissions will fall about 0.4% in 2026, partly because of the same energy-market disruption. It estimates that solar and wind avoided about 4.1 billion tonnes of CO₂ in 2025 and will avoid about 4.6 billion tonnes in 2026. Even so, the carbon budget left for 1.5°C (about 150 billion tonnes) would be used up in less than four years at today's rate.",
+      "<b>Not a straight line.</b> SolarPower Europe's middle scenario expects the EU market to shrink by about 12% in 2027, so record years do not guarantee steady growth. Grids, storage and stable rules decide how much of the new solar can actually be used."
+    ],
+    "thailand_note": "Natural gas is the main fuel for Thailand's electricity, and a growing part of it is imported as LNG, so a world fuel shock like the one in 2026 reaches Thai power bills through the fuel adjustment charge (Ft) (see our article on the two-tier tariff for January–April 2027). Every kilowatt-hour made by a rooftop in daytime is a kilowatt-hour that does not need gas, and Europe's numbers show how much that adds up when many homes and businesses do it. <b>One thing to do:</b> look at when your home uses electricity. Move what you can, such as washing, ironing, water pumping and water heating, into the daytime, and if you are thinking about rooftop solar, size it to your daytime use and use a qualified installer who handles the PEA or MEA connection approval.",
+    "eyebrow_th": "พลังงานแสงอาทิตย์",
+    "title_th": "ปี 2569 โซลาร์เป็นแหล่งผลิตไฟฟ้าอันดับหนึ่งของสหภาพยุโรปนาน 4 เดือน และช่วยลดการนำเข้าก๊าซในช่วงวิกฤตพลังงาน",
+    "lede_th": "รายงานแนวโน้มตลาดฉบับใหม่ของ SolarPower Europe ระบุว่าปีนี้สหภาพยุโรป (EU) ติดตั้งโซลาร์มากเป็นประวัติการณ์ และโซลาร์ผลิตไฟฟ้าให้ EU มากที่สุดเท่าที่เคยมีมา ช่วยบรรเทาผลกระทบจากวิกฤตพลังงานปี 2569 สรุปตัวเลขสำคัญ บทเรียนเรื่องพลังงานสะอาดในยามที่เชื้อเพลิงแพง และความหมายต่อประเทศไทยซึ่งพึ่งพาก๊าซนำเข้าเช่นกัน",
+    "bullets_th": [
+      "<b>ปีแห่งสถิติ</b> SolarPower Europe คาดว่า EU จะติดตั้งโซลาร์ <b>69.2 GW</b> ในปี 2569 ซึ่งเป็นสถิติใหม่ ทำให้กำลังผลิตรวมอยู่ที่ประมาณ 480 GW แม้ตลาดโตเพียง 0.1% แต่ก่อนหน้านี้มีการคาดการณ์ว่าตลาดจะหดตัว เยอรมนี (19.1 GW) และสเปน (11.9 GW) เป็นตลาดใหญ่ที่สุด และโรงไฟฟ้าโซลาร์ขนาดใหญ่บนพื้นดินคิดเป็น 55% ของกำลังผลิตที่ติดตั้งใหม่",
+      "<b>สัดส่วนไฟฟ้าที่มากขึ้น</b> คาดว่าโซลาร์จะผลิตไฟฟ้าได้สูงสุดเป็นประวัติการณ์ <b>416 TWh</b> ในปี 2569 หรือมากกว่า 15% ของไฟฟ้าทั้งหมดใน EU เกือบสามเท่าของสัดส่วนในปี 2563 ตั้งแต่เดือนพฤษภาคมถึงสิงหาคม โซลาร์เป็นแหล่งผลิตไฟฟ้าที่ใหญ่ที่สุดของ EU และในเดือนมิถุนายนและกรกฎาคมผลิตไฟฟ้าได้มากกว่าหนึ่งในสี่ของทั้งหมด",
+      "<b>นำเข้าก๊าซน้อยลง</b> วิกฤตพลังงานปี 2569 ซึ่งเชื่อมโยงกับความขัดแย้งที่เกี่ยวข้องกับอิหร่าน ทำให้ราคาเชื้อเพลิงพุ่งสูง SolarPower Europe ประเมินว่าภายในสิ้นปี 2569 โซลาร์จะช่วยให้ EU ประหยัดค่านำเข้าก๊าซได้ประมาณ <b>5 หมื่นล้านยูโร</b> ประธานเจ้าหน้าที่บริหารขององค์กรกล่าวว่าการลงทุนในโซลาร์และระบบกักเก็บพลังงานทำให้พลังงาน “มั่นคงและราคาจับต้องได้มากขึ้น”",
+      "<b>ด้านสภาพภูมิอากาศ</b> รายงาน Global Carbon Budget 2026 ซึ่งเป็นงานวิจัยที่ผ่านการตรวจสอบโดยผู้ทรงคุณวุฒิจากนักวิทยาศาสตร์กว่า 140 คน คาดว่าการปล่อย CO₂ จากเชื้อเพลิงฟอสซิลจะลดลงประมาณ 0.4% ในปี 2569 ส่วนหนึ่งเพราะความปั่นป่วนของตลาดพลังงานเดียวกันนี้ และประเมินว่าโซลาร์และพลังงานลมช่วยหลีกเลี่ยงการปล่อย CO₂ ได้ประมาณ 4.1 พันล้านตันในปี 2568 และประมาณ 4.6 พันล้านตันในปี 2569 ถึงอย่างนั้น งบคาร์บอนที่เหลือสำหรับเป้าหมาย 1.5°C (ประมาณ 1.5 แสนล้านตัน) จะหมดภายในไม่ถึงสี่ปีหากยังปล่อยในอัตราปัจจุบัน",
+      "<b>ไม่ได้โตเป็นเส้นตรง</b> ฉากทัศน์กลางของ SolarPower Europe คาดว่าตลาด EU จะหดตัวประมาณ 12% ในปี 2570 ปีที่ทำสถิติจึงไม่ได้รับประกันการเติบโตต่อเนื่อง ระบบสายส่ง ระบบกักเก็บพลังงาน และกฎเกณฑ์ที่มั่นคงเป็นตัวกำหนดว่าโซลาร์ที่ติดตั้งใหม่จะถูกใช้ประโยชน์ได้จริงมากเพียงใด"
+    ],
+    "thailand_note_th": "ก๊าซธรรมชาติเป็นเชื้อเพลิงหลักในการผลิตไฟฟ้าของไทย และส่วนที่นำเข้าในรูป LNG มีสัดส่วนเพิ่มขึ้น เมื่อเกิดวิกฤตเชื้อเพลิงโลกอย่างในปี 2569 ผลกระทบจึงส่งถึงค่าไฟของคนไทยผ่านค่าไฟฟ้าผันแปร (Ft) (ดูข่าวของเราเรื่องค่าไฟสองอัตราช่วงมกราคม–เมษายน 2570) ไฟฟ้าทุกหน่วยที่ผลิตจากหลังคาในเวลากลางวันคือไฟฟ้าหนึ่งหน่วยที่ไม่ต้องใช้ก๊าซ และตัวเลขของยุโรปแสดงให้เห็นว่าเมื่อบ้านและธุรกิจจำนวนมากทำพร้อมกัน ผลรวมนั้นใหญ่เพียงใด <b>สิ่งที่ทำได้เลย:</b> ดูว่าบ้านของคุณใช้ไฟช่วงเวลาไหน ย้ายงานที่ทำได้ เช่น ซักผ้า รีดผ้า สูบน้ำ และทำน้ำร้อน ไปไว้ช่วงกลางวัน และหากกำลังคิดจะติดโซลาร์บนหลังคา ให้เลือกขนาดตามการใช้ไฟช่วงกลางวัน และใช้ผู้ติดตั้งที่มีคุณสมบัติซึ่งดำเนินการขออนุญาตเชื่อมต่อกับ กฟภ. หรือ กฟน. ให้",
+    "sources": [
+      {
+        "name": "SolarPower Europe",
+        "date": "15 December 2026",
+        "title": "New report: EU solar breaks generation and installation records, easing the impact of Europe’s energy crisis",
+        "url": "https://www.solarpowereurope.org/press-releases/new-report-eu-solar-breaks-generation-and-installation-records-easing-the-impact-of-europe-s-energy-crisis"
+      },
+      {
+        "name": "ScienceDaily (University of Exeter)",
+        "date": "13 December 2026",
+        "title": "Global fossil fuel emissions are finally falling, but there’s a catch",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm"
+      }
+    ],
+    "references": [
+      "SolarPower Europe (2026). EU Solar Market Outlook 2026–2030. Brussels: SolarPower Europe. https://www.solarpowereurope.org/press-releases/new-report-eu-solar-breaks-generation-and-installation-records-easing-the-impact-of-europe-s-energy-crisis",
+      "Friedlingstein, P. et al. (2026). Global Carbon Budget 2026. Earth System Science Data. https://doi.org/10.5194/essd-2026-895",
+      "Energy Policy and Planning Office (EPPO), Ministry of Energy, Thailand. Electricity generation by fuel type (energy statistics). https://www.eppo.go.th"
+    ]
+  }
+]

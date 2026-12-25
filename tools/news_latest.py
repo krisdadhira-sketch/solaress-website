@@ -17,6 +17,18 @@ SHOW = 10
 
 # Public pages published outside the news feed: (date, en title, en text, en link, th title, th text, th link)
 SITE = [
+ (date(2026, 12, 25), 'Solar backup without a battery: what to expect',
+  'Why panel-only backup cuts out when clouds pass, what manufacturers say, and which loads suit it.', "/technical-notes.html#solar-backup-without-battery",
+  'ไฟสำรองจากโซลาร์โดยไม่มีแบตเตอรี่: ใช้ได้แค่ไหน',
+  'ทำไมไฟสำรองจากแผงอย่างเดียวจึงดับเมื่อเมฆผ่าน ผู้ผลิตระบุไว้อย่างไร และเครื่องใช้ใดเหมาะ', "/th/technical-notes.html#solar-backup-without-battery"),
+ (date(2026, 12, 25), '58000 follow-up: the breaker trips when the battery is full and there is no load',
+  'Data from a 15 kW three-phase hybrid points to false grid readings from the CTs, not the battery.', "/technical-notes.html#case-58000-breaker-trips-battery-full",
+  '58000 ภาคต่อ: เบรกเกอร์ตัดเมื่อแบตเตอรี่เต็มและไม่มีโหลด',
+  'ข้อมูลจากระบบไฮบริด 3 เฟส 15 kW ชี้ว่าต้นเหตุน่าจะเป็นค่ากริดที่ไม่จริงจาก CT ไม่ใช่แบตเตอรี่', "/th/technical-notes.html#case-58000-breaker-trips-battery-full"),
+ (date(2026, 12, 25), 'Backup power for a forest temple, installed in one day',
+  'A backup inverter and battery for a temple at the far end of the power line, with a poem and photos.', "/wat-khun-puai.html",
+  'ไฟสำรองสำหรับวัดป่า ติดตั้งเสร็จในวันเดียว',
+  'อินเวอร์เตอร์และแบตเตอรี่สำรองสำหรับวัดปลายสายไฟฟ้า พร้อมบทกวีและภาพ (หน้าภาษาอังกฤษ)', "/wat-khun-puai.html"),
  (date(2026, 12, 23), 'Wiring guide: HE100 motor drive and automatic transfer switch (ATS)',
   'Colour diagrams and numbered steps for the 1-phase and 3-phase HE100 drive and a 2-pole or 4-pole ATS.', "/technical-notes.html#he100-motor-drive-and-ats-wiring-guide",
   'คู่มือต่อสาย: ไดรฟ์มอเตอร์ HE100 และสวิตช์สลับแหล่งจ่ายอัตโนมัติ (ATS)',

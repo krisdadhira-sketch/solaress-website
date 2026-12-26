@@ -17,6 +17,14 @@ SHOW = 10
 
 # Public pages published outside the news feed: (date, en title, en text, en link, th title, th text, th link)
 SITE = [
+ (date(2026, 12, 26), 'Case study 90110: 90% fewer units from PEA, and a battery alarm near full charge',
+  'A home with 7.8 kWp of solar and a 16 kWh battery buys about 90% less from PEA; the alarm cause still needs checking.', "/technical-notes.html#case-90110-battery-alarm-near-full",
+  'กรณีศึกษา 90110: ซื้อไฟจาก PEA ลดลง 90% และการแจ้งเตือนเมื่อแบตเตอรี่ใกล้เต็ม',
+  'บ้านที่มีแผงโซลาร์ 7.8 kWp และแบตเตอรี่ 16 kWh ซื้อไฟจาก PEA ลดลงราว 90% สาเหตุการแจ้งเตือนยังต้องตรวจที่หน้างาน', "/th/technical-notes.html#case-90110-battery-alarm-near-full"),
+ (date(2026, 12, 26), 'Energy Critics: Same sunshine, different benefits – Italy vs Thailand',
+  'A new video summary: Italy gets less sun than Thailand but makes far more of its electricity from solar.', "/critics.html#v-1q3rDxj9yAQ",
+  'Energy Critics: แสงแดดเดียวกัน แต่ประโยชน์ต่างกัน อิตาลีกับไทย',
+  'สรุปวิดีโอใหม่: อิตาลีมีแดดน้อยกว่าไทย แต่ผลิตไฟฟ้าจากแสงอาทิตย์ได้มากกว่ามาก', "/th/critics.html#v-1q3rDxj9yAQ"),
  (date(2026, 12, 25), 'Solar backup without a battery: what to expect',
   'Why panel-only backup cuts out when clouds pass, what manufacturers say, and which loads suit it.', "/technical-notes.html#solar-backup-without-battery",
   'ไฟสำรองจากโซลาร์โดยไม่มีแบตเตอรี่: ใช้ได้แค่ไหน',
